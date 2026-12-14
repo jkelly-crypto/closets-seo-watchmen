@@ -1,0 +1,57 @@
+{
+ "_status": "Check values from the plan doc (2026-12-14), which James told us to build on 2026-12-14. Change a value only with James. These are pass or fail rules, not alert thresholds.",
+ "_updated": "2026-12-14",
+ "title_max_chars": 60,
+ "meta_description_min_chars": 120,
+ "meta_description_max_chars": 160,
+ "meta_description_must_mention_any": [
+  "free in-home design consultation",
+  "free in-home consultation",
+  "free design consultation",
+  "free consultation",
+  "free in-home design",
+  "free design visit"
+ ],
+ "h1_count": 1,
+ "money_page_schema_any": [
+  "Service",
+  "Product"
+ ],
+ "location_page_schema_any": [
+  "LocalBusiness",
+  "HomeAndConstructionBusiness",
+  "Service"
+ ],
+ "always_schema": [
+  "BreadcrumbList"
+ ],
+ "keyword_match": "every word of the target keyword appears in the text, case-insensitive, singular or plural",
+ "location_extra": [
+  "city or region name in title and H1",
+  "NAP matches Google Business Profile (manual until a GBP source is connected)",
+  "unique text against other locations (content engine similarity check)",
+  "breadcrumb matches spec",
+  "CBD: financing and recruiting blocks present"
+ ],
+ "weekly_crawl_watch_issue_names": [
+  "4xx",
+  "broken internal links",
+  "noindex",
+  "canonical",
+  "missing title",
+  "duplicate title",
+  "missing meta description",
+  "duplicate meta description",
+  "missing h1",
+  "redirect chain",
+  "5xx"
+ ],
+ "min_incoming_internal_links": {
+  "value": null,
+  "note": "The plan says linked from its parent page and navigation. Until James sets a number, the check only fails a page with 0 incoming internal links and reports the count."
+ },
+ "conversions_flag": {
+  "min_organic_visits": null,
+  "note": "The plan flags a page with traffic and 0 consultations. Until James sets the visit floor, any page with organic visits and 0 consultations is listed, not flagged."
+ }
+}

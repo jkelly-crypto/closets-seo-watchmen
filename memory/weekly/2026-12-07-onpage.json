@@ -1,0 +1,22 @@
+[
+ {
+  "signal": "CW new crawl issues on listed pages",
+  "value": null,
+  "previous": null,
+  "change": null,
+  "source": "Semrush Site Audit project 26834172",
+  "threshold_crossed": null,
+  "route": "digest_only",
+  "note": "15 issues on listed pages in total.  First week: no earlier file, so nothing is called new."
+ },
+ {
+  "signal": "CBD new crawl issues on listed pages",
+  "value": null,
+  "previous": null,
+  "change": null,
+  "source": "Semrush Site Audit project 5393247278207249",
+  "threshold_crossed": null,
+  "route": "digest_only",
+  "note": "26 issues on listed pages in total.  First week: no earlier file, so nothing is called new."
+ }
+]

@@ -1,0 +1,4544 @@
+[
+ {
+  "url": "https://www.closetworld.com/",
+  "http_code": 200,
+  "title": [
+   "Custom Closets, Garages & Home Storage | Closet World"
+  ],
+  "meta_description": [
+   "Closet World designs custom closets, garage cabinets, home offices, and storage systems for every room. Schedule your free in-home design consultation today."
+  ],
+  "h1": [
+   "Custom closets & storage for any space you've got"
+  ],
+  "nr_h1": 1,
+  "canonical": "https://www.closetworld.com/",
+  "page_is_noindex": false,
+  "compliant": true,
+  "is_in_sitemap": true,
+  "jsonld_schema_types": [
+   "ContactPoint",
+   "EntryPoint",
+   "ImageObject",
+   "OpeningHoursSpecification",
+   "Organization",
+   "Person",
+   "PostalAddress",
+   "SearchAction",
+   "WebSite"
+  ],
+  "incoming_links": 58,
+  "content_nr_word": 2956
+ },
+ {
+  "url": "https://www.closetworld.com/products/walk-in-closets",
+  "http_code": 200,
+  "title": [
+   "Custom Walk-In Closets & Organizer Systems | Closet World"
+  ],
+  "meta_description": [
+   "Custom walk-in closet design with shelving, islands, drawers and finishes built to fit your space. See walk-in closet ideas and book a free design visit."
+  ],
+  "h1": [
+   "Custom walk-in closets designed to fit your life and style"
+  ],
+  "nr_h1": 1,
+  "canonical": "https://www.closetworld.com/products/walk-in-closets",
+  "page_is_noindex": false,
+  "compliant": true,
+  "is_in_sitemap": true,
+  "jsonld_schema_types": [
+   "AdministrativeArea",
+   "Answer",
+   "Brand",
+   "BreadcrumbList",
+   "FAQPage",
+   "HowTo",
+   "HowToStep",
+   "ListItem",
+   "Offer",
+   "Organization",
+   "Question",
+   "Service"
+  ],
+  "incoming_links": 1008,
+  "content_nr_word": 4037
+ },
+ {
+  "url": "https://www.closetworld.com/locations",
+  "http_code": 200,
+  "title": [
+   "Custom Closet Showrooms Near You | Closet World"
+  ],
+  "meta_description": [
+   "Find your nearest Closet World showroom in California or Las Vegas. Book a free design consultation for custom closets, garages, and storage solutions."
+  ],
+  "h1": [
+   "The showroom comes to you."
+  ],
+  "nr_h1": 1,
+  "canonical": "https://www.closetworld.com/locations",
+  "page_is_noindex": false,
+  "compliant": true,
+  "is_in_sitemap": true,
+  "jsonld_schema_types": [
+   "BreadcrumbList",
+   "CollectionPage",
+   "HomeAndConstructionBusiness",
+   "ImageObject",
+   "ItemList",
+   "ListItem",
+   "LocalBusiness",
+   "OpeningHoursSpecification",
+   "Organization",
+   "PostalAddress",
+   "ReserveAction",
+   "SpeakableSpecification",
+   "WebPage",
+   "WebSite"
+  ],
+  "incoming_links": 1008,
+  "content_nr_word": 1460
+ },
+ {
+  "url": "https://www.closetworld.com/products/pantry",
+  "http_code": 200,
+  "title": [
+   "Custom Pantry Shelving & Storage Systems | Closet World"
+  ],
+  "meta_description": [
+   "Custom pantry shelving, pull-outs and storage built to fit your pantry. Choose Modern, Traditional or Transitional styles. Book a free design visit."
+  ],
+  "h1": [
+   "Custom pantry shelving and storage: a feast of organization"
+  ],
+  "nr_h1": 1,
+  "canonical": "https://www.closetworld.com/products/pantry",
+  "page_is_noindex": false,
+  "compliant": true,
+  "is_in_sitemap": true,
+  "jsonld_schema_types": [
+   "AdministrativeArea",
+   "Answer",
+   "Brand",
+   "BreadcrumbList",
+   "EntryPoint",
+   "FAQPage",
+   "ListItem",
+   "Offer",
+   "Organization",
+   "Question",
+   "QuoteAction",
+   "Service"
+  ],
+  "incoming_links": 1008,
+  "content_nr_word": 3795
+ },
+ {
+  "url": "https://www.closetworld.com/rooms/closets",
+  "http_code": 200,
+  "title": [
+   "Custom Closets: Walk-In, Reach-In & Wardrobe | Closet World"
+  ],
+  "meta_description": [
+   "Custom closets and closet systems built around how you live. Closet World designs walk-in, reach-in and wardrobe closets. Book a free in-home design visit."
+  ],
+  "h1": [
+   "Custom closets designed around the way you live"
+  ],
+  "nr_h1": 1,
+  "canonical": "https://www.closetworld.com/rooms/closets",
+  "page_is_noindex": false,
+  "compliant": true,
+  "is_in_sitemap": true,
+  "jsonld_schema_types": [
+   "AdministrativeArea",
+   "Answer",
+   "BreadcrumbList",
+   "EntryPoint",
+   "FAQPage",
+   "ImageObject",
+   "ListItem",
+   "Offer",
+   "OfferCatalog",
+   "Organization",
+   "Question",
+   "QuoteAction",
+   "Service",
+   "WebPage",
+   "WebSite"
+  ],
+  "incoming_links": 1011,
+  "content_nr_word": 3224
+ },
+ {
+  "url": "https://www.closetworld.com/products/sliding-doors",
+  "http_code": 200,
+  "title": [
+   "Sliding & Mirrored Custom Closet Doors | Closet World"
+  ],
+  "meta_description": [
+   "Shop custom closet doors in sliding, mirrored, and frosted glass styles. Save space, add elegance, and personalize finishes with a free design consultation."
+  ],
+  "h1": [
+   "Custom sliding doors for closets: your doorway to order"
+  ],
+  "nr_h1": 1,
+  "canonical": "https://www.closetworld.com/products/sliding-doors",
+  "page_is_noindex": false,
+  "compliant": true,
+  "is_in_sitemap": true,
+  "jsonld_schema_types": [
+   "AdministrativeArea",
+   "Answer",
+   "Brand",
+   "BreadcrumbList",
+   "EntryPoint",
+   "FAQPage",
+   "HowTo",
+   "HowToStep",
+   "ListItem",
+   "Offer",
+   "Organization",
+   "Question",
+   "QuoteAction",
+   "Service"
+  ],
+  "incoming_links": 1008,
+  "content_nr_word": 3228
+ },
+ {
+  "url": "https://www.closetworld.com/garage-flooring-collections",
+  "http_code": 200,
+  "title": [
+   "Garage Flooring Collections | Closet World"
+  ],
+  "meta_description": [
+   "Explore Closet World's FloorTec\u2122 garage flooring collections. RibTile\u2122 and LexTile\u2122 tiles in multiple colors and patterns, built to handle real garage use."
+  ],
+  "h1": [
+   "Four textures. A garage floor that takes a beating."
+  ],
+  "nr_h1": 1,
+  "canonical": "https://www.closetworld.com/garage-flooring-collections",
+  "page_is_noindex": false,
+  "compliant": true,
+  "is_in_sitemap": true,
+  "jsonld_schema_types": [
+   "BreadcrumbList",
+   "ItemList",
+   "ListItem"
+  ],
+  "incoming_links": 1008,
+  "content_nr_word": 2074
+ },
+ {
+  "url": "https://www.closetworld.com/products/home-office",
+  "http_code": 200,
+  "title": [
+   "Custom Home Office Cabinets & Built-Ins | Closet World"
+  ],
+  "meta_description": [
+   "Build a home office with custom desks, cabinets, and storage from Closet World's Prestige Office line. Book a free in-home design consultation."
+  ],
+  "h1": [
+   "Custom home office cabinet systems built for style and focus"
+  ],
+  "nr_h1": 1,
+  "canonical": "https://www.closetworld.com/products/home-office",
+  "page_is_noindex": false,
+  "compliant": true,
+  "is_in_sitemap": true,
+  "jsonld_schema_types": [
+   "AdministrativeArea",
+   "Answer",
+   "Brand",
+   "BreadcrumbList",
+   "EntryPoint",
+   "FAQPage",
+   "ListItem",
+   "Offer",
+   "Organization",
+   "Question",
+   "QuoteAction",
+   "Service"
+  ],
+  "incoming_links": 1008,
+  "content_nr_word": 3907
+ },
+ {
+  "url": "https://www.closetworld.com/products/work-office",
+  "http_code": 200,
+  "title": [
+   "Custom Office Closets & Cabinets | Closet World"
+  ],
+  "meta_description": [
+   "Upgrade your workspace with custom office closets and cabinetry\u2014smart storage, premium finishes, and expert designs for home and commercial offices."
+  ],
+  "h1": [
+   "Custom office closets built for focus and flow"
+  ],
+  "nr_h1": 1,
+  "canonical": "https://www.closetworld.com/products/work-office",
+  "page_is_noindex": false,
+  "compliant": true,
+  "is_in_sitemap": true,
+  "jsonld_schema_types": [
+   "AdministrativeArea",
+   "Answer",
+   "Audience",
+   "Brand",
+   "BreadcrumbList",
+   "EntryPoint",
+   "FAQPage",
+   "ListItem",
+   "Offer",
+   "Organization",
+   "Question",
+   "QuoteAction",
+   "Service"
+  ],
+  "incoming_links": 1008,
+  "content_nr_word": 3762
+ },
+ {
+  "url": "https://www.closetworld.com/products/laundry",
+  "http_code": 200,
+  "title": [
+   "Custom Laundry Room Storage Systems | Closet World"
+  ],
+  "meta_description": [
+   "Redesign your laundry room with custom cabinetry, shelving, and hampers built for everyday life. Explore styles and finishes."
+  ],
+  "h1": [
+   "Custom laundry room storage systems designed for everyday life"
+  ],
+  "nr_h1": 1,
+  "canonical": "https://www.closetworld.com/products/laundry",
+  "page_is_noindex": false,
+  "compliant": true,
+  "is_in_sitemap": true,
+  "jsonld_schema_types": [
+   "AdministrativeArea",
+   "Answer",
+   "Brand",
+   "BreadcrumbList",
+   "EntryPoint",
+   "FAQPage",
+   "ListItem",
+   "Offer",
+   "Organization",
+   "Question",
+   "QuoteAction",
+   "Service"
+  ],
+  "incoming_links": 1008,
+  "content_nr_word": 3706
+ },
+ {
+  "url": "https://www.closetworld.com/products/garage-cabinets",
+  "http_code": 200,
+  "title": [
+   "Custom Garage Cabinets & Storage Systems | Closet World"
+  ],
+  "meta_description": [
+   "Browse Closet World's custom garage cabinets with layouts, finishes, and accessory options designed to fit any garage footprint."
+  ],
+  "h1": [
+   "Custom garage cabinets to tune up your garage"
+  ],
+  "nr_h1": 1,
+  "canonical": "https://www.closetworld.com/products/garage-cabinets",
+  "page_is_noindex": false,
+  "compliant": true,
+  "is_in_sitemap": true,
+  "jsonld_schema_types": [
+   "AdministrativeArea",
+   "Answer",
+   "Brand",
+   "BreadcrumbList",
+   "EntryPoint",
+   "FAQPage",
+   "ListItem",
+   "Offer",
+   "Organization",
+   "Question",
+   "QuoteAction",
+   "Service"
+  ],
+  "incoming_links": 1008,
+  "content_nr_word": 3982
+ },
+ {
+  "url": "https://www.closetworld.com/products/kids-closets",
+  "http_code": 200,
+  "title": [
+   "Custom Kids' Closets That Grow With Them | Closet World"
+  ],
+  "meta_description": [
+   "Design a child's closet that adapts as they grow, with adjustable shelving, expandable rods, and playful custom organization. Book a free in-home design consultation."
+  ],
+  "h1": [
+   "A kids' closet that grows with them"
+  ],
+  "nr_h1": 1,
+  "canonical": "https://www.closetworld.com/products/kids-closets",
+  "page_is_noindex": false,
+  "compliant": true,
+  "is_in_sitemap": true,
+  "jsonld_schema_types": [
+   "AdministrativeArea",
+   "Answer",
+   "Brand",
+   "BreadcrumbList",
+   "EntryPoint",
+   "FAQPage",
+   "HowTo",
+   "HowToStep",
+   "ListItem",
+   "Offer",
+   "Organization",
+   "Question",
+   "QuoteAction",
+   "Service"
+  ],
+  "incoming_links": 1008,
+  "content_nr_word": 3546
+ },
+ {
+  "url": "https://www.closetworld.com/garage-flooring",
+  "http_code": 200,
+  "title": [
+   "Custom Garage Flooring | Closet World"
+  ],
+  "meta_description": [
+   "Upgrade your garage with Closet World's FloorTec\u2122 flooring. Durable RibTile\u2122 and LexTile\u2122 designs in custom colors and patterns, professionally installed."
+  ],
+  "h1": [
+   "The floor is yours: custom FloorTec\u2122 garage flooring"
+  ],
+  "nr_h1": 1,
+  "canonical": "https://www.closetworld.com/garage-flooring",
+  "page_is_noindex": false,
+  "compliant": true,
+  "is_in_sitemap": true,
+  "jsonld_schema_types": [
+   "AdministrativeArea",
+   "BreadcrumbList",
+   "EntryPoint",
+   "ImageObject",
+   "ListItem",
+   "Offer",
+   "OfferCatalog",
+   "Organization",
+   "QuoteAction",
+   "Service",
+   "WebPage",
+   "WebSite"
+  ],
+  "incoming_links": 1008,
+  "content_nr_word": 2543
+ },
+ {
+  "url": "https://www.closetworld.com/products/linen-closets",
+  "http_code": 200,
+  "title": [
+   "Custom Linen Closets: Organized Storage | Closet World"
+  ],
+  "meta_description": [
+   "Design a custom linen closet with adjustable shelving, drawers, and labeled baskets to keep towels and bedding organized."
+  ],
+  "h1": [
+   "Custom linen closets to refresh your home"
+  ],
+  "nr_h1": 1,
+  "canonical": "https://www.closetworld.com/products/linen-closets",
+  "page_is_noindex": false,
+  "compliant": true,
+  "is_in_sitemap": true,
+  "jsonld_schema_types": [
+   "AdministrativeArea",
+   "Answer",
+   "Brand",
+   "BreadcrumbList",
+   "EntryPoint",
+   "FAQPage",
+   "ListItem",
+   "Offer",
+   "Organization",
+   "Question",
+   "QuoteAction",
+   "Service"
+  ],
+  "incoming_links": 1008,
+  "content_nr_word": 3633
+ },
+ {
+  "url": "https://www.closetworld.com/products/hallway-closets",
+  "http_code": 200,
+  "title": [
+   "Custom Hallway Closets for Maximum Storage | Closet World"
+  ],
+  "meta_description": [
+   "Turn wasted hallway space into smart storage with a custom hall closet. Choose finishes, shelving, and organizers built for coats, linens, and more."
+  ],
+  "h1": [
+   "Hallway closets: smart storage in every step"
+  ],
+  "nr_h1": 1,
+  "canonical": "https://www.closetworld.com/products/hallway-closets",
+  "page_is_noindex": false,
+  "compliant": true,
+  "is_in_sitemap": true,
+  "jsonld_schema_types": [
+   "AdministrativeArea",
+   "Answer",
+   "Brand",
+   "BreadcrumbList",
+   "EntryPoint",
+   "FAQPage",
+   "ListItem",
+   "Offer",
+   "Organization",
+   "Question",
+   "QuoteAction",
+   "Service"
+  ],
+  "incoming_links": 1008,
+  "content_nr_word": 3370
+ },
+ {
+  "url": "https://www.closetworld.com/specialty/mudrooms",
+  "http_code": 200,
+  "title": [
+   "Modular Mudroom Cabinets & Storage | Closet World"
+  ],
+  "meta_description": [
+   "Custom modular mudroom cabinets help tame shoes, bags, coats & clutter. Get organized today."
+  ],
+  "h1": [
+   "Modular mudroom cabinets built to tame everyday entryway chaos"
+  ],
+  "nr_h1": 1,
+  "canonical": "https://www.closetworld.com/specialty/mudrooms",
+  "page_is_noindex": false,
+  "compliant": true,
+  "is_in_sitemap": true,
+  "jsonld_schema_types": [
+   "AdministrativeArea",
+   "Answer",
+   "Brand",
+   "BreadcrumbList",
+   "EntryPoint",
+   "FAQPage",
+   "ListItem",
+   "Offer",
+   "Organization",
+   "Question",
+   "QuoteAction",
+   "Service"
+  ],
+  "incoming_links": 1008,
+  "content_nr_word": 2212
+ },
+ {
+  "url": "https://www.closetworld.com/products/wardrobe-closets",
+  "http_code": 200,
+  "title": [
+   "Custom Wardrobe Closets | Closet World"
+  ],
+  "meta_description": [
+   "Add a wardrobe closet to any space with Closet World. Free-standing wardrobe storage with hanging space, drawers, and shelving in 30+ finishes."
+  ],
+  "h1": [
+   "Wardrobe closets: redefined for any room"
+  ],
+  "nr_h1": 1,
+  "canonical": "https://www.closetworld.com/products/wardrobe-closets",
+  "page_is_noindex": false,
+  "compliant": true,
+  "is_in_sitemap": true,
+  "jsonld_schema_types": [
+   "AdministrativeArea",
+   "Answer",
+   "Brand",
+   "BreadcrumbList",
+   "EntryPoint",
+   "FAQPage",
+   "HowTo",
+   "HowToStep",
+   "ListItem",
+   "Offer",
+   "Organization",
+   "Question",
+   "QuoteAction",
+   "Service"
+  ],
+  "incoming_links": 1008,
+  "content_nr_word": 3684
+ },
+ {
+  "url": "https://www.closetworld.com/products/murphy-beds",
+  "http_code": 200,
+  "title": [
+   "Custom Murphy Beds & Wall Beds by BedTec\u2122 | Closet World"
+  ],
+  "meta_description": [
+   "Maximize your space with a custom Murphy bed from Closet World. Sturdy wall-bed hardware, stylish cabinetry, and finishes designed to match your room."
+  ],
+  "h1": [
+   "Custom Murphy beds that maximize space"
+  ],
+  "nr_h1": 1,
+  "canonical": "https://www.closetworld.com/products/murphy-beds",
+  "page_is_noindex": false,
+  "compliant": true,
+  "is_in_sitemap": true,
+  "jsonld_schema_types": [
+   "AdministrativeArea",
+   "Answer",
+   "Brand",
+   "BreadcrumbList",
+   "EntryPoint",
+   "FAQPage",
+   "ItemList",
+   "ListItem",
+   "Offer",
+   "Organization",
+   "Question",
+   "QuoteAction",
+   "Service"
+  ],
+  "incoming_links": 1008,
+  "content_nr_word": 3626
+ },
+ {
+  "url": "https://www.closetworld.com/products/kids-bedrooms",
+  "http_code": 200,
+  "title": [
+   "Custom Kids' Bedroom Storage & Design | Closet World"
+  ],
+  "meta_description": [
+   "Design a custom kids bedroom that blends sleep, play, and storage in one space. Explore collections, finishes, and free in-home design consultations."
+  ],
+  "h1": [
+   "Children's bedrooms built for big dreams"
+  ],
+  "nr_h1": 1,
+  "canonical": "https://www.closetworld.com/products/kids-bedrooms",
+  "page_is_noindex": false,
+  "compliant": true,
+  "is_in_sitemap": true,
+  "jsonld_schema_types": [
+   "AdministrativeArea",
+   "Answer",
+   "Brand",
+   "BreadcrumbList",
+   "EntryPoint",
+   "FAQPage",
+   "ListItem",
+   "Offer",
+   "Organization",
+   "Question",
+   "QuoteAction",
+   "Service"
+  ],
+  "incoming_links": 1008,
+  "content_nr_word": 3274
+ },
+ {
+  "url": "https://www.closetworld.com/products/reach-in-closets",
+  "http_code": 200,
+  "title": [
+   "Custom Reach-In Closet Organization Systems | Closet World"
+  ],
+  "meta_description": [
+   "Custom reach-in closet systems designed to maximize storage in small spaces. Explore finishes, shelving, and drawers built to keep every item in reach."
+  ],
+  "h1": [
+   "Custom reach-in closets built to reach a new level of living"
+  ],
+  "nr_h1": 1,
+  "canonical": "https://www.closetworld.com/products/reach-in-closets",
+  "page_is_noindex": false,
+  "compliant": true,
+  "is_in_sitemap": true,
+  "jsonld_schema_types": [
+   "AdministrativeArea",
+   "Answer",
+   "Brand",
+   "BreadcrumbList",
+   "EntryPoint",
+   "FAQPage",
+   "HowTo",
+   "HowToStep",
+   "ListItem",
+   "Offer",
+   "Organization",
+   "Question",
+   "QuoteAction",
+   "Service"
+  ],
+  "incoming_links": 1008,
+  "content_nr_word": 4085
+ },
+ {
+  "url": "https://www.closetworld.com/products/entryway-closets",
+  "http_code": 200,
+  "title": [
+   "Custom Entryway Closet Systems & Storage | Closet World"
+  ],
+  "meta_description": [
+   "Keep coats, shoes, and bags under control with a custom entryway closet from Closet World. Pick your layout and finishes, then book a free design consult."
+  ],
+  "h1": [
+   "Custom entryway closets that make coming home effortless"
+  ],
+  "nr_h1": 1,
+  "canonical": "https://www.closetworld.com/products/entryway-closets",
+  "page_is_noindex": false,
+  "compliant": true,
+  "is_in_sitemap": true,
+  "jsonld_schema_types": [
+   "AdministrativeArea",
+   "Answer",
+   "Brand",
+   "BreadcrumbList",
+   "EntryPoint",
+   "FAQPage",
+   "ListItem",
+   "Offer",
+   "Organization",
+   "Question",
+   "QuoteAction",
+   "Service"
+  ],
+  "incoming_links": 1008,
+  "content_nr_word": 3613
+ },
+ {
+  "url": "https://www.closetworld.com/rooms/garages",
+  "http_code": 200,
+  "title": [
+   "Custom Garage Storage & Organization Systems | Closet World"
+  ],
+  "meta_description": [
+   "Custom garage storage systems with cabinets, workbenches and wall organizers, designed for your garage. Book a free in-home design visit with Closet World."
+  ],
+  "h1": [
+   "Custom garage storage systems built to maximize space"
+  ],
+  "nr_h1": 1,
+  "canonical": "https://www.closetworld.com/rooms/garages",
+  "page_is_noindex": false,
+  "compliant": true,
+  "is_in_sitemap": true,
+  "jsonld_schema_types": [
+   "AdministrativeArea",
+   "Answer",
+   "BreadcrumbList",
+   "EntryPoint",
+   "FAQPage",
+   "ImageObject",
+   "ListItem",
+   "Offer",
+   "OfferCatalog",
+   "Organization",
+   "Question",
+   "QuoteAction",
+   "Service",
+   "WebPage",
+   "WebSite"
+  ],
+  "incoming_links": 1008,
+  "content_nr_word": 3363
+ },
+ {
+  "url": "https://www.closetworld.com/rooms/offices",
+  "http_code": 200,
+  "title": [
+   "Office Storage and Organizing Solutions | Closet World"
+  ],
+  "meta_description": [
+   "Office storage and built-in desks designed for your space with cabinets, bookshelves and Murphy beds."
+  ],
+  "h1": [
+   "Office storage systems that work overtime"
+  ],
+  "nr_h1": 1,
+  "canonical": "https://www.closetworld.com/rooms/offices",
+  "page_is_noindex": false,
+  "compliant": true,
+  "is_in_sitemap": true,
+  "jsonld_schema_types": [
+   "AdministrativeArea",
+   "Answer",
+   "BreadcrumbList",
+   "EntryPoint",
+   "FAQPage",
+   "ImageObject",
+   "ListItem",
+   "Offer",
+   "OfferCatalog",
+   "Organization",
+   "Question",
+   "QuoteAction",
+   "Service",
+   "WebPage",
+   "WebSite"
+  ],
+  "incoming_links": 1008,
+  "content_nr_word": 2772
+ },
+ {
+  "url": "https://www.closetworld.com/rooms/custom-storage",
+  "http_code": 200,
+  "title": [
+   "Custom Storage Solutions for Any Room | Closet World"
+  ],
+  "meta_description": [
+   "Custom storage solutions for every room: pantry, laundry, mudroom, kids rooms, and libraries"
+  ],
+  "h1": [
+   "Custom storage solutions for any room"
+  ],
+  "nr_h1": 1,
+  "canonical": "https://www.closetworld.com/rooms/custom-storage",
+  "page_is_noindex": false,
+  "compliant": true,
+  "is_in_sitemap": true,
+  "jsonld_schema_types": [
+   "AdministrativeArea",
+   "Answer",
+   "BreadcrumbList",
+   "EntryPoint",
+   "FAQPage",
+   "ImageObject",
+   "ListItem",
+   "Offer",
+   "OfferCatalog",
+   "Organization",
+   "Question",
+   "QuoteAction",
+   "Service",
+   "WebPage",
+   "WebSite"
+  ],
+  "incoming_links": 1008,
+  "content_nr_word": 2685
+ },
+ {
+  "url": "https://www.closetworld.com/locations/las-vegas",
+  "http_code": 200,
+  "title": [
+   "Custom Closets Las Vegas | Closet World"
+  ],
+  "meta_description": [
+   "Custom closets, garage cabinets, pantries and Murphy beds in Las Vegas, Henderson and North Las Vegas. Book a free in-home design consultation."
+  ],
+  "h1": [
+   "Closet World Las Vegas"
+  ],
+  "nr_h1": 1,
+  "canonical": "https://www.closetworld.com/locations/las-vegas",
+  "page_is_noindex": false,
+  "compliant": true,
+  "is_in_sitemap": true,
+  "jsonld_schema_types": [
+   "AdministrativeArea",
+   "AggregateRating",
+   "BreadcrumbList",
+   "GeoCoordinates",
+   "HomeAndConstructionBusiness",
+   "ListItem",
+   "LocalBusiness",
+   "OpeningHoursSpecification",
+   "Organization",
+   "PostalAddress"
+  ],
+  "incoming_links": 14,
+  "content_nr_word": 3009
+ },
+ {
+  "url": "https://www.closetworld.com/near/orange-county",
+  "http_code": 200,
+  "title": [
+   "Custom Closets in Orange County, CA | Closet World"
+  ],
+  "meta_description": [
+   "Custom closets for Orange County homes, from Irvine and Mission Viejo originals to Eichlers in Orange. Free in-home design; install in as little as 9 days."
+  ],
+  "h1": [
+   "Custom Closets in Orange County, CA"
+  ],
+  "nr_h1": 1,
+  "canonical": "https://www.closetworld.com/near/orange-county",
+  "page_is_noindex": false,
+  "compliant": true,
+  "is_in_sitemap": true,
+  "jsonld_schema_types": [
+   "AdministrativeArea",
+   "Answer",
+   "BreadcrumbList",
+   "FAQPage",
+   "GeoCoordinates",
+   "ListItem",
+   "Question",
+   "Service"
+  ],
+  "incoming_links": 16,
+  "content_nr_word": 1986
+ },
+ {
+  "url": "https://www.closetworld.com/near/san-jose",
+  "http_code": 200,
+  "title": [
+   "Custom Closets in San Jose, CA | Closet World"
+  ],
+  "meta_description": [
+   "Custom closets, home offices and garage cabinets for San Jose Eichlers and Silicon Valley homes. Free in-home design visit; install in as little as 9 days."
+  ],
+  "h1": [
+   "Custom Closets in San Jose & Silicon Valley"
+  ],
+  "nr_h1": 1,
+  "canonical": "https://www.closetworld.com/near/san-jose",
+  "page_is_noindex": false,
+  "compliant": true,
+  "is_in_sitemap": true,
+  "jsonld_schema_types": [
+   "AdministrativeArea",
+   "Answer",
+   "BreadcrumbList",
+   "FAQPage",
+   "GeoCoordinates",
+   "ListItem",
+   "Question",
+   "Service"
+  ],
+  "incoming_links": 9,
+  "content_nr_word": 1913
+ },
+ {
+  "url": "https://www.closetworld.com/near/el-cajon",
+  "http_code": 200,
+  "title": [
+   "Custom Closets in El Cajon, CA | Closet World"
+  ],
+  "meta_description": [
+   "Custom closets and garage cabinets for El Cajon homes, from Fletcher Hills to Main Street. Free in-home design; install in as little as 9 days."
+  ],
+  "h1": [
+   "Custom Closets & Organizers in El Cajon, CA"
+  ],
+  "nr_h1": 1,
+  "canonical": "https://www.closetworld.com/near/el-cajon",
+  "page_is_noindex": false,
+  "compliant": true,
+  "is_in_sitemap": true,
+  "jsonld_schema_types": [
+   "Answer",
+   "BreadcrumbList",
+   "City",
+   "FAQPage",
+   "GeoCoordinates",
+   "ListItem",
+   "Question",
+   "Service"
+  ],
+  "incoming_links": 1,
+  "content_nr_word": 1935
+ },
+ {
+  "url": "https://www.closetworld.com/near/south-bay-long-beach",
+  "http_code": 200,
+  "title": [
+   "Custom Closets in South Bay & Long Beach | Closet World"
+  ],
+  "meta_description": [
+   "Custom closets for South Bay beach homes and Long Beach Craftsman and Spanish Revival houses. Free in-home design; install in as little as 9 days."
+  ],
+  "h1": [
+   "Custom Closets in South Bay & Long Beach"
+  ],
+  "nr_h1": 1,
+  "canonical": "https://www.closetworld.com/near/south-bay-long-beach",
+  "page_is_noindex": false,
+  "compliant": true,
+  "is_in_sitemap": true,
+  "jsonld_schema_types": [
+   "AdministrativeArea",
+   "Answer",
+   "BreadcrumbList",
+   "FAQPage",
+   "GeoCoordinates",
+   "ListItem",
+   "Question",
+   "Service"
+  ],
+  "incoming_links": 6,
+  "content_nr_word": 2011
+ },
+ {
+  "url": "https://www.closetworld.com/near/sacramento",
+  "http_code": 200,
+  "title": [
+   "Custom Closets in Sacramento, CA | Closet World"
+  ],
+  "meta_description": [
+   "Custom closets and garage cabinets for Sacramento homes, from 1930s Land Park cottages to newer suburbs. Free in-home design, installed in as little as 9 days."
+  ],
+  "h1": [
+   "Custom Closets in Sacramento, CA"
+  ],
+  "nr_h1": 1,
+  "canonical": "https://www.closetworld.com/near/sacramento",
+  "page_is_noindex": false,
+  "compliant": true,
+  "is_in_sitemap": true,
+  "jsonld_schema_types": [
+   "AdministrativeArea",
+   "Answer",
+   "BreadcrumbList",
+   "FAQPage",
+   "GeoCoordinates",
+   "ListItem",
+   "Question",
+   "Service"
+  ],
+  "incoming_links": 9,
+  "content_nr_word": 1970
+ },
+ {
+  "url": "https://www.closetworld.com/near/carlsbad",
+  "http_code": 200,
+  "title": [
+   "Custom Closets in Carlsbad, CA | Closet World"
+  ],
+  "meta_description": [
+   "Closets and garage storage for Carlsbad homes in Olde Carlsbad, La Costa, Aviara and Bressi Ranch. Free in-home design; install in as little as 9 days."
+  ],
+  "h1": [
+   "Custom Closets & Organizers in Carlsbad, CA"
+  ],
+  "nr_h1": 1,
+  "canonical": "https://www.closetworld.com/near/carlsbad",
+  "page_is_noindex": false,
+  "compliant": true,
+  "is_in_sitemap": true,
+  "jsonld_schema_types": [
+   "Answer",
+   "BreadcrumbList",
+   "City",
+   "FAQPage",
+   "GeoCoordinates",
+   "ListItem",
+   "Question",
+   "Service"
+  ],
+  "incoming_links": 2,
+  "content_nr_word": 2012
+ },
+ {
+  "url": "https://www.closetworld.com/near/central-valley",
+  "http_code": 200,
+  "title": [
+   "Custom Closets in the Central Valley | Closet World"
+  ],
+  "meta_description": [
+   "Custom closets, pantries and garage cabinets for Tracy, Mountain House, Stockton and Modesto homes. Free in-home design, installed in as little as 9 days."
+  ],
+  "h1": [
+   "Custom Closets in the Central Valley"
+  ],
+  "nr_h1": 1,
+  "canonical": "https://www.closetworld.com/near/central-valley",
+  "page_is_noindex": false,
+  "compliant": true,
+  "is_in_sitemap": true,
+  "jsonld_schema_types": [
+   "AdministrativeArea",
+   "Answer",
+   "BreadcrumbList",
+   "FAQPage",
+   "GeoCoordinates",
+   "ListItem",
+   "Question",
+   "Service"
+  ],
+  "incoming_links": 6,
+  "content_nr_word": 1989
+ },
+ {
+  "url": "https://www.closetworld.com/near/ventura-county",
+  "http_code": 200,
+  "title": [
+   "Custom Closets in Ventura County, CA | Closet World"
+  ],
+  "meta_description": [
+   "Custom closets and garage cabinets for Ventura County homes, from Conejo Valley classics to Simi Valley and Camarillo. Install in as little as 9 days."
+  ],
+  "h1": [
+   "Custom Closets in Ventura County, CA"
+  ],
+  "nr_h1": 1,
+  "canonical": "https://www.closetworld.com/near/ventura-county",
+  "page_is_noindex": false,
+  "compliant": true,
+  "is_in_sitemap": true,
+  "jsonld_schema_types": [
+   "AdministrativeArea",
+   "Answer",
+   "BreadcrumbList",
+   "FAQPage",
+   "GeoCoordinates",
+   "ListItem",
+   "Question",
+   "Service"
+  ],
+  "incoming_links": 6,
+  "content_nr_word": 1993
+ },
+ {
+  "url": "https://www.closetworld.com/near/la-mesa",
+  "http_code": 200,
+  "title": [
+   "Custom Closets in La Mesa, CA | Closet World"
+  ],
+  "meta_description": [
+   "Custom closets and garage cabinets for La Mesa homes, from the Village to Mount Nebo. Free in-home design; install in as little as 9 days."
+  ],
+  "h1": [
+   "Custom Closets & Organizers in La Mesa, CA"
+  ],
+  "nr_h1": 1,
+  "canonical": "https://www.closetworld.com/near/la-mesa",
+  "page_is_noindex": false,
+  "compliant": true,
+  "is_in_sitemap": true,
+  "jsonld_schema_types": [
+   "Answer",
+   "BreadcrumbList",
+   "City",
+   "FAQPage",
+   "GeoCoordinates",
+   "ListItem",
+   "Question",
+   "Service"
+  ],
+  "incoming_links": 1,
+  "content_nr_word": 2011
+ },
+ {
+  "url": "https://www.closetworld.com/near/encinitas",
+  "http_code": 200,
+  "title": [
+   "Custom Closets in Encinitas, CA | Closet World"
+  ],
+  "meta_description": [
+   "Custom closets and garage cabinets for Encinitas homes, from Leucadia to Olivenhain. Free in-home design; install in as little as 9 days."
+  ],
+  "h1": [
+   "Custom Closets & Organizers in Encinitas, CA"
+  ],
+  "nr_h1": 1,
+  "canonical": "https://www.closetworld.com/near/encinitas",
+  "page_is_noindex": false,
+  "compliant": true,
+  "is_in_sitemap": true,
+  "jsonld_schema_types": [
+   "Answer",
+   "BreadcrumbList",
+   "City",
+   "FAQPage",
+   "GeoCoordinates",
+   "ListItem",
+   "Question",
+   "Service"
+  ],
+  "incoming_links": 1,
+  "content_nr_word": 1921
+ },
+ {
+  "url": "https://www.closetworld.com/near/north-las-vegas",
+  "http_code": 200,
+  "title": [
+   "Custom Closets in North Las Vegas, NV | Closet World"
+  ],
+  "meta_description": [
+   "Closet and garage storage for North Las Vegas houses, from Old Town to Eldorado and Aliante. Free in-home design; install in as little as 9 days."
+  ],
+  "h1": [
+   "Custom Closets & Organizers in North Las Vegas, NV"
+  ],
+  "nr_h1": 1,
+  "canonical": "https://www.closetworld.com/near/north-las-vegas",
+  "page_is_noindex": false,
+  "compliant": true,
+  "is_in_sitemap": true,
+  "jsonld_schema_types": [
+   "Answer",
+   "BreadcrumbList",
+   "City",
+   "FAQPage",
+   "GeoCoordinates",
+   "ListItem",
+   "Question",
+   "Service"
+  ],
+  "incoming_links": 0,
+  "content_nr_word": 2003
+ },
+ {
+  "url": "https://www.closetworld.com/near/chula-vista",
+  "http_code": 200,
+  "title": [
+   "Custom Closets in Chula Vista, CA | Closet World"
+  ],
+  "meta_description": [
+   "Custom closets and garage cabinets for Chula Vista homes, from Third Avenue to Eastlake. Free in-home design; install in as little as 9 days."
+  ],
+  "h1": [
+   "Custom Closets & Organizers in Chula Vista, CA"
+  ],
+  "nr_h1": 1,
+  "canonical": "https://www.closetworld.com/near/chula-vista",
+  "page_is_noindex": false,
+  "compliant": true,
+  "is_in_sitemap": true,
+  "jsonld_schema_types": [
+   "Answer",
+   "BreadcrumbList",
+   "City",
+   "FAQPage",
+   "GeoCoordinates",
+   "ListItem",
+   "Question",
+   "Service"
+  ],
+  "incoming_links": 1,
+  "content_nr_word": 2034
+ },
+ {
+  "url": "https://www.closetworld.com/near/east-bay",
+  "http_code": 200,
+  "title": [
+   "Custom Closets in the East Bay, CA | Closet World"
+  ],
+  "meta_description": [
+   "Custom closets for East Bay homes, from Berkeley bungalows to Tri-Valley walk-ins, designed by our Hayward team. Install in as little as 9 days."
+  ],
+  "h1": [
+   "Custom Closets in the East Bay"
+  ],
+  "nr_h1": 1,
+  "canonical": "https://www.closetworld.com/near/east-bay",
+  "page_is_noindex": false,
+  "compliant": true,
+  "is_in_sitemap": true,
+  "jsonld_schema_types": [
+   "AdministrativeArea",
+   "Answer",
+   "BreadcrumbList",
+   "FAQPage",
+   "GeoCoordinates",
+   "ListItem",
+   "Question",
+   "Service"
+  ],
+  "incoming_links": 12,
+  "content_nr_word": 1985
+ },
+ {
+  "url": "https://www.closetworld.com/near/san-fernando-valley",
+  "http_code": 200,
+  "title": [
+   "Custom Closets in San Fernando Valley | Closet World"
+  ],
+  "meta_description": [
+   "Custom closets and garage cabinets for San Fernando Valley ranch homes, from Northridge to Sherman Oaks. Free in-home design and install in as little as 9 days."
+  ],
+  "h1": [
+   "Custom Closets in the San Fernando Valley"
+  ],
+  "nr_h1": 1,
+  "canonical": "https://www.closetworld.com/near/san-fernando-valley",
+  "page_is_noindex": false,
+  "compliant": true,
+  "is_in_sitemap": true,
+  "jsonld_schema_types": [
+   "AdministrativeArea",
+   "Answer",
+   "BreadcrumbList",
+   "FAQPage",
+   "GeoCoordinates",
+   "ListItem",
+   "Question",
+   "Service"
+  ],
+  "incoming_links": 7,
+  "content_nr_word": 1938
+ },
+ {
+  "url": "https://www.closetworld.com/near/inland-empire",
+  "http_code": 200,
+  "title": [
+   "Custom Closets in the Inland Empire | Closet World"
+  ],
+  "meta_description": [
+   "Custom closets and garage cabinets for Inland Empire homes, from new Eastvale builds to Redlands classics. Free in-home design; install in as little as 9 days."
+  ],
+  "h1": [
+   "Custom Closets in the Inland Empire"
+  ],
+  "nr_h1": 1,
+  "canonical": "https://www.closetworld.com/near/inland-empire",
+  "page_is_noindex": false,
+  "compliant": true,
+  "is_in_sitemap": true,
+  "jsonld_schema_types": [
+   "AdministrativeArea",
+   "Answer",
+   "BreadcrumbList",
+   "FAQPage",
+   "GeoCoordinates",
+   "ListItem",
+   "Question",
+   "Service"
+  ],
+  "incoming_links": 13,
+  "content_nr_word": 1995
+ },
+ {
+  "url": "https://www.closetworld.com/near/san-francisco",
+  "http_code": 200,
+  "title": [
+   "Custom Closets in San Francisco, CA | Closet World"
+  ],
+  "meta_description": [
+   "Custom closets for San Francisco Victorians, Edwardian flats and Sunset District homes, designed with our Hayward team. Install in as little as 9 days."
+  ],
+  "h1": [
+   "Custom Closets in San Francisco"
+  ],
+  "nr_h1": 1,
+  "canonical": "https://www.closetworld.com/near/san-francisco",
+  "page_is_noindex": false,
+  "compliant": true,
+  "is_in_sitemap": true,
+  "jsonld_schema_types": [
+   "AdministrativeArea",
+   "Answer",
+   "BreadcrumbList",
+   "FAQPage",
+   "GeoCoordinates",
+   "ListItem",
+   "Question",
+   "Service"
+  ],
+  "incoming_links": 9,
+  "content_nr_word": 1968
+ },
+ {
+  "url": "https://www.closetworld.com/near/coachella-valley",
+  "http_code": 200,
+  "title": [
+   "Custom Closets in Coachella Valley | Closet World"
+  ],
+  "meta_description": [
+   "Custom closets, garage cabinets and offices for Coachella Valley homes, from Palm Springs modern to Palm Desert. In-home design; install in as little as 9 days."
+  ],
+  "h1": [
+   "Custom Closets in the Coachella Valley"
+  ],
+  "nr_h1": 1,
+  "canonical": "https://www.closetworld.com/near/coachella-valley",
+  "page_is_noindex": false,
+  "compliant": true,
+  "is_in_sitemap": true,
+  "jsonld_schema_types": [
+   "AdministrativeArea",
+   "Answer",
+   "BreadcrumbList",
+   "FAQPage",
+   "GeoCoordinates",
+   "ListItem",
+   "Question",
+   "Service"
+  ],
+  "incoming_links": 4,
+  "content_nr_word": 1944
+ },
+ {
+  "url": "https://www.closetworld.com/near/los-angeles",
+  "http_code": 200,
+  "title": [
+   "Custom Closets in Los Angeles, CA | Closet World"
+  ],
+  "meta_description": [
+   "Custom closets for Los Angeles homes, from 1920s Spanish Revival bungalows to newer builds. Free in-home design, installed in as little as 9 days."
+  ],
+  "h1": [
+   "Custom Closets in Los Angeles, CA"
+  ],
+  "nr_h1": 1,
+  "canonical": "https://www.closetworld.com/near/los-angeles",
+  "page_is_noindex": false,
+  "compliant": true,
+  "is_in_sitemap": true,
+  "jsonld_schema_types": [
+   "AdministrativeArea",
+   "Answer",
+   "BreadcrumbList",
+   "FAQPage",
+   "GeoCoordinates",
+   "ListItem",
+   "Question",
+   "Service"
+  ],
+  "incoming_links": 15,
+  "content_nr_word": 2006
+ },
+ {
+  "url": "https://www.closetworld.com/near/oceanside",
+  "http_code": 200,
+  "title": [
+   "Custom Closets in Oceanside, CA | Closet World"
+  ],
+  "meta_description": [
+   "Custom closets and garage cabinets for Oceanside homes, from the pier area to Rancho del Oro. Free in-home design; install in as little as 9 days."
+  ],
+  "h1": [
+   "Custom Closets & Organizers in Oceanside, CA"
+  ],
+  "nr_h1": 1,
+  "canonical": "https://www.closetworld.com/near/oceanside",
+  "page_is_noindex": false,
+  "compliant": true,
+  "is_in_sitemap": true,
+  "jsonld_schema_types": [
+   "Answer",
+   "BreadcrumbList",
+   "City",
+   "FAQPage",
+   "GeoCoordinates",
+   "ListItem",
+   "Question",
+   "Service"
+  ],
+  "incoming_links": 2,
+  "content_nr_word": 1990
+ },
+ {
+  "url": "https://www.closetworld.com/near/temecula",
+  "http_code": 200,
+  "title": [
+   "Custom Closets in Temecula, CA | Closet World"
+  ],
+  "meta_description": [
+   "Custom closets and garage cabinets for Temecula homes, from Meadowview to Harveston. Free in-home design; install in as little as 9 days."
+  ],
+  "h1": [
+   "Custom Closets & Organizers in Temecula, CA"
+  ],
+  "nr_h1": 1,
+  "canonical": "https://www.closetworld.com/near/temecula",
+  "page_is_noindex": false,
+  "compliant": true,
+  "is_in_sitemap": true,
+  "jsonld_schema_types": [
+   "Answer",
+   "BreadcrumbList",
+   "City",
+   "FAQPage",
+   "GeoCoordinates",
+   "ListItem",
+   "Question",
+   "Service"
+  ],
+  "incoming_links": 1,
+  "content_nr_word": 1975
+ },
+ {
+  "url": "https://www.closetworld.com/near/escondido",
+  "http_code": 200,
+  "title": [
+   "Custom Closets in Escondido, CA | Closet World"
+  ],
+  "meta_description": [
+   "Custom closets and garage cabinets for Escondido homes, from Old Escondido to Hidden Meadows. Free in-home design; install in as little as 9 days."
+  ],
+  "h1": [
+   "Custom Closets & Organizers in Escondido, CA"
+  ],
+  "nr_h1": 1,
+  "canonical": "https://www.closetworld.com/near/escondido",
+  "page_is_noindex": false,
+  "compliant": true,
+  "is_in_sitemap": true,
+  "jsonld_schema_types": [
+   "Answer",
+   "BreadcrumbList",
+   "City",
+   "FAQPage",
+   "GeoCoordinates",
+   "ListItem",
+   "Question",
+   "Service"
+  ],
+  "incoming_links": 1,
+  "content_nr_word": 1940
+ },
+ {
+  "url": "https://www.closetworld.com/near/henderson",
+  "http_code": 200,
+  "title": [
+   "Custom Closets in Henderson, NV | Closet World"
+  ],
+  "meta_description": [
+   "Custom closets and garage cabinets for Henderson homes, from Water Street to Green Valley and Anthem. Free in-home design; install in as little as 9 days."
+  ],
+  "h1": [
+   "Custom Closets & Organizers in Henderson, NV"
+  ],
+  "nr_h1": 1,
+  "canonical": "https://www.closetworld.com/near/henderson",
+  "page_is_noindex": false,
+  "compliant": true,
+  "is_in_sitemap": true,
+  "jsonld_schema_types": [
+   "Answer",
+   "BreadcrumbList",
+   "City",
+   "FAQPage",
+   "GeoCoordinates",
+   "ListItem",
+   "Question",
+   "Service"
+  ],
+  "incoming_links": 0,
+  "content_nr_word": 2012
+ },
+ {
+  "url": "https://www.closetworld.com/near/summerlin",
+  "http_code": 200,
+  "title": [
+   "Custom Closets in Summerlin, NV | Closet World"
+  ],
+  "meta_description": [
+   "Summerlin homes get custom closets and garage cabinets, from The Pueblo to The Paseos and The Ridges. Free in-home design; install in as little as 9 days."
+  ],
+  "h1": [
+   "Custom Closets & Organizers in Summerlin, NV"
+  ],
+  "nr_h1": 1,
+  "canonical": "https://www.closetworld.com/near/summerlin",
+  "page_is_noindex": false,
+  "compliant": true,
+  "is_in_sitemap": true,
+  "jsonld_schema_types": [
+   "Answer",
+   "BreadcrumbList",
+   "City",
+   "FAQPage",
+   "GeoCoordinates",
+   "ListItem",
+   "Question",
+   "Service"
+  ],
+  "incoming_links": 0,
+  "content_nr_word": 2011
+ },
+ {
+  "url": "https://www.closetworld.com/near/boulder-city",
+  "http_code": 200,
+  "title": [
+   "Custom Closets in Boulder City, NV | Closet World"
+  ],
+  "meta_description": [
+   "Closet and garage storage built for Boulder City homes, from the historic district to newer streets. Free in-home design; install in as little as 9 days."
+  ],
+  "h1": [
+   "Custom Closets & Organizers in Boulder City, NV"
+  ],
+  "nr_h1": 1,
+  "canonical": "https://www.closetworld.com/near/boulder-city",
+  "page_is_noindex": false,
+  "compliant": true,
+  "is_in_sitemap": true,
+  "jsonld_schema_types": [
+   "Answer",
+   "BreadcrumbList",
+   "City",
+   "FAQPage",
+   "GeoCoordinates",
+   "ListItem",
+   "Question",
+   "Service"
+  ],
+  "incoming_links": 0,
+  "content_nr_word": 2093
+ },
+ {
+  "url": "https://www.closetworld.com/locations/city-of-industry",
+  "http_code": 200,
+  "title": [
+   "Closet World | Factory in City of Industry, CA"
+  ],
+  "meta_description": [
+   "Every Closet World closet and garage system is built at our City of Industry factory. Not open to the public. Homeowners: book a free design visit."
+  ],
+  "h1": [
+   "Closet World - Factory, City of Industry"
+  ],
+  "nr_h1": 1,
+  "canonical": "https://www.closetworld.com/locations/city-of-industry",
+  "page_is_noindex": false,
+  "compliant": true,
+  "is_in_sitemap": true,
+  "jsonld_schema_types": [
+   "BreadcrumbList",
+   "GeoCoordinates",
+   "HomeAndConstructionBusiness",
+   "ListItem",
+   "LocalBusiness",
+   "OpeningHoursSpecification",
+   "Organization",
+   "PostalAddress"
+  ],
+  "incoming_links": 2,
+  "content_nr_word": 2917
+ },
+ {
+  "url": "https://www.closetworld.com/locations/whittier",
+  "http_code": 200,
+  "title": [
+   "Custom Closets Southern California | Closet World"
+  ],
+  "meta_description": [
+   "Custom closets, garage cabinets, pantries and Murphy beds in LA, Orange, Riverside and Ventura counties. Book a free in-home design consultation with Closet World."
+  ],
+  "h1": [
+   "Closet World Southern California"
+  ],
+  "nr_h1": 1,
+  "canonical": "https://www.closetworld.com/locations/whittier",
+  "page_is_noindex": false,
+  "compliant": true,
+  "is_in_sitemap": true,
+  "jsonld_schema_types": [
+   "AggregateRating",
+   "BreadcrumbList",
+   "City",
+   "GeoCoordinates",
+   "HomeAndConstructionBusiness",
+   "ListItem",
+   "LocalBusiness",
+   "OpeningHoursSpecification",
+   "Organization",
+   "PostalAddress"
+  ],
+  "incoming_links": 5,
+  "content_nr_word": 3012
+ },
+ {
+  "url": "https://www.closetworld.com/locations/hayward",
+  "http_code": 200,
+  "title": [
+   "Custom Closets Northern California | Closet World"
+  ],
+  "meta_description": [
+   "Custom closets, garage cabinets, pantries and Murphy beds in the Bay Area, Sacramento and Central Valley. Book a free in-home design consultation."
+  ],
+  "h1": [
+   "Closet World Northern California"
+  ],
+  "nr_h1": 1,
+  "canonical": "https://www.closetworld.com/locations/hayward",
+  "page_is_noindex": false,
+  "compliant": true,
+  "is_in_sitemap": true,
+  "jsonld_schema_types": [
+   "AggregateRating",
+   "BreadcrumbList",
+   "City",
+   "GeoCoordinates",
+   "HomeAndConstructionBusiness",
+   "ListItem",
+   "LocalBusiness",
+   "OpeningHoursSpecification",
+   "Organization",
+   "PostalAddress"
+  ],
+  "incoming_links": 3,
+  "content_nr_word": 3037
+ },
+ {
+  "url": "https://www.closetworld.com/locations/vista",
+  "http_code": 200,
+  "title": [
+   "Custom Closets San Diego | Closet World"
+  ],
+  "meta_description": [
+   "Custom closets, garage cabinets, pantries and Murphy beds in San Diego County. Book a free in-home design consultation with Closet World."
+  ],
+  "h1": [
+   "Closet World San Diego"
+  ],
+  "nr_h1": 1,
+  "canonical": "https://www.closetworld.com/locations/vista",
+  "page_is_noindex": false,
+  "compliant": true,
+  "is_in_sitemap": true,
+  "jsonld_schema_types": [
+   "AggregateRating",
+   "BreadcrumbList",
+   "City",
+   "GeoCoordinates",
+   "HomeAndConstructionBusiness",
+   "ListItem",
+   "LocalBusiness",
+   "OpeningHoursSpecification",
+   "Organization",
+   "PostalAddress"
+  ],
+  "incoming_links": 3,
+  "content_nr_word": 2978
+ },
+ {
+  "url": "https://www.closetworld.com/near/closet-doors-las-vegas",
+  "http_code": 200,
+  "title": [
+   "Closet Doors in Las Vegas, NV | Closet World"
+  ],
+  "meta_description": [
+   "Sliding, bifold and mirror closet doors measured to your Las Vegas opening, from Paradise Palms to Summerlin. In-home estimate; install in as little as 9 days."
+  ],
+  "h1": [
+   "Custom Sliding & Closet Doors in Las Vegas"
+  ],
+  "nr_h1": 1,
+  "canonical": "https://www.closetworld.com/near/closet-doors-las-vegas",
+  "page_is_noindex": false,
+  "compliant": true,
+  "is_in_sitemap": true,
+  "jsonld_schema_types": [
+   "AdministrativeArea",
+   "Answer",
+   "BreadcrumbList",
+   "FAQPage",
+   "ListItem",
+   "Question",
+   "Service"
+  ],
+  "incoming_links": 2,
+  "content_nr_word": 1951
+ },
+ {
+  "url": "https://www.closetworld.com/near/murphy-beds-las-vegas",
+  "http_code": 200,
+  "title": [
+   "Murphy Beds in Las Vegas, NV | Closet World"
+  ],
+  "meta_description": [
+   "Murphy beds for Las Vegas guest rooms, casitas and home offices, designed in your home by Closet World. Estimate on the spot; install in as little as 9 days."
+  ],
+  "h1": [
+   "Murphy Beds & Wall Beds in Las Vegas, NV"
+  ],
+  "nr_h1": 1,
+  "canonical": "https://www.closetworld.com/near/murphy-beds-las-vegas",
+  "page_is_noindex": false,
+  "compliant": true,
+  "is_in_sitemap": true,
+  "jsonld_schema_types": [
+   "AdministrativeArea",
+   "Answer",
+   "BreadcrumbList",
+   "FAQPage",
+   "ListItem",
+   "Question",
+   "Service"
+  ],
+  "incoming_links": 2,
+  "content_nr_word": 1964
+ },
+ {
+  "url": "https://www.closetworld.com/near/garage-cabinets-las-vegas",
+  "http_code": 200,
+  "title": [
+   "Garage Cabinets in Las Vegas, NV | Closet World"
+  ],
+  "meta_description": [
+   "Garage cabinets for Las Vegas homes, planned for the way the valley uses its garages. Free in-home design; install in as little as 9 days."
+  ],
+  "h1": [
+   "Garage Cabinets in Las Vegas, NV"
+  ],
+  "nr_h1": 1,
+  "canonical": "https://www.closetworld.com/near/garage-cabinets-las-vegas",
+  "page_is_noindex": false,
+  "compliant": true,
+  "is_in_sitemap": true,
+  "jsonld_schema_types": [
+   "AdministrativeArea",
+   "Answer",
+   "BreadcrumbList",
+   "FAQPage",
+   "ListItem",
+   "Question",
+   "Service"
+  ],
+  "incoming_links": 3,
+  "content_nr_word": 1965
+ },
+ {
+  "url": "https://www.closetworld.com/locations/northern-california",
+  "http_code": 200,
+  "title": [
+   "Custom Closets in the Bay Area & Sacramento | Closet World"
+  ],
+  "meta_description": [
+   "Custom closets and garages for the Bay Area, Sacramento and the Central Valley, designed in your home by our Hayward team and built in-house. Free consultation."
+  ],
+  "h1": [
+   "Custom Closets In Northern California"
+  ],
+  "nr_h1": 1,
+  "canonical": "https://www.closetworld.com/locations/northern-california",
+  "page_is_noindex": true,
+  "compliant": false,
+  "is_in_sitemap": false,
+  "jsonld_schema_types": [
+   "BreadcrumbList",
+   "ListItem"
+  ],
+  "incoming_links": 12,
+  "content_nr_word": 3131
+ },
+ {
+  "url": "https://www.closetworld.com/locations/san-diego",
+  "http_code": 200,
+  "title": [
+   "Custom Closets in San Diego & North County | Closet World"
+  ],
+  "meta_description": [
+   "Custom closets and garages for San Diego County and southwest Riverside County, designed in your home by our Vista team and built in-house. Free consultation."
+  ],
+  "h1": [
+   "Custom Closets Around San Diego"
+  ],
+  "nr_h1": 1,
+  "canonical": "https://www.closetworld.com/locations/san-diego",
+  "page_is_noindex": true,
+  "compliant": false,
+  "is_in_sitemap": false,
+  "jsonld_schema_types": [
+   "BreadcrumbList",
+   "ListItem"
+  ],
+  "incoming_links": 15,
+  "content_nr_word": 3152
+ },
+ {
+  "url": "https://www.closetworld.com/locations/southern-california",
+  "http_code": 200,
+  "title": [
+   "Custom Closets in Southern California | Closet World"
+  ],
+  "meta_description": [
+   "Custom closets in the Southern California region, designed in your home and built locally. Los Angeles, Orange County, Riverside, Ventura and more. Free design."
+  ],
+  "h1": [
+   "Custom Closets in the Southern California Region"
+  ],
+  "nr_h1": 1,
+  "canonical": "https://www.closetworld.com/locations/southern-california",
+  "page_is_noindex": true,
+  "compliant": false,
+  "is_in_sitemap": false,
+  "jsonld_schema_types": [
+   "BreadcrumbList",
+   "ListItem"
+  ],
+  "incoming_links": 14,
+  "content_nr_word": 3207
+ },
+ {
+  "url": "https://www.closetworld.com/near/garage-cabinets-south-bay-long-beach",
+  "http_code": 200,
+  "title": [
+   "Garage Cabinets in Long Beach, CA | Closet World"
+  ],
+  "meta_description": [
+   "Garage cabinets for Long Beach and South Bay homes, from Bluff Park to Torrance, built in our own factory. Free in-home design; install in as little as 9 days."
+  ],
+  "h1": [
+   "Garage Cabinets in Long Beach & the South Bay"
+  ],
+  "nr_h1": 1,
+  "canonical": "https://www.closetworld.com/near/garage-cabinets-south-bay-long-beach",
+  "page_is_noindex": false,
+  "compliant": true,
+  "is_in_sitemap": true,
+  "jsonld_schema_types": [
+   "AdministrativeArea",
+   "Answer",
+   "BreadcrumbList",
+   "FAQPage",
+   "ListItem",
+   "Question",
+   "Service"
+  ],
+  "incoming_links": 2,
+  "content_nr_word": 1899
+ },
+ {
+  "url": "https://www.closetworld.com/near/newport-beach",
+  "http_code": 200,
+  "title": [
+   "Custom Closets in Newport Beach, CA | Closet World"
+  ],
+  "meta_description": [
+   "Custom closets and garage cabinets for Newport Beach homes, from Balboa Island to Lido Isle. Free in-home design; install in as little as 9 days."
+  ],
+  "h1": [
+   "Custom Closets & Organizers in Newport Beach, CA"
+  ],
+  "nr_h1": 1,
+  "canonical": "https://www.closetworld.com/near/newport-beach",
+  "page_is_noindex": false,
+  "compliant": true,
+  "is_in_sitemap": true,
+  "jsonld_schema_types": [
+   "Answer",
+   "BreadcrumbList",
+   "City",
+   "FAQPage",
+   "GeoCoordinates",
+   "ListItem",
+   "Question",
+   "Service"
+  ],
+  "incoming_links": 0,
+  "content_nr_word": 2000
+ },
+ {
+  "url": "https://www.closetworld.com/near/orinda",
+  "http_code": 200,
+  "title": [
+   "Custom Closets in Orinda, CA | Closet World"
+  ],
+  "meta_description": [
+   "Custom closets and garage cabinets for Orinda homes, from 1950s Sleepy Hollow to Orindawoods townhomes. Free in-home design; install in as little as 9 days."
+  ],
+  "h1": [
+   "Custom Closets & Organizers in Orinda, CA"
+  ],
+  "nr_h1": 1,
+  "canonical": "https://www.closetworld.com/near/orinda",
+  "page_is_noindex": false,
+  "compliant": true,
+  "is_in_sitemap": true,
+  "jsonld_schema_types": [
+   "Answer",
+   "BreadcrumbList",
+   "City",
+   "FAQPage",
+   "GeoCoordinates",
+   "ListItem",
+   "Question",
+   "Service"
+  ],
+  "incoming_links": 0,
+  "content_nr_word": 1997
+ },
+ {
+  "url": "https://www.closetworld.com/near/closet-doors-orange-county",
+  "http_code": 200,
+  "title": [
+   "Closet Doors in Orange County, CA | Closet World"
+  ],
+  "meta_description": [
+   "Sliding, bifold and mirrored closet doors measured to your Orange County home by Closet World. Free in-home design and estimate, install in as little as 9 days."
+  ],
+  "h1": [
+   "Closet Doors in Orange County, CA"
+  ],
+  "nr_h1": 1,
+  "canonical": "https://www.closetworld.com/near/closet-doors-orange-county",
+  "page_is_noindex": false,
+  "compliant": true,
+  "is_in_sitemap": true,
+  "jsonld_schema_types": [
+   "AdministrativeArea",
+   "Answer",
+   "BreadcrumbList",
+   "FAQPage",
+   "ListItem",
+   "Question",
+   "Service"
+  ],
+  "incoming_links": 2,
+  "content_nr_word": 1992
+ },
+ {
+  "url": "https://www.closetworld.com/near/roseville",
+  "http_code": 200,
+  "title": [
+   "Custom Closets in Roseville, CA | Closet World"
+  ],
+  "meta_description": [
+   "Custom closets for Roseville homes, plus garage cabinets, from Old Town to Sun City. Free in-home design; install in as little as 9 days."
+  ],
+  "h1": [
+   "Custom Closets & Organizers in Roseville, CA"
+  ],
+  "nr_h1": 1,
+  "canonical": "https://www.closetworld.com/near/roseville",
+  "page_is_noindex": false,
+  "compliant": true,
+  "is_in_sitemap": true,
+  "jsonld_schema_types": [
+   "Answer",
+   "BreadcrumbList",
+   "City",
+   "FAQPage",
+   "GeoCoordinates",
+   "ListItem",
+   "Question",
+   "Service"
+  ],
+  "incoming_links": 0,
+  "content_nr_word": 2019
+ },
+ {
+  "url": "https://www.closetworld.com/near/ventura",
+  "http_code": 200,
+  "title": [
+   "Custom Closets in Ventura, CA | Closet World"
+  ],
+  "meta_description": [
+   "Custom closets and garage cabinets for Ventura homes, from the Westside to the Ventura Keys. Free in-home design; install in as little as 9 days."
+  ],
+  "h1": [
+   "Custom Closets & Organizers in Ventura, CA"
+  ],
+  "nr_h1": 1,
+  "canonical": "https://www.closetworld.com/near/ventura",
+  "page_is_noindex": false,
+  "compliant": true,
+  "is_in_sitemap": true,
+  "jsonld_schema_types": [
+   "Answer",
+   "BreadcrumbList",
+   "City",
+   "FAQPage",
+   "GeoCoordinates",
+   "ListItem",
+   "Question",
+   "Service"
+  ],
+  "incoming_links": 0,
+  "content_nr_word": 1977
+ },
+ {
+  "url": "https://www.closetworld.com/near/san-marino",
+  "http_code": 200,
+  "title": [
+   "Custom Closets in San Marino, CA | Closet World"
+  ],
+  "meta_description": [
+   "Custom closets for San Marino period homes, from Lacy Park to Old Mill Road, built to fit older rooms. Free in-home design; install in as little as 9 days."
+  ],
+  "h1": [
+   "Custom Closets & Organizers in San Marino, CA"
+  ],
+  "nr_h1": 1,
+  "canonical": "https://www.closetworld.com/near/san-marino",
+  "page_is_noindex": false,
+  "compliant": true,
+  "is_in_sitemap": true,
+  "jsonld_schema_types": [
+   "Answer",
+   "BreadcrumbList",
+   "City",
+   "FAQPage",
+   "GeoCoordinates",
+   "ListItem",
+   "Question",
+   "Service"
+  ],
+  "incoming_links": 0,
+  "content_nr_word": 2005
+ },
+ {
+  "url": "https://www.closetworld.com/near/redondo-beach",
+  "http_code": 200,
+  "title": [
+   "Custom Closets in Redondo Beach, CA | Closet World"
+  ],
+  "meta_description": [
+   "Custom closets and garage cabinets for Redondo Beach homes, from townhomes to the Original Townsite. Free in-home design; install in as little as 9 days."
+  ],
+  "h1": [
+   "Custom Closets & Organizers in Redondo Beach, CA"
+  ],
+  "nr_h1": 1,
+  "canonical": "https://www.closetworld.com/near/redondo-beach",
+  "page_is_noindex": false,
+  "compliant": true,
+  "is_in_sitemap": true,
+  "jsonld_schema_types": [
+   "Answer",
+   "BreadcrumbList",
+   "City",
+   "FAQPage",
+   "GeoCoordinates",
+   "ListItem",
+   "Question",
+   "Service"
+  ],
+  "incoming_links": 0,
+  "content_nr_word": 1957
+ },
+ {
+  "url": "https://www.closetworld.com/near/burbank",
+  "http_code": 200,
+  "title": [
+   "Custom Closets in Burbank, CA | Closet World"
+  ],
+  "meta_description": [
+   "Custom closets and garage cabinets for Burbank homes, from Magnolia Park to the Verdugo foothills. Free in-home design; install in as little as 9 days."
+  ],
+  "h1": [
+   "Custom Closets & Organizers in Burbank, CA"
+  ],
+  "nr_h1": 1,
+  "canonical": "https://www.closetworld.com/near/burbank",
+  "page_is_noindex": false,
+  "compliant": true,
+  "is_in_sitemap": true,
+  "jsonld_schema_types": [
+   "Answer",
+   "BreadcrumbList",
+   "City",
+   "FAQPage",
+   "GeoCoordinates",
+   "ListItem",
+   "Question",
+   "Service"
+  ],
+  "incoming_links": 0,
+  "content_nr_word": 1988
+ },
+ {
+  "url": "https://www.closetworld.com/near/lancaster",
+  "http_code": 200,
+  "title": [
+   "Custom Closets in Lancaster, CA | Closet World"
+  ],
+  "meta_description": [
+   "Custom closets and garage cabinets for Lancaster homes, from the Central Core to newer tracts. Free in-home design; install in as little as 9 days."
+  ],
+  "h1": [
+   "Custom Closets & Organizers in Lancaster, CA"
+  ],
+  "nr_h1": 1,
+  "canonical": "https://www.closetworld.com/near/lancaster",
+  "page_is_noindex": false,
+  "compliant": true,
+  "is_in_sitemap": true,
+  "jsonld_schema_types": [
+   "Answer",
+   "BreadcrumbList",
+   "City",
+   "FAQPage",
+   "GeoCoordinates",
+   "ListItem",
+   "Question",
+   "Service"
+  ],
+  "incoming_links": 0,
+  "content_nr_word": 1954
+ },
+ {
+  "url": "https://www.closetworld.com/near/irvine",
+  "http_code": 200,
+  "title": [
+   "Custom Closets in Irvine, CA | Closet World"
+  ],
+  "meta_description": [
+   "Closet and garage cabinets for Irvine villages, from Turtle Rock to the Great Park Neighborhoods. Free in-home design; install in as little as 9 days."
+  ],
+  "h1": [
+   "Custom Closets & Organizers in Irvine, CA"
+  ],
+  "nr_h1": 1,
+  "canonical": "https://www.closetworld.com/near/irvine",
+  "page_is_noindex": false,
+  "compliant": true,
+  "is_in_sitemap": true,
+  "jsonld_schema_types": [
+   "Answer",
+   "BreadcrumbList",
+   "City",
+   "FAQPage",
+   "GeoCoordinates",
+   "ListItem",
+   "Question",
+   "Service"
+  ],
+  "incoming_links": 3,
+  "content_nr_word": 1991
+ },
+ {
+  "url": "https://www.closetworld.com/near/rancho-cucamonga",
+  "http_code": 200,
+  "title": [
+   "Custom Closets in Rancho Cucamonga, CA | Closet World"
+  ],
+  "meta_description": [
+   "Custom closets and garage cabinets for Rancho Cucamonga homes, from Alta Loma to Etiwanda. Free in-home design; install in as little as 9 days."
+  ],
+  "h1": [
+   "Custom Closets & Organizers in Rancho Cucamonga, CA"
+  ],
+  "nr_h1": 1,
+  "canonical": "https://www.closetworld.com/near/rancho-cucamonga",
+  "page_is_noindex": false,
+  "compliant": true,
+  "is_in_sitemap": true,
+  "jsonld_schema_types": [
+   "Answer",
+   "BreadcrumbList",
+   "City",
+   "FAQPage",
+   "GeoCoordinates",
+   "ListItem",
+   "Question",
+   "Service"
+  ],
+  "incoming_links": 0,
+  "content_nr_word": 2011
+ },
+ {
+  "url": "https://www.closetworld.com/near/garage-cabinets-los-angeles",
+  "http_code": 200,
+  "title": [
+   "Garage Cabinets in Los Angeles, CA | Closet World"
+  ],
+  "meta_description": [
+   "Garage cabinets for Los Angeles homes, from detached 1920s garages to postwar two-car garages. Free in-home design, most garages installed in one day."
+  ],
+  "h1": [
+   "Garage Cabinets in Los Angeles, CA"
+  ],
+  "nr_h1": 1,
+  "canonical": "https://www.closetworld.com/near/garage-cabinets-los-angeles",
+  "page_is_noindex": false,
+  "compliant": true,
+  "is_in_sitemap": true,
+  "jsonld_schema_types": [
+   "AdministrativeArea",
+   "Answer",
+   "BreadcrumbList",
+   "FAQPage",
+   "ListItem",
+   "Question",
+   "Service"
+  ],
+  "incoming_links": 3,
+  "content_nr_word": 1888
+ },
+ {
+  "url": "https://www.closetworld.com/near/mission-viejo",
+  "http_code": 200,
+  "title": [
+   "Custom Closets in Mission Viejo, CA | Closet World"
+  ],
+  "meta_description": [
+   "Custom closets and garage cabinets for Mission Viejo homes, from El Dorado to the lake. Free in-home design; install in as little as 9 days."
+  ],
+  "h1": [
+   "Custom Closets & Organizers in Mission Viejo, CA"
+  ],
+  "nr_h1": 1,
+  "canonical": "https://www.closetworld.com/near/mission-viejo",
+  "page_is_noindex": false,
+  "compliant": true,
+  "is_in_sitemap": true,
+  "jsonld_schema_types": [
+   "Answer",
+   "BreadcrumbList",
+   "City",
+   "FAQPage",
+   "GeoCoordinates",
+   "ListItem",
+   "Question",
+   "Service"
+  ],
+  "incoming_links": 0,
+  "content_nr_word": 1950
+ },
+ {
+  "url": "https://www.closetworld.com/near/huntington-beach",
+  "http_code": 200,
+  "title": [
+   "Custom Closets in Huntington Beach | Closet World"
+  ],
+  "meta_description": [
+   "Custom closets and garage cabinets for Huntington Beach homes, from downtown to Huntington Harbour. Free in-home design; install in as little as 9 days."
+  ],
+  "h1": [
+   "Custom Closets & Organizers in Huntington Beach, CA"
+  ],
+  "nr_h1": 1,
+  "canonical": "https://www.closetworld.com/near/huntington-beach",
+  "page_is_noindex": false,
+  "compliant": true,
+  "is_in_sitemap": true,
+  "jsonld_schema_types": [
+   "Answer",
+   "BreadcrumbList",
+   "City",
+   "FAQPage",
+   "GeoCoordinates",
+   "ListItem",
+   "Question",
+   "Service"
+  ],
+  "incoming_links": 2,
+  "content_nr_word": 1940
+ },
+ {
+  "url": "https://www.closetworld.com/near/anaheim",
+  "http_code": 200,
+  "title": [
+   "Custom Closets in Anaheim, CA | Closet World"
+  ],
+  "meta_description": [
+   "Closet organizers, pantries and garage storage for Anaheim homes, from the Colony to Anaheim Hills. Free in-home design; install in as little as 9 days."
+  ],
+  "h1": [
+   "Custom Closets & Organizers in Anaheim, CA"
+  ],
+  "nr_h1": 1,
+  "canonical": "https://www.closetworld.com/near/anaheim",
+  "page_is_noindex": false,
+  "compliant": true,
+  "is_in_sitemap": true,
+  "jsonld_schema_types": [
+   "Answer",
+   "BreadcrumbList",
+   "City",
+   "FAQPage",
+   "GeoCoordinates",
+   "ListItem",
+   "Question",
+   "Service"
+  ],
+  "incoming_links": 2,
+  "content_nr_word": 2019
+ },
+ {
+  "url": "https://www.closetworld.com/near/garage-cabinets-san-francisco",
+  "http_code": 200,
+  "title": [
+   "Garage Cabinets in San Francisco | Closet World"
+  ],
+  "meta_description": [
+   "Garage cabinets for San Francisco's narrow, under-the-house garages, from the Sunset to the Richmond. Designed on site around your car, stairs and laundry."
+  ],
+  "h1": [
+   "Garage Cabinets in San Francisco, CA"
+  ],
+  "nr_h1": 1,
+  "canonical": "https://www.closetworld.com/near/garage-cabinets-san-francisco",
+  "page_is_noindex": false,
+  "compliant": true,
+  "is_in_sitemap": true,
+  "jsonld_schema_types": [
+   "AdministrativeArea",
+   "Answer",
+   "BreadcrumbList",
+   "FAQPage",
+   "ListItem",
+   "Question",
+   "Service"
+  ],
+  "incoming_links": 3,
+  "content_nr_word": 1921
+ },
+ {
+  "url": "https://www.closetworld.com/near/piedmont",
+  "http_code": 200,
+  "title": [
+   "Custom Closets in Piedmont, CA | Closet World"
+  ],
+  "meta_description": [
+   "Custom closets for Piedmont homes, from century-old houses near Grand Avenue to upper Piedmont. Free in-home design; install in as little as 9 days."
+  ],
+  "h1": [
+   "Custom Closets & Organizers in Piedmont, CA"
+  ],
+  "nr_h1": 1,
+  "canonical": "https://www.closetworld.com/near/piedmont",
+  "page_is_noindex": false,
+  "compliant": true,
+  "is_in_sitemap": true,
+  "jsonld_schema_types": [
+   "Answer",
+   "BreadcrumbList",
+   "City",
+   "FAQPage",
+   "GeoCoordinates",
+   "ListItem",
+   "Question",
+   "Service"
+  ],
+  "incoming_links": 0,
+  "content_nr_word": 1985
+ },
+ {
+  "url": "https://www.closetworld.com/near/garage-cabinets-central-valley",
+  "http_code": 200,
+  "title": [
+   "Garage Cabinets Stockton & Modesto | Closet World"
+  ],
+  "meta_description": [
+   "Garage cabinets for Stockton, Modesto, Tracy and Central Valley homes, built in our own factory. Free in-home design; install in as little as 9 days."
+  ],
+  "h1": [
+   "Garage Cabinets in Stockton, Modesto & Central Valley"
+  ],
+  "nr_h1": 1,
+  "canonical": "https://www.closetworld.com/near/garage-cabinets-central-valley",
+  "page_is_noindex": false,
+  "compliant": true,
+  "is_in_sitemap": true,
+  "jsonld_schema_types": [
+   "AdministrativeArea",
+   "Answer",
+   "BreadcrumbList",
+   "FAQPage",
+   "ListItem",
+   "Question",
+   "Service"
+  ],
+  "incoming_links": 2,
+  "content_nr_word": 2120
+ },
+ {
+  "url": "https://www.closetworld.com/near/corona",
+  "http_code": 200,
+  "title": [
+   "Custom Closets in Corona, CA | Closet World"
+  ],
+  "meta_description": [
+   "Custom closets and garage cabinets for Corona homes, from Grand Boulevard to Eagle Glen. Free in-home design; install in as little as 9 days."
+  ],
+  "h1": [
+   "Custom Closets & Organizers in Corona, CA"
+  ],
+  "nr_h1": 1,
+  "canonical": "https://www.closetworld.com/near/corona",
+  "page_is_noindex": false,
+  "compliant": true,
+  "is_in_sitemap": true,
+  "jsonld_schema_types": [
+   "Answer",
+   "BreadcrumbList",
+   "City",
+   "FAQPage",
+   "GeoCoordinates",
+   "ListItem",
+   "Question",
+   "Service"
+  ],
+  "incoming_links": 0,
+  "content_nr_word": 2017
+ },
+ {
+  "url": "https://www.closetworld.com/near/closet-doors-los-angeles",
+  "http_code": 200,
+  "title": [
+   "Closet Doors in Los Angeles, CA | Closet World"
+  ],
+  "meta_description": [
+   "Sliding, bifold, mirrored and frosted-glass closet doors measured to your Los Angeles home. Free in-home design and estimate; install in as little as 9 days."
+  ],
+  "h1": [
+   "Custom Closet Doors in Los Angeles"
+  ],
+  "nr_h1": 1,
+  "canonical": "https://www.closetworld.com/near/closet-doors-los-angeles",
+  "page_is_noindex": false,
+  "compliant": true,
+  "is_in_sitemap": true,
+  "jsonld_schema_types": [
+   "AdministrativeArea",
+   "Answer",
+   "BreadcrumbList",
+   "FAQPage",
+   "ListItem",
+   "Question",
+   "Service"
+  ],
+  "incoming_links": 2,
+  "content_nr_word": 1869
+ },
+ {
+  "url": "https://www.closetworld.com/near/murphy-beds-los-angeles",
+  "http_code": 200,
+  "title": [
+   "Murphy Beds in Los Angeles, CA | Closet World"
+  ],
+  "meta_description": [
+   "Murphy beds and wall beds for Los Angeles bungalows, backyard ADUs and home offices. Free in-home design by Closet World, installed by our own crew."
+  ],
+  "h1": [
+   "Murphy Beds & Wall Beds in Los Angeles"
+  ],
+  "nr_h1": 1,
+  "canonical": "https://www.closetworld.com/near/murphy-beds-los-angeles",
+  "page_is_noindex": false,
+  "compliant": true,
+  "is_in_sitemap": true,
+  "jsonld_schema_types": [
+   "AdministrativeArea",
+   "Answer",
+   "BreadcrumbList",
+   "FAQPage",
+   "ListItem",
+   "Question",
+   "Service"
+  ],
+  "incoming_links": 3,
+  "content_nr_word": 1902
+ },
+ {
+  "url": "https://www.closetworld.com/near/santa-monica",
+  "http_code": 200,
+  "title": [
+   "Custom Closets in Santa Monica, CA | Closet World"
+  ],
+  "meta_description": [
+   "Custom closets and garage cabinets for Santa Monica homes, from North of Montana to Ocean Park. Free in-home design; install in as little as 9 days."
+  ],
+  "h1": [
+   "Custom Closets & Organizers in Santa Monica, CA"
+  ],
+  "nr_h1": 1,
+  "canonical": "https://www.closetworld.com/near/santa-monica",
+  "page_is_noindex": false,
+  "compliant": true,
+  "is_in_sitemap": true,
+  "jsonld_schema_types": [
+   "Answer",
+   "BreadcrumbList",
+   "City",
+   "FAQPage",
+   "GeoCoordinates",
+   "ListItem",
+   "Question",
+   "Service"
+  ],
+  "incoming_links": 0,
+  "content_nr_word": 1999
+ },
+ {
+  "url": "https://www.closetworld.com/near/inglewood",
+  "http_code": 200,
+  "title": [
+   "Custom Closets in Inglewood, CA | Closet World"
+  ],
+  "meta_description": [
+   "Custom closets and garage cabinets for Inglewood homes, from Morningside Park to Inglewood Knolls. Free in-home design; install in as little as 9 days."
+  ],
+  "h1": [
+   "Custom Closets & Organizers in Inglewood, CA"
+  ],
+  "nr_h1": 1,
+  "canonical": "https://www.closetworld.com/near/inglewood",
+  "page_is_noindex": false,
+  "compliant": true,
+  "is_in_sitemap": true,
+  "jsonld_schema_types": [
+   "Answer",
+   "BreadcrumbList",
+   "City",
+   "FAQPage",
+   "GeoCoordinates",
+   "ListItem",
+   "Question",
+   "Service"
+  ],
+  "incoming_links": 0,
+  "content_nr_word": 1983
+ },
+ {
+  "url": "https://www.closetworld.com/near/ontario",
+  "http_code": 200,
+  "title": [
+   "Custom Closets in Ontario, CA | Closet World"
+  ],
+  "meta_description": [
+   "Custom closets and garage cabinets for Ontario homes, from College Park to Ontario Ranch. Free in-home design; install in as little as 9 days."
+  ],
+  "h1": [
+   "Custom Closets & Organizers in Ontario, CA"
+  ],
+  "nr_h1": 1,
+  "canonical": "https://www.closetworld.com/near/ontario",
+  "page_is_noindex": false,
+  "compliant": true,
+  "is_in_sitemap": true,
+  "jsonld_schema_types": [
+   "Answer",
+   "BreadcrumbList",
+   "City",
+   "FAQPage",
+   "GeoCoordinates",
+   "ListItem",
+   "Question",
+   "Service"
+  ],
+  "incoming_links": 0,
+  "content_nr_word": 1968
+ },
+ {
+  "url": "https://www.closetworld.com/near/closet-doors-san-diego",
+  "http_code": 200,
+  "title": [
+   "Closet Doors in San Diego, CA | Closet World"
+  ],
+  "meta_description": [
+   "Mirror, frosted and wood-grain closet doors measured to your San Diego opening, from coastal condos to North Park Craftsmans. Install in as little as 9 days."
+  ],
+  "h1": [
+   "Custom Sliding & Closet Doors in San Diego"
+  ],
+  "nr_h1": 1,
+  "canonical": "https://www.closetworld.com/near/closet-doors-san-diego",
+  "page_is_noindex": false,
+  "compliant": true,
+  "is_in_sitemap": true,
+  "jsonld_schema_types": [
+   "AdministrativeArea",
+   "Answer",
+   "BreadcrumbList",
+   "FAQPage",
+   "ListItem",
+   "Question",
+   "Service"
+  ],
+  "incoming_links": 2,
+  "content_nr_word": 1982
+ },
+ {
+  "url": "https://www.closetworld.com/near/palmdale",
+  "http_code": 200,
+  "title": [
+   "Custom Closets in Palmdale, CA | Closet World"
+  ],
+  "meta_description": [
+   "Custom closets and garage cabinets for Palmdale homes, from Rancho Vista to Anaverde. Free in-home design; install in as little as 9 days."
+  ],
+  "h1": [
+   "Custom Closets & Organizers in Palmdale, CA"
+  ],
+  "nr_h1": 1,
+  "canonical": "https://www.closetworld.com/near/palmdale",
+  "page_is_noindex": false,
+  "compliant": true,
+  "is_in_sitemap": true,
+  "jsonld_schema_types": [
+   "Answer",
+   "BreadcrumbList",
+   "City",
+   "FAQPage",
+   "GeoCoordinates",
+   "ListItem",
+   "Question",
+   "Service"
+  ],
+  "incoming_links": 0,
+  "content_nr_word": 1942
+ },
+ {
+  "url": "https://www.closetworld.com/near/el-monte",
+  "http_code": 200,
+  "title": [
+   "Custom Closets in El Monte, CA | Closet World"
+  ],
+  "meta_description": [
+   "Custom closets and garage cabinets for El Monte homes, from Norwood-Cherrylee to Park El Monte. Free in-home design; install in as little as 9 days."
+  ],
+  "h1": [
+   "Custom Closets & Organizers in El Monte, CA"
+  ],
+  "nr_h1": 1,
+  "canonical": "https://www.closetworld.com/near/el-monte",
+  "page_is_noindex": false,
+  "compliant": true,
+  "is_in_sitemap": true,
+  "jsonld_schema_types": [
+   "Answer",
+   "BreadcrumbList",
+   "City",
+   "FAQPage",
+   "GeoCoordinates",
+   "ListItem",
+   "Question",
+   "Service"
+  ],
+  "incoming_links": 0,
+  "content_nr_word": 1987
+ },
+ {
+  "url": "https://www.closetworld.com/near/orange",
+  "http_code": 200,
+  "title": [
+   "Custom Closets in Orange, CA | Closet World"
+  ],
+  "meta_description": [
+   "Custom closets and garage cabinets for Orange homes, from Old Towne to Serrano Heights. Free in-home design; install in as little as 9 days."
+  ],
+  "h1": [
+   "Custom Closets & Organizers in Orange, CA"
+  ],
+  "nr_h1": 1,
+  "canonical": "https://www.closetworld.com/near/orange",
+  "page_is_noindex": false,
+  "compliant": true,
+  "is_in_sitemap": true,
+  "jsonld_schema_types": [
+   "Answer",
+   "BreadcrumbList",
+   "City",
+   "FAQPage",
+   "GeoCoordinates",
+   "ListItem",
+   "Question",
+   "Service"
+  ],
+  "incoming_links": 0,
+  "content_nr_word": 1984
+ },
+ {
+  "url": "https://www.closetworld.com/near/simi-valley",
+  "http_code": 200,
+  "title": [
+   "Custom Closets in Simi Valley, CA | Closet World"
+  ],
+  "meta_description": [
+   "Custom closets and garage cabinets for Simi Valley homes, from 1960s streets to Wood Ranch. Free in-home design; install in as little as 9 days."
+  ],
+  "h1": [
+   "Custom Closets & Organizers in Simi Valley, CA"
+  ],
+  "nr_h1": 1,
+  "canonical": "https://www.closetworld.com/near/simi-valley",
+  "page_is_noindex": false,
+  "compliant": true,
+  "is_in_sitemap": true,
+  "jsonld_schema_types": [
+   "Answer",
+   "BreadcrumbList",
+   "City",
+   "FAQPage",
+   "GeoCoordinates",
+   "ListItem",
+   "Question",
+   "Service"
+  ],
+  "incoming_links": 0,
+  "content_nr_word": 1975
+ },
+ {
+  "url": "https://www.closetworld.com/near/daly-city",
+  "http_code": 200,
+  "title": [
+   "Custom Closets in Daly City, CA | Closet World"
+  ],
+  "meta_description": [
+   "Custom closets and garage cabinets for Daly City homes, from Crocker to Westlake and Serramonte. Free in-home design; install in as little as 9 days."
+  ],
+  "h1": [
+   "Custom Closets & Organizers in Daly City, CA"
+  ],
+  "nr_h1": 1,
+  "canonical": "https://www.closetworld.com/near/daly-city",
+  "page_is_noindex": false,
+  "compliant": true,
+  "is_in_sitemap": true,
+  "jsonld_schema_types": [
+   "Answer",
+   "BreadcrumbList",
+   "City",
+   "FAQPage",
+   "GeoCoordinates",
+   "ListItem",
+   "Question",
+   "Service"
+  ],
+  "incoming_links": 0,
+  "content_nr_word": 1936
+ },
+ {
+  "url": "https://www.closetworld.com/custom-closets-lp",
+  "http_code": 200,
+  "title": [
+   "Custom Closets, Designed and Installed for You | Closet World"
+  ],
+  "meta_description": [
+   "Custom closets designed, built and installed by Closet World. Book a free in-home design consultation."
+  ],
+  "h1": [
+   "Custom closets, closer than you think",
+   "Custom closets, closer than you think"
+  ],
+  "nr_h1": 2,
+  "canonical": "https://www.closetworld.com/custom-closets-lp",
+  "page_is_noindex": false,
+  "compliant": true,
+  "is_in_sitemap": true,
+  "jsonld_schema_types": [],
+  "incoming_links": 0,
+  "content_nr_word": 3032
+ },
+ {
+  "url": "https://www.closetworld.com/near/santa-clarita",
+  "http_code": 200,
+  "title": [
+   "Custom Closets in Santa Clarita, CA | Closet World"
+  ],
+  "meta_description": [
+   "Custom closets and garage cabinets for Santa Clarita homes, from Old Town Newhall to Valencia. Free in-home design; install in as little as 9 days."
+  ],
+  "h1": [
+   "Custom Closets & Organizers in Santa Clarita, CA"
+  ],
+  "nr_h1": 1,
+  "canonical": "https://www.closetworld.com/near/santa-clarita",
+  "page_is_noindex": false,
+  "compliant": true,
+  "is_in_sitemap": true,
+  "jsonld_schema_types": [
+   "Answer",
+   "BreadcrumbList",
+   "City",
+   "FAQPage",
+   "GeoCoordinates",
+   "ListItem",
+   "Question",
+   "Service"
+  ],
+  "incoming_links": 0,
+  "content_nr_word": 1991
+ },
+ {
+  "url": "https://www.closetworld.com/near/concord",
+  "http_code": 200,
+  "title": [
+   "Custom Closets in Concord, CA | Closet World"
+  ],
+  "meta_description": [
+   "Custom closets and garage cabinets for Concord homes, from Todos Santos Plaza to the State Streets. Free in-home design; install in as little as 9 days."
+  ],
+  "h1": [
+   "Custom Closets & Organizers in Concord, CA"
+  ],
+  "nr_h1": 1,
+  "canonical": "https://www.closetworld.com/near/concord",
+  "page_is_noindex": false,
+  "compliant": true,
+  "is_in_sitemap": true,
+  "jsonld_schema_types": [
+   "Answer",
+   "BreadcrumbList",
+   "City",
+   "FAQPage",
+   "GeoCoordinates",
+   "ListItem",
+   "Question",
+   "Service"
+  ],
+  "incoming_links": 0,
+  "content_nr_word": 1994
+ },
+ {
+  "url": "https://www.closetworld.com/near/palm-desert",
+  "http_code": 200,
+  "title": [
+   "Custom Closets in Palm Desert, CA | Closet World"
+  ],
+  "meta_description": [
+   "Custom closets and garage cabinets for Palm Desert homes, from Sandpiper to the country club. Free in-home design; install in as little as 9 days."
+  ],
+  "h1": [
+   "Custom Closets & Organizers in Palm Desert, CA"
+  ],
+  "nr_h1": 1,
+  "canonical": "https://www.closetworld.com/near/palm-desert",
+  "page_is_noindex": false,
+  "compliant": true,
+  "is_in_sitemap": true,
+  "jsonld_schema_types": [
+   "Answer",
+   "BreadcrumbList",
+   "City",
+   "FAQPage",
+   "GeoCoordinates",
+   "ListItem",
+   "Question",
+   "Service"
+  ],
+  "incoming_links": 0,
+  "content_nr_word": 2021
+ },
+ {
+  "url": "https://www.closetworld.com/near/murphy-beds-san-diego",
+  "http_code": 200,
+  "title": [
+   "Murphy Beds in San Diego, CA | Closet World"
+  ],
+  "meta_description": [
+   "Murphy beds and wall beds for San Diego guest rooms and offices, from North Park bungalows to coastal condos. In-home design; install in as little as 9 days."
+  ],
+  "h1": [
+   "Murphy Beds & Wall Beds in San Diego"
+  ],
+  "nr_h1": 1,
+  "canonical": "https://www.closetworld.com/near/murphy-beds-san-diego",
+  "page_is_noindex": false,
+  "compliant": true,
+  "is_in_sitemap": true,
+  "jsonld_schema_types": [
+   "AdministrativeArea",
+   "Answer",
+   "BreadcrumbList",
+   "FAQPage",
+   "ListItem",
+   "Question",
+   "Service"
+  ],
+  "incoming_links": 3,
+  "content_nr_word": 1892
+ },
+ {
+  "url": "https://www.closetworld.com/near/garage-cabinets-sacramento",
+  "http_code": 200,
+  "title": [
+   "Garage Cabinets in Sacramento, CA | Closet World"
+  ],
+  "meta_description": [
+   "Garage cabinets and workbenches for Sacramento homes, from Land Park to Natomas and Elk Grove. Free in-home design and estimate; install in as little as 9 days."
+  ],
+  "h1": [
+   "Garage Cabinets in Sacramento, CA"
+  ],
+  "nr_h1": 1,
+  "canonical": "https://www.closetworld.com/near/garage-cabinets-sacramento",
+  "page_is_noindex": false,
+  "compliant": true,
+  "is_in_sitemap": true,
+  "jsonld_schema_types": [
+   "AdministrativeArea",
+   "Answer",
+   "BreadcrumbList",
+   "FAQPage",
+   "ListItem",
+   "Question",
+   "Service"
+  ],
+  "incoming_links": 3,
+  "content_nr_word": 1870
+ },
+ {
+  "url": "https://www.closetworld.com/near/danville",
+  "http_code": 200,
+  "title": [
+   "Custom Closets in Danville, CA | Closet World"
+  ],
+  "meta_description": [
+   "Custom closets and garage cabinets for Danville homes, from Old Town to 1990s neighbourhoods and townhomes. Free in-home design; install in as little as 9 days."
+  ],
+  "h1": [
+   "Custom Closets & Organizers in Danville, CA"
+  ],
+  "nr_h1": 1,
+  "canonical": "https://www.closetworld.com/near/danville",
+  "page_is_noindex": false,
+  "compliant": true,
+  "is_in_sitemap": true,
+  "jsonld_schema_types": [
+   "Answer",
+   "BreadcrumbList",
+   "City",
+   "FAQPage",
+   "GeoCoordinates",
+   "ListItem",
+   "Question",
+   "Service"
+  ],
+  "incoming_links": 0,
+  "content_nr_word": 1948
+ },
+ {
+  "url": "https://www.closetworld.com/near/sunnyvale",
+  "http_code": 200,
+  "title": [
+   "Custom Closets in Sunnyvale, CA | Closet World"
+  ],
+  "meta_description": [
+   "Custom closets and garage cabinets for Sunnyvale homes, from Taaffe-Frances to the Eichler tracts. Free in-home design; install in as little as 9 days."
+  ],
+  "h1": [
+   "Custom Closets & Organizers in Sunnyvale, CA"
+  ],
+  "nr_h1": 1,
+  "canonical": "https://www.closetworld.com/near/sunnyvale",
+  "page_is_noindex": false,
+  "compliant": true,
+  "is_in_sitemap": true,
+  "jsonld_schema_types": [
+   "Answer",
+   "BreadcrumbList",
+   "City",
+   "FAQPage",
+   "GeoCoordinates",
+   "ListItem",
+   "Question",
+   "Service"
+  ],
+  "incoming_links": 0,
+  "content_nr_word": 1992
+ },
+ {
+  "url": "https://www.closetworld.com/near/murphy-beds-san-francisco",
+  "http_code": 200,
+  "title": [
+   "Murphy Beds in San Francisco, CA | Closet World"
+  ],
+  "meta_description": [
+   "Murphy beds for San Francisco flats, Edwardians and two-bedroom homes, designed in your home by Closet World. Complete estimate; install in as little as 9 days."
+  ],
+  "h1": [
+   "Murphy Beds & Wall Beds in San Francisco, CA"
+  ],
+  "nr_h1": 1,
+  "canonical": "https://www.closetworld.com/near/murphy-beds-san-francisco",
+  "page_is_noindex": false,
+  "compliant": true,
+  "is_in_sitemap": true,
+  "jsonld_schema_types": [
+   "AdministrativeArea",
+   "Answer",
+   "BreadcrumbList",
+   "FAQPage",
+   "ListItem",
+   "Question",
+   "Service"
+  ],
+  "incoming_links": 2,
+  "content_nr_word": 1990
+ },
+ {
+  "url": "https://www.closetworld.com/near/fairfield",
+  "http_code": 200,
+  "title": [
+   "Custom Closets in Fairfield, CA | Closet World"
+  ],
+  "meta_description": [
+   "Custom closets and garage cabinets for Fairfield homes, from Cordelia to Green Valley. Free in-home design; install in as little as 9 days."
+  ],
+  "h1": [
+   "Custom Closets & Organizers in Fairfield, CA"
+  ],
+  "nr_h1": 1,
+  "canonical": "https://www.closetworld.com/near/fairfield",
+  "page_is_noindex": false,
+  "compliant": true,
+  "is_in_sitemap": true,
+  "jsonld_schema_types": [
+   "Answer",
+   "BreadcrumbList",
+   "City",
+   "FAQPage",
+   "GeoCoordinates",
+   "ListItem",
+   "Question",
+   "Service"
+  ],
+  "incoming_links": 0,
+  "content_nr_word": 1980
+ },
+ {
+  "url": "https://www.closetworld.com/near/san-mateo",
+  "http_code": 200,
+  "title": [
+   "Custom Closets in San Mateo, CA | Closet World"
+  ],
+  "meta_description": [
+   "Custom closets for San Mateo homes, from San Mateo Park and Baywood to the 19th Avenue Park Eichlers. Free in-home design; install in as little as 9 days."
+  ],
+  "h1": [
+   "Custom Closets & Organizers in San Mateo, CA"
+  ],
+  "nr_h1": 1,
+  "canonical": "https://www.closetworld.com/near/san-mateo",
+  "page_is_noindex": false,
+  "compliant": true,
+  "is_in_sitemap": true,
+  "jsonld_schema_types": [
+   "Answer",
+   "BreadcrumbList",
+   "City",
+   "FAQPage",
+   "GeoCoordinates",
+   "ListItem",
+   "Question",
+   "Service"
+  ],
+  "incoming_links": 1,
+  "content_nr_word": 1984
+ },
+ {
+  "url": "https://www.closetworld.com/near/moraga",
+  "http_code": 200,
+  "title": [
+   "Custom Closets in Moraga, CA | Closet World"
+  ],
+  "meta_description": [
+   "Custom closets and garage cabinets for Moraga homes, from Rheem Valley to Sanders Ranch and Country Club. Free in-home design; install in as little as 9 days."
+  ],
+  "h1": [
+   "Custom Closets & Organizers in Moraga, CA"
+  ],
+  "nr_h1": 1,
+  "canonical": "https://www.closetworld.com/near/moraga",
+  "page_is_noindex": false,
+  "compliant": true,
+  "is_in_sitemap": true,
+  "jsonld_schema_types": [
+   "Answer",
+   "BreadcrumbList",
+   "City",
+   "FAQPage",
+   "GeoCoordinates",
+   "ListItem",
+   "Question",
+   "Service"
+  ],
+  "incoming_links": 0,
+  "content_nr_word": 1975
+ },
+ {
+  "url": "https://www.closetworld.com/near/modesto",
+  "http_code": 200,
+  "title": [
+   "Custom Closets in Modesto, CA | Closet World"
+  ],
+  "meta_description": [
+   "Custom closets, walk-ins and garage storage for Modesto homes, from the College Area to Village One. Free in-home design; install in as little as 9 days."
+  ],
+  "h1": [
+   "Custom Closets & Organizers in Modesto, CA"
+  ],
+  "nr_h1": 1,
+  "canonical": "https://www.closetworld.com/near/modesto",
+  "page_is_noindex": false,
+  "compliant": true,
+  "is_in_sitemap": true,
+  "jsonld_schema_types": [
+   "Answer",
+   "BreadcrumbList",
+   "City",
+   "FAQPage",
+   "GeoCoordinates",
+   "ListItem",
+   "Question",
+   "Service"
+  ],
+  "incoming_links": 0,
+  "content_nr_word": 2003
+ },
+ {
+  "url": "https://www.closetworld.com/near/beverly-hills",
+  "http_code": 200,
+  "title": [
+   "Custom Closets in Beverly Hills, CA | Closet World"
+  ],
+  "meta_description": [
+   "Custom closets for Beverly Hills homes in the Flats, Trousdale Estates and south of Wilshire. Free in-home design; install in as little as 9 days."
+  ],
+  "h1": [
+   "Custom Closets & Organizers in Beverly Hills, CA"
+  ],
+  "nr_h1": 1,
+  "canonical": "https://www.closetworld.com/near/beverly-hills",
+  "page_is_noindex": false,
+  "compliant": true,
+  "is_in_sitemap": true,
+  "jsonld_schema_types": [
+   "Answer",
+   "BreadcrumbList",
+   "City",
+   "FAQPage",
+   "GeoCoordinates",
+   "ListItem",
+   "Question",
+   "Service"
+  ],
+  "incoming_links": 1,
+  "content_nr_word": 2058
+ },
+ {
+  "url": "https://www.closetworld.com/near/oakland",
+  "http_code": 200,
+  "title": [
+   "Custom Closets in Oakland, CA | Closet World"
+  ],
+  "meta_description": [
+   "Custom closet organizers for Oakland homes, from Rockridge and Crocker Highlands to Montclair. Free in-home design; install in as little as 9 days."
+  ],
+  "h1": [
+   "Custom Closets & Organizers in Oakland, CA"
+  ],
+  "nr_h1": 1,
+  "canonical": "https://www.closetworld.com/near/oakland",
+  "page_is_noindex": false,
+  "compliant": true,
+  "is_in_sitemap": true,
+  "jsonld_schema_types": [
+   "Answer",
+   "BreadcrumbList",
+   "City",
+   "FAQPage",
+   "GeoCoordinates",
+   "ListItem",
+   "Question",
+   "Service"
+  ],
+  "incoming_links": 2,
+  "content_nr_word": 1984
+ },
+ {
+  "url": "https://www.closetworld.com/near/la-canada-flintridge",
+  "http_code": 200,
+  "title": [
+   "Custom Closets in La Ca\u00f1ada Flintridge, CA | Closet World"
+  ],
+  "meta_description": [
+   "Custom closets and garage cabinets for La Ca\u00f1ada Flintridge homes, from 1920s Alta Canyada to Flintridge. Free in-home design; install in as little as 9 days."
+  ],
+  "h1": [
+   "Custom Closets & Organizers in La Ca\u00f1ada Flintridge, CA"
+  ],
+  "nr_h1": 1,
+  "canonical": "https://www.closetworld.com/near/la-canada-flintridge",
+  "page_is_noindex": false,
+  "compliant": true,
+  "is_in_sitemap": true,
+  "jsonld_schema_types": [
+   "Answer",
+   "BreadcrumbList",
+   "City",
+   "FAQPage",
+   "GeoCoordinates",
+   "ListItem",
+   "Question",
+   "Service"
+  ],
+  "incoming_links": 0,
+  "content_nr_word": 1998
+ },
+ {
+  "url": "https://www.closetworld.com/near/hillsborough",
+  "http_code": 200,
+  "title": [
+   "Custom Closets in Hillsborough, CA | Closet World"
+  ],
+  "meta_description": [
+   "Custom closets and garage cabinets for Hillsborough homes on half-acre lots, early houses to newer builds. Free in-home design; install in as little as 9 days."
+  ],
+  "h1": [
+   "Custom Closets & Organizers in Hillsborough, CA"
+  ],
+  "nr_h1": 1,
+  "canonical": "https://www.closetworld.com/near/hillsborough",
+  "page_is_noindex": false,
+  "compliant": true,
+  "is_in_sitemap": true,
+  "jsonld_schema_types": [
+   "Answer",
+   "BreadcrumbList",
+   "City",
+   "FAQPage",
+   "GeoCoordinates",
+   "ListItem",
+   "Question",
+   "Service"
+  ],
+  "incoming_links": 0,
+  "content_nr_word": 1947
+ },
+ {
+  "url": "https://www.closetworld.com/near/villa-park",
+  "http_code": 200,
+  "title": [
+   "Custom Closets in Villa Park, CA | Closet World"
+  ],
+  "meta_description": [
+   "Custom closets and garage cabinets for Villa Park homes on half-acre lots, from Mesa Drive to The Orchards. Free in-home design; install in as little as 9 days."
+  ],
+  "h1": [
+   "Custom Closets & Organizers in Villa Park, CA"
+  ],
+  "nr_h1": 1,
+  "canonical": "https://www.closetworld.com/near/villa-park",
+  "page_is_noindex": false,
+  "compliant": true,
+  "is_in_sitemap": true,
+  "jsonld_schema_types": [
+   "Answer",
+   "BreadcrumbList",
+   "City",
+   "FAQPage",
+   "GeoCoordinates",
+   "ListItem",
+   "Question",
+   "Service"
+  ],
+  "incoming_links": 0,
+  "content_nr_word": 2012
+ },
+ {
+  "url": "https://www.closetworld.com/near/murrieta",
+  "http_code": 200,
+  "title": [
+   "Custom Closets in Murrieta, CA | Closet World"
+  ],
+  "meta_description": [
+   "Custom closets and garage cabinets for Murrieta homes, from Historic Murrieta to Greer Ranch. Free in-home design; install in as little as 9 days."
+  ],
+  "h1": [
+   "Custom Closets & Organizers in Murrieta, CA"
+  ],
+  "nr_h1": 1,
+  "canonical": "https://www.closetworld.com/near/murrieta",
+  "page_is_noindex": false,
+  "compliant": true,
+  "is_in_sitemap": true,
+  "jsonld_schema_types": [
+   "Answer",
+   "BreadcrumbList",
+   "City",
+   "FAQPage",
+   "GeoCoordinates",
+   "ListItem",
+   "Question",
+   "Service"
+  ],
+  "incoming_links": 0,
+  "content_nr_word": 1982
+ },
+ {
+  "url": "https://www.closetworld.com/near/fremont",
+  "http_code": 200,
+  "title": [
+   "Custom Closets in Fremont, CA | Closet World"
+  ],
+  "meta_description": [
+   "Custom closets and garage cabinets for Fremont homes, from Niles to Mission San Jose and Irvington. Free in-home design; install in as little as 9 days."
+  ],
+  "h1": [
+   "Custom Closets & Organizers in Fremont, CA"
+  ],
+  "nr_h1": 1,
+  "canonical": "https://www.closetworld.com/near/fremont",
+  "page_is_noindex": false,
+  "compliant": true,
+  "is_in_sitemap": true,
+  "jsonld_schema_types": [
+   "Answer",
+   "BreadcrumbList",
+   "City",
+   "FAQPage",
+   "GeoCoordinates",
+   "ListItem",
+   "Question",
+   "Service"
+  ],
+  "incoming_links": 0,
+  "content_nr_word": 1998
+ },
+ {
+  "url": "https://www.closetworld.com/murphy-beds-lp",
+  "http_code": 200,
+  "title": [
+   "Custom Murphy Beds That Maximize Space | Closet World"
+  ],
+  "meta_description": [
+   "Custom BedTec\u2122 Murphy beds that tuck away behind cabinetry by day and open to a real bed at night. Designed, built and installed by Closet World. Book a free design consultation."
+  ],
+  "h1": [
+   "Flex your space with a built-in Murphy bed"
+  ],
+  "nr_h1": 1,
+  "canonical": "https://www.closetworld.com/murphy-beds-lp",
+  "page_is_noindex": false,
+  "compliant": true,
+  "is_in_sitemap": true,
+  "jsonld_schema_types": [],
+  "incoming_links": 0,
+  "content_nr_word": 2286
+ },
+ {
+  "url": "https://www.closetworld.com/near/riverside",
+  "http_code": 200,
+  "title": [
+   "Custom Closets in Riverside, CA | Closet World"
+  ],
+  "meta_description": [
+   "Custom closets and garage cabinets for Riverside homes, from the Wood Streets to Mission Grove. Free in-home design; install in as little as 9 days."
+  ],
+  "h1": [
+   "Custom Closets & Organizers in Riverside, CA"
+  ],
+  "nr_h1": 1,
+  "canonical": "https://www.closetworld.com/near/riverside",
+  "page_is_noindex": false,
+  "compliant": true,
+  "is_in_sitemap": true,
+  "jsonld_schema_types": [
+   "Answer",
+   "BreadcrumbList",
+   "City",
+   "FAQPage",
+   "GeoCoordinates",
+   "ListItem",
+   "Question",
+   "Service"
+  ],
+  "incoming_links": 0,
+  "content_nr_word": 2026
+ },
+ {
+  "url": "https://www.closetworld.com/near/glendale",
+  "http_code": 200,
+  "title": [
+   "Custom Closets in Glendale, CA | Closet World"
+  ],
+  "meta_description": [
+   "Custom closets and garage cabinets for Glendale homes, from Rossmoyne to Verdugo Woodlands. Free in-home design; install in as little as 9 days."
+  ],
+  "h1": [
+   "Custom Closets & Organizers in Glendale, CA"
+  ],
+  "nr_h1": 1,
+  "canonical": "https://www.closetworld.com/near/glendale",
+  "page_is_noindex": false,
+  "compliant": true,
+  "is_in_sitemap": true,
+  "jsonld_schema_types": [
+   "Answer",
+   "BreadcrumbList",
+   "City",
+   "FAQPage",
+   "GeoCoordinates",
+   "ListItem",
+   "Question",
+   "Service"
+  ],
+  "incoming_links": 0,
+  "content_nr_word": 2027
+ },
+ {
+  "url": "https://www.closetworld.com/near/thousand-oaks",
+  "http_code": 200,
+  "title": [
+   "Custom Closets in Thousand Oaks, CA | Closet World"
+  ],
+  "meta_description": [
+   "Custom closets and garage cabinets for Thousand Oaks homes, from 1970s streets to Lang Ranch. Free in-home design; install in as little as 9 days."
+  ],
+  "h1": [
+   "Custom Closets & Organizers in Thousand Oaks, CA"
+  ],
+  "nr_h1": 1,
+  "canonical": "https://www.closetworld.com/near/thousand-oaks",
+  "page_is_noindex": false,
+  "compliant": true,
+  "is_in_sitemap": true,
+  "jsonld_schema_types": [
+   "Answer",
+   "BreadcrumbList",
+   "City",
+   "FAQPage",
+   "GeoCoordinates",
+   "ListItem",
+   "Question",
+   "Service"
+  ],
+  "incoming_links": 0,
+  "content_nr_word": 1980
+ },
+ {
+  "url": "https://www.closetworld.com/near/pomona",
+  "http_code": 200,
+  "title": [
+   "Custom Closets in Pomona, CA | Closet World"
+  ],
+  "meta_description": [
+   "Custom closets and garage cabinets for Pomona homes, from Lincoln Park to Phillips Ranch. Free in-home design; install in as little as 9 days."
+  ],
+  "h1": [
+   "Custom Closets & Organizers in Pomona, CA"
+  ],
+  "nr_h1": 1,
+  "canonical": "https://www.closetworld.com/near/pomona",
+  "page_is_noindex": false,
+  "compliant": true,
+  "is_in_sitemap": true,
+  "jsonld_schema_types": [
+   "Answer",
+   "BreadcrumbList",
+   "City",
+   "FAQPage",
+   "GeoCoordinates",
+   "ListItem",
+   "Question",
+   "Service"
+  ],
+  "incoming_links": 0,
+  "content_nr_word": 1944
+ },
+ {
+  "url": "https://www.closetworld.com/near/long-beach",
+  "http_code": 200,
+  "title": [
+   "Custom Closets in Long Beach, CA | Closet World"
+  ],
+  "meta_description": [
+   "Custom closets and garage cabinets for Long Beach homes, from Bixby Knolls to Naples. Free in-home design; install in as little as 9 days."
+  ],
+  "h1": [
+   "Custom Closets & Organizers in Long Beach, CA"
+  ],
+  "nr_h1": 1,
+  "canonical": "https://www.closetworld.com/near/long-beach",
+  "page_is_noindex": false,
+  "compliant": true,
+  "is_in_sitemap": true,
+  "jsonld_schema_types": [
+   "Answer",
+   "BreadcrumbList",
+   "City",
+   "FAQPage",
+   "GeoCoordinates",
+   "ListItem",
+   "Question",
+   "Service"
+  ],
+  "incoming_links": 0,
+  "content_nr_word": 2031
+ },
+ {
+  "url": "https://www.closetworld.com/near/santa-ana",
+  "http_code": 200,
+  "title": [
+   "Custom Closets in Santa Ana, CA | Closet World"
+  ],
+  "meta_description": [
+   "Custom closets and garage cabinets for Santa Ana homes, from French Park to Floral Park. Free in-home design; install in as little as 9 days."
+  ],
+  "h1": [
+   "Custom Closets & Organizers in Santa Ana, CA"
+  ],
+  "nr_h1": 1,
+  "canonical": "https://www.closetworld.com/near/santa-ana",
+  "page_is_noindex": false,
+  "compliant": true,
+  "is_in_sitemap": true,
+  "jsonld_schema_types": [
+   "Answer",
+   "BreadcrumbList",
+   "City",
+   "FAQPage",
+   "GeoCoordinates",
+   "ListItem",
+   "Question",
+   "Service"
+  ],
+  "incoming_links": 0,
+  "content_nr_word": 1997
+ },
+ {
+  "url": "https://www.closetworld.com/near/victorville",
+  "http_code": 200,
+  "title": [
+   "Custom Closets in Victorville, CA | Closet World"
+  ],
+  "meta_description": [
+   "Custom closets and garage cabinets for Victorville homes, from Old Town to newer tracts. Free in-home design; install in as little as 9 days."
+  ],
+  "h1": [
+   "Custom Closets & Organizers in Victorville, CA"
+  ],
+  "nr_h1": 1,
+  "canonical": "https://www.closetworld.com/near/victorville",
+  "page_is_noindex": false,
+  "compliant": true,
+  "is_in_sitemap": true,
+  "jsonld_schema_types": [
+   "Answer",
+   "BreadcrumbList",
+   "City",
+   "FAQPage",
+   "GeoCoordinates",
+   "ListItem",
+   "Question",
+   "Service"
+  ],
+  "incoming_links": 0,
+  "content_nr_word": 1999
+ },
+ {
+  "url": "https://www.closetworld.com/near/oxnard",
+  "http_code": 200,
+  "title": [
+   "Custom Closets in Oxnard, CA | Closet World"
+  ],
+  "meta_description": [
+   "Custom closets and garage cabinets for Oxnard homes, from the historic district to RiverPark. Free in-home design; install in as little as 9 days."
+  ],
+  "h1": [
+   "Custom Closets & Organizers in Oxnard, CA"
+  ],
+  "nr_h1": 1,
+  "canonical": "https://www.closetworld.com/near/oxnard",
+  "page_is_noindex": false,
+  "compliant": true,
+  "is_in_sitemap": true,
+  "jsonld_schema_types": [
+   "Answer",
+   "BreadcrumbList",
+   "City",
+   "FAQPage",
+   "GeoCoordinates",
+   "ListItem",
+   "Question",
+   "Service"
+  ],
+  "incoming_links": 0,
+  "content_nr_word": 1986
+ },
+ {
+  "url": "https://www.closetworld.com/near/garage-cabinets-san-diego",
+  "http_code": 200,
+  "title": [
+   "Garage Cabinets in San Diego, CA | Closet World"
+  ],
+  "meta_description": [
+   "Garage cabinets for San Diego homes, from 1950s Clairemont to North County, designed by our Vista team. Measured in your garage; install in as little as 9 days."
+  ],
+  "h1": [
+   "Garage Cabinets in San Diego, CA"
+  ],
+  "nr_h1": 1,
+  "canonical": "https://www.closetworld.com/near/garage-cabinets-san-diego",
+  "page_is_noindex": false,
+  "compliant": true,
+  "is_in_sitemap": true,
+  "jsonld_schema_types": [
+   "AdministrativeArea",
+   "Answer",
+   "BreadcrumbList",
+   "FAQPage",
+   "ListItem",
+   "Question",
+   "Service"
+  ],
+  "incoming_links": 2,
+  "content_nr_word": 1962
+ },
+ {
+  "url": "https://www.closetworld.com/near/stockton",
+  "http_code": 200,
+  "title": [
+   "Custom Closets in Stockton, CA | Closet World"
+  ],
+  "meta_description": [
+   "Custom closets and garage cabinets for Stockton homes, from the Magnolia district to Brookside. Free in-home design; install in as little as 9 days."
+  ],
+  "h1": [
+   "Custom Closets & Organizers in Stockton, CA"
+  ],
+  "nr_h1": 1,
+  "canonical": "https://www.closetworld.com/near/stockton",
+  "page_is_noindex": false,
+  "compliant": true,
+  "is_in_sitemap": true,
+  "jsonld_schema_types": [
+   "Answer",
+   "BreadcrumbList",
+   "City",
+   "FAQPage",
+   "GeoCoordinates",
+   "ListItem",
+   "Question",
+   "Service"
+  ],
+  "incoming_links": 0,
+  "content_nr_word": 1962
+ },
+ {
+  "url": "https://www.closetworld.com/near/fontana",
+  "http_code": 200,
+  "title": [
+   "Custom Closets in Fontana, CA | Closet World"
+  ],
+  "meta_description": [
+   "Custom closets and garage cabinets for Fontana homes, from central ranch houses to Sierra Lakes. Free in-home design; install in as little as 9 days."
+  ],
+  "h1": [
+   "Custom Closets & Organizers in Fontana, CA"
+  ],
+  "nr_h1": 1,
+  "canonical": "https://www.closetworld.com/near/fontana",
+  "page_is_noindex": false,
+  "compliant": true,
+  "is_in_sitemap": true,
+  "jsonld_schema_types": [
+   "Answer",
+   "BreadcrumbList",
+   "City",
+   "FAQPage",
+   "GeoCoordinates",
+   "ListItem",
+   "Question",
+   "Service"
+  ],
+  "incoming_links": 0,
+  "content_nr_word": 1940
+ },
+ {
+  "url": "https://www.closetworld.com/near/moreno-valley",
+  "http_code": 200,
+  "title": [
+   "Custom Closets in Moreno Valley, CA | Closet World"
+  ],
+  "meta_description": [
+   "Custom closets and garage cabinets for Moreno Valley homes, from Sunnymead Ranch to rural lots. Free in-home design; install in as little as 9 days."
+  ],
+  "h1": [
+   "Custom Closets & Organizers in Moreno Valley, CA"
+  ],
+  "nr_h1": 1,
+  "canonical": "https://www.closetworld.com/near/moreno-valley",
+  "page_is_noindex": false,
+  "compliant": true,
+  "is_in_sitemap": true,
+  "jsonld_schema_types": [
+   "Answer",
+   "BreadcrumbList",
+   "City",
+   "FAQPage",
+   "GeoCoordinates",
+   "ListItem",
+   "Question",
+   "Service"
+  ],
+  "incoming_links": 0,
+  "content_nr_word": 1974
+ },
+ {
+  "url": "https://www.closetworld.com/near/los-altos",
+  "http_code": 200,
+  "title": [
+   "Custom Closets in Los Altos, CA | Closet World"
+  ],
+  "meta_description": [
+   "Custom closets and garage cabinets for Los Altos ranch homes on quarter-acre lots. Free in-home design; install in as little as 9 days."
+  ],
+  "h1": [
+   "Custom Closets & Organizers in Los Altos, CA"
+  ],
+  "nr_h1": 1,
+  "canonical": "https://www.closetworld.com/near/los-altos",
+  "page_is_noindex": false,
+  "compliant": true,
+  "is_in_sitemap": true,
+  "jsonld_schema_types": [
+   "Answer",
+   "BreadcrumbList",
+   "City",
+   "FAQPage",
+   "GeoCoordinates",
+   "ListItem",
+   "Question",
+   "Service"
+  ],
+  "incoming_links": 0,
+  "content_nr_word": 1969
+ },
+ {
+  "url": "https://www.closetworld.com/near/closet-doors-sacramento",
+  "http_code": 200,
+  "title": [
+   "Closet Doors in Sacramento, CA | Closet World"
+  ],
+  "meta_description": [
+   "Sliding, bifold and mirrored closet doors for Sacramento homes, from 1930s Land Park to North Natomas. Measured to your opening by Closet World. Book a visit."
+  ],
+  "h1": [
+   "Custom Closet Doors in Sacramento, CA"
+  ],
+  "nr_h1": 1,
+  "canonical": "https://www.closetworld.com/near/closet-doors-sacramento",
+  "page_is_noindex": false,
+  "compliant": true,
+  "is_in_sitemap": true,
+  "jsonld_schema_types": [
+   "AdministrativeArea",
+   "Answer",
+   "BreadcrumbList",
+   "FAQPage",
+   "ListItem",
+   "Question",
+   "Service"
+  ],
+  "incoming_links": 2,
+  "content_nr_word": 1856
+ },
+ {
+  "url": "https://www.closetworld.com/near/downey",
+  "http_code": 200,
+  "title": [
+   "Custom Closets in Downey, CA | Closet World"
+  ],
+  "meta_description": [
+   "Custom closets and garage cabinets for Downey homes, from 1950s tracts to townhomes. Free in-home design; install in as little as 9 days."
+  ],
+  "h1": [
+   "Custom Closets & Organizers in Downey, CA"
+  ],
+  "nr_h1": 1,
+  "canonical": "https://www.closetworld.com/near/downey",
+  "page_is_noindex": false,
+  "compliant": true,
+  "is_in_sitemap": true,
+  "jsonld_schema_types": [
+   "Answer",
+   "BreadcrumbList",
+   "City",
+   "FAQPage",
+   "GeoCoordinates",
+   "ListItem",
+   "Question",
+   "Service"
+  ],
+  "incoming_links": 0,
+  "content_nr_word": 1972
+ },
+ {
+  "url": "https://www.closetworld.com/near/santa-clara",
+  "http_code": 200,
+  "title": [
+   "Custom Closets in Santa Clara, CA | Closet World"
+  ],
+  "meta_description": [
+   "Custom closets and garage cabinets for Santa Clara homes, from the Old Quad to Rivermark. Free in-home design; install in as little as 9 days."
+  ],
+  "h1": [
+   "Custom Closets & Organizers in Santa Clara, CA"
+  ],
+  "nr_h1": 1,
+  "canonical": "https://www.closetworld.com/near/santa-clara",
+  "page_is_noindex": false,
+  "compliant": true,
+  "is_in_sitemap": true,
+  "jsonld_schema_types": [
+   "Answer",
+   "BreadcrumbList",
+   "City",
+   "FAQPage",
+   "GeoCoordinates",
+   "ListItem",
+   "Question",
+   "Service"
+  ],
+  "incoming_links": 0,
+  "content_nr_word": 1968
+ },
+ {
+  "url": "https://www.closetworld.com/near/elk-grove",
+  "http_code": 200,
+  "title": [
+   "Custom Closets in Elk Grove, CA | Closet World"
+  ],
+  "meta_description": [
+   "Custom closets and garage cabinets for Elk Grove homes, from Old Town to Laguna West and Laguna Ridge. Free in-home design; install in as little as 9 days."
+  ],
+  "h1": [
+   "Custom Closets & Organizers in Elk Grove, CA"
+  ],
+  "nr_h1": 1,
+  "canonical": "https://www.closetworld.com/near/elk-grove",
+  "page_is_noindex": false,
+  "compliant": true,
+  "is_in_sitemap": true,
+  "jsonld_schema_types": [
+   "Answer",
+   "BreadcrumbList",
+   "City",
+   "FAQPage",
+   "GeoCoordinates",
+   "ListItem",
+   "Question",
+   "Service"
+  ],
+  "incoming_links": 0,
+  "content_nr_word": 2014
+ },
+ {
+  "url": "https://www.closetworld.com/near/torrance",
+  "http_code": 200,
+  "title": [
+   "Custom Closets in Torrance, CA | Closet World"
+  ],
+  "meta_description": [
+   "Custom closet organizers and garage cabinets for Torrance homes, from Old Torrance to Hollywood Riviera. Free in-home design; install in as little as 9 days."
+  ],
+  "h1": [
+   "Custom Closets & Organizers in Torrance, CA"
+  ],
+  "nr_h1": 1,
+  "canonical": "https://www.closetworld.com/near/torrance",
+  "page_is_noindex": false,
+  "compliant": true,
+  "is_in_sitemap": true,
+  "jsonld_schema_types": [
+   "Answer",
+   "BreadcrumbList",
+   "City",
+   "FAQPage",
+   "GeoCoordinates",
+   "ListItem",
+   "Question",
+   "Service"
+  ],
+  "incoming_links": 3,
+  "content_nr_word": 1885
+ },
+ {
+  "url": "https://www.closetworld.com/near/murphy-beds-san-jose",
+  "http_code": 200,
+  "title": [
+   "Murphy Beds in San Jose, CA | Closet World"
+  ],
+  "meta_description": [
+   "Murphy beds and wall beds for San Jose ranch homes, Eichlers and backyard ADUs. A designer measures your room and plans the bed with you. Book a visit."
+  ],
+  "h1": [
+   "Murphy Beds & Wall Beds in San Jose"
+  ],
+  "nr_h1": 1,
+  "canonical": "https://www.closetworld.com/near/murphy-beds-san-jose",
+  "page_is_noindex": false,
+  "compliant": true,
+  "is_in_sitemap": true,
+  "jsonld_schema_types": [
+   "AdministrativeArea",
+   "Answer",
+   "BreadcrumbList",
+   "FAQPage",
+   "ListItem",
+   "Question",
+   "Service"
+  ],
+  "incoming_links": 2,
+  "content_nr_word": 1924
+ },
+ {
+  "url": "https://www.closetworld.com/near/san-bernardino",
+  "http_code": 200,
+  "title": [
+   "Custom Closets in San Bernardino, CA | Closet World"
+  ],
+  "meta_description": [
+   "Custom closets and garage cabinets for San Bernardino homes, from Del Rosa to Verdemont. Free in-home design; install in as little as 9 days."
+  ],
+  "h1": [
+   "Custom Closets & Organizers in San Bernardino, CA"
+  ],
+  "nr_h1": 1,
+  "canonical": "https://www.closetworld.com/near/san-bernardino",
+  "page_is_noindex": false,
+  "compliant": true,
+  "is_in_sitemap": true,
+  "jsonld_schema_types": [
+   "Answer",
+   "BreadcrumbList",
+   "City",
+   "FAQPage",
+   "GeoCoordinates",
+   "ListItem",
+   "Question",
+   "Service"
+  ],
+  "incoming_links": 0,
+  "content_nr_word": 1973
+ },
+ {
+  "url": "https://www.closetworld.com/near/pasadena",
+  "http_code": 200,
+  "title": [
+   "Custom Closets in Pasadena, CA | Closet World"
+  ],
+  "meta_description": [
+   "Closet organizers for Pasadena bungalows, bungalow courts and hillside ranch homes in Linda Vista. Free in-home design; install in as little as 9 days."
+  ],
+  "h1": [
+   "Custom Closets & Organizers in Pasadena, CA"
+  ],
+  "nr_h1": 1,
+  "canonical": "https://www.closetworld.com/near/pasadena",
+  "page_is_noindex": false,
+  "compliant": true,
+  "is_in_sitemap": true,
+  "jsonld_schema_types": [
+   "Answer",
+   "BreadcrumbList",
+   "City",
+   "FAQPage",
+   "GeoCoordinates",
+   "ListItem",
+   "Question",
+   "Service"
+  ],
+  "incoming_links": 1,
+  "content_nr_word": 2044
+ },
+ {
+  "url": "https://www.closetworld.com/near/los-altos-hills",
+  "http_code": 200,
+  "title": [
+   "Custom Closets in Los Altos Hills, CA | Closet World"
+  ],
+  "meta_description": [
+   "Custom closets and garage storage for Los Altos Hills homes on one-acre lots, 1960s homes to Quarry Hills. Free in-home design; install in as little as 9 days."
+  ],
+  "h1": [
+   "Custom Closets & Organizers in Los Altos Hills, CA"
+  ],
+  "nr_h1": 1,
+  "canonical": "https://www.closetworld.com/near/los-altos-hills",
+  "page_is_noindex": false,
+  "compliant": true,
+  "is_in_sitemap": true,
+  "jsonld_schema_types": [
+   "Answer",
+   "BreadcrumbList",
+   "City",
+   "FAQPage",
+   "GeoCoordinates",
+   "ListItem",
+   "Question",
+   "Service"
+  ],
+  "incoming_links": 0,
+  "content_nr_word": 1958
+ },
+ {
+  "url": "https://www.closetworld.com/near/murphy-beds-sacramento",
+  "http_code": 200,
+  "title": [
+   "Murphy Beds in Sacramento, CA | Closet World"
+  ],
+  "meta_description": [
+   "Murphy beds and wall beds for Sacramento guest rooms, offices and backyard ADUs, from Land Park to Elk Grove. Install in as little as 9 days."
+  ],
+  "h1": [
+   "Murphy Beds & Wall Beds in Sacramento"
+  ],
+  "nr_h1": 1,
+  "canonical": "https://www.closetworld.com/near/murphy-beds-sacramento",
+  "page_is_noindex": false,
+  "compliant": true,
+  "is_in_sitemap": true,
+  "jsonld_schema_types": [
+   "AdministrativeArea",
+   "Answer",
+   "BreadcrumbList",
+   "FAQPage",
+   "ListItem",
+   "Question",
+   "Service"
+  ],
+  "incoming_links": 3,
+  "content_nr_word": 1994
+ },
+ {
+  "url": "https://www.closetworld.com/near/palm-springs",
+  "http_code": 200,
+  "title": [
+   "Custom Closets in Palm Springs, CA | Closet World"
+  ],
+  "meta_description": [
+   "Custom closets and garage cabinets for Palm Springs homes, from Las Palmas to casitas. Free in-home design; install in as little as 9 days."
+  ],
+  "h1": [
+   "Custom Closets & Organizers in Palm Springs, CA"
+  ],
+  "nr_h1": 1,
+  "canonical": "https://www.closetworld.com/near/palm-springs",
+  "page_is_noindex": false,
+  "compliant": true,
+  "is_in_sitemap": true,
+  "jsonld_schema_types": [
+   "Answer",
+   "BreadcrumbList",
+   "City",
+   "FAQPage",
+   "GeoCoordinates",
+   "ListItem",
+   "Question",
+   "Service"
+  ],
+  "incoming_links": 0,
+  "content_nr_word": 1970
+ },
+ {
+  "url": "https://www.closetworld.com/near/yorba-linda",
+  "http_code": 200,
+  "title": [
+   "Custom Closets in Yorba Linda, CA | Closet World"
+  ],
+  "meta_description": [
+   "Custom closet organizers and garage cabinets for Yorba Linda homes, from Town Center to Vista del Verde. Free in-home design; install in as little as 9 days."
+  ],
+  "h1": [
+   "Custom Closets & Organizers in Yorba Linda, CA"
+  ],
+  "nr_h1": 1,
+  "canonical": "https://www.closetworld.com/near/yorba-linda",
+  "page_is_noindex": false,
+  "compliant": true,
+  "is_in_sitemap": true,
+  "jsonld_schema_types": [
+   "Answer",
+   "BreadcrumbList",
+   "City",
+   "FAQPage",
+   "GeoCoordinates",
+   "ListItem",
+   "Question",
+   "Service"
+  ],
+  "incoming_links": 0,
+  "content_nr_word": 2010
+ },
+ {
+  "url": "https://www.closetworld.com/near/santa-rosa",
+  "http_code": 200,
+  "title": [
+   "Closet Organizers in Santa Rosa, CA | Closet World"
+  ],
+  "meta_description": [
+   "Custom closets for Santa Rosa homes, from Cherry Street to Montgomery Village and Bennett Valley. Free in-home design; install in as little as 9 days."
+  ],
+  "h1": [
+   "Custom Closets & Organizers in Santa Rosa, CA"
+  ],
+  "nr_h1": 1,
+  "canonical": "https://www.closetworld.com/near/santa-rosa",
+  "page_is_noindex": false,
+  "compliant": true,
+  "is_in_sitemap": true,
+  "jsonld_schema_types": [
+   "Answer",
+   "BreadcrumbList",
+   "City",
+   "FAQPage",
+   "GeoCoordinates",
+   "ListItem",
+   "Question",
+   "Service"
+  ],
+  "incoming_links": 1,
+  "content_nr_word": 1982
+ },
+ {
+  "url": "https://www.closetworld.com/near/walnut-creek",
+  "http_code": 200,
+  "title": [
+   "Custom Closets in Walnut Creek, CA | Closet World"
+  ],
+  "meta_description": [
+   "Custom closets and garage cabinets for Walnut Creek homes, from Rancho San Miguel to Rossmoor. Free in-home design; install in as little as 9 days."
+  ],
+  "h1": [
+   "Custom Closets & Organizers in Walnut Creek, CA"
+  ],
+  "nr_h1": 1,
+  "canonical": "https://www.closetworld.com/near/walnut-creek",
+  "page_is_noindex": false,
+  "compliant": true,
+  "is_in_sitemap": true,
+  "jsonld_schema_types": [
+   "Answer",
+   "BreadcrumbList",
+   "City",
+   "FAQPage",
+   "GeoCoordinates",
+   "ListItem",
+   "Question",
+   "Service"
+  ],
+  "incoming_links": 0,
+  "content_nr_word": 1978
+ },
+ {
+  "url": "https://www.closetworld.com/near/sacramento-ca",
+  "http_code": 200,
+  "title": [
+   "Custom Closets Near Downtown Sacramento | Closet World"
+  ],
+  "meta_description": [
+   "Custom closets for Sacramento homes, from Boulevard Park and Poverty Ridge to South Land Park Hills. Free in-home design; install in as little as 9 days."
+  ],
+  "h1": [
+   "Custom Closets & Organizers in Sacramento, CA"
+  ],
+  "nr_h1": 1,
+  "canonical": "https://www.closetworld.com/near/sacramento-ca",
+  "page_is_noindex": false,
+  "compliant": true,
+  "is_in_sitemap": true,
+  "jsonld_schema_types": [
+   "Answer",
+   "BreadcrumbList",
+   "City",
+   "FAQPage",
+   "GeoCoordinates",
+   "HomeAndConstructionBusiness",
+   "ListItem",
+   "Organization",
+   "PostalAddress",
+   "Question"
+  ],
+  "incoming_links": 0,
+  "content_nr_word": 1868
+ },
+ {
+  "url": "https://www.closetworld.com/near/atherton",
+  "http_code": 200,
+  "title": [
+   "Custom Closets in Atherton, CA | Closet World"
+  ],
+  "meta_description": [
+   "Custom closets and garage cabinets for Atherton homes, from 1940s and 1950s houses to Lindenwood. Free in-home design; install in as little as 9 days."
+  ],
+  "h1": [
+   "Custom Closets & Organizers in Atherton, CA"
+  ],
+  "nr_h1": 1,
+  "canonical": "https://www.closetworld.com/near/atherton",
+  "page_is_noindex": false,
+  "compliant": true,
+  "is_in_sitemap": true,
+  "jsonld_schema_types": [
+   "Answer",
+   "BreadcrumbList",
+   "City",
+   "FAQPage",
+   "GeoCoordinates",
+   "ListItem",
+   "Question",
+   "Service"
+  ],
+  "incoming_links": 0,
+  "content_nr_word": 1978
+ },
+ {
+  "url": "https://www.closetworld.com/near/garden-grove",
+  "http_code": 200,
+  "title": [
+   "Custom Closets in Garden Grove, CA | Closet World"
+  ],
+  "meta_description": [
+   "Custom closets and garage cabinets for Garden Grove homes, from postwar streets to backyard ADUs. Free in-home design; install in as little as 9 days."
+  ],
+  "h1": [
+   "Custom Closets & Organizers in Garden Grove, CA"
+  ],
+  "nr_h1": 1,
+  "canonical": "https://www.closetworld.com/near/garden-grove",
+  "page_is_noindex": false,
+  "compliant": true,
+  "is_in_sitemap": true,
+  "jsonld_schema_types": [
+   "Answer",
+   "BreadcrumbList",
+   "City",
+   "FAQPage",
+   "GeoCoordinates",
+   "ListItem",
+   "Question",
+   "Service"
+  ],
+  "incoming_links": 0,
+  "content_nr_word": 1995
+ },
+ {
+  "url": "https://www.closetworld.com/near/saratoga",
+  "http_code": 200,
+  "title": [
+   "Custom Closets in Saratoga, CA | Closet World"
+  ],
+  "meta_description": [
+   "Custom closets and garage cabinets for Saratoga homes, from Saratoga Woods to the Golden Triangle. Free in-home design; install in as little as 9 days."
+  ],
+  "h1": [
+   "Custom Closets & Organizers in Saratoga, CA"
+  ],
+  "nr_h1": 1,
+  "canonical": "https://www.closetworld.com/near/saratoga",
+  "page_is_noindex": false,
+  "compliant": true,
+  "is_in_sitemap": true,
+  "jsonld_schema_types": [
+   "Answer",
+   "BreadcrumbList",
+   "City",
+   "FAQPage",
+   "GeoCoordinates",
+   "ListItem",
+   "Question",
+   "Service"
+  ],
+  "incoming_links": 0,
+  "content_nr_word": 1981
+ },
+ {
+  "url": "https://www.closetworld.com/near/costa-mesa",
+  "http_code": 200,
+  "title": [
+   "Custom Closets in Costa Mesa, CA | Closet World"
+  ],
+  "meta_description": [
+   "Custom closets and garage cabinets for Costa Mesa homes, from the Eastside to Mesa Verde. Free in-home design; install in as little as 9 days."
+  ],
+  "h1": [
+   "Custom Closets & Organizers in Costa Mesa, CA"
+  ],
+  "nr_h1": 1,
+  "canonical": "https://www.closetworld.com/near/costa-mesa",
+  "page_is_noindex": false,
+  "compliant": true,
+  "is_in_sitemap": true,
+  "jsonld_schema_types": [
+   "Answer",
+   "BreadcrumbList",
+   "City",
+   "FAQPage",
+   "GeoCoordinates",
+   "ListItem",
+   "Question",
+   "Service"
+  ],
+  "incoming_links": 0,
+  "content_nr_word": 1952
+ },
+ {
+  "url": "https://www.closetworld.com/near/garage-cabinets-san-jose",
+  "http_code": 200,
+  "title": [
+   "Garage Cabinets in San Jose, CA | Closet World"
+  ],
+  "meta_description": [
+   "Garage cabinets, workbenches and wall storage for San Jose and Silicon Valley garages, designed by our Hayward team. Install in as little as 9 days."
+  ],
+  "h1": [
+   "Garage Cabinets & Storage in San Jose & Silicon Valley"
+  ],
+  "nr_h1": 1,
+  "canonical": "https://www.closetworld.com/near/garage-cabinets-san-jose",
+  "page_is_noindex": false,
+  "compliant": true,
+  "is_in_sitemap": true,
+  "jsonld_schema_types": [
+   "AdministrativeArea",
+   "Answer",
+   "BreadcrumbList",
+   "FAQPage",
+   "ListItem",
+   "Question",
+   "Service"
+  ],
+  "incoming_links": 1,
+  "content_nr_word": 1959
+ },
+ {
+  "url": "https://www.closetworld.com/near/berkeley",
+  "http_code": 200,
+  "title": [
+   "Custom Closets in Berkeley, CA | Closet World"
+  ],
+  "meta_description": [
+   "Custom closets and garage cabinets for Berkeley homes, from Northside to Elmwood and Thousand Oaks. Free in-home design; install in as little as 9 days."
+  ],
+  "h1": [
+   "Custom Closets & Organizers in Berkeley, CA"
+  ],
+  "nr_h1": 1,
+  "canonical": "https://www.closetworld.com/near/berkeley",
+  "page_is_noindex": false,
+  "compliant": true,
+  "is_in_sitemap": true,
+  "jsonld_schema_types": [
+   "Answer",
+   "BreadcrumbList",
+   "City",
+   "FAQPage",
+   "GeoCoordinates",
+   "ListItem",
+   "Question",
+   "Service"
+  ],
+  "incoming_links": 0,
+  "content_nr_word": 1964
+ },
+ {
+  "url": "https://www.closetworld.com/near/garage-cabinets-orange-county",
+  "http_code": 200,
+  "title": [
+   "Garage Cabinets in Orange County, CA | Closet World"
+  ],
+  "meta_description": [
+   "Garage cabinets, workbenches and overhead storage for Orange County garages, built in our City of Industry factory. Free in-home design."
+  ],
+  "h1": [
+   "Garage Cabinets & Storage in Orange County"
+  ],
+  "nr_h1": 1,
+  "canonical": "https://www.closetworld.com/near/garage-cabinets-orange-county",
+  "page_is_noindex": false,
+  "compliant": true,
+  "is_in_sitemap": true,
+  "jsonld_schema_types": [
+   "AdministrativeArea",
+   "Answer",
+   "BreadcrumbList",
+   "FAQPage",
+   "ListItem",
+   "Question",
+   "Service"
+  ],
+  "incoming_links": 3,
+  "content_nr_word": 1954
+ },
+ {
+  "url": "https://www.closetworld.com/near/fullerton",
+  "http_code": 200,
+  "title": [
+   "Custom Closets in Fullerton, CA | Closet World"
+  ],
+  "meta_description": [
+   "Custom closets and garage cabinets for Fullerton homes, from College Park to Amerige Heights. Free in-home design; install in as little as 9 days."
+  ],
+  "h1": [
+   "Custom Closets & Organizers in Fullerton, CA"
+  ],
+  "nr_h1": 1,
+  "canonical": "https://www.closetworld.com/near/fullerton",
+  "page_is_noindex": false,
+  "compliant": true,
+  "is_in_sitemap": true,
+  "jsonld_schema_types": [
+   "Answer",
+   "BreadcrumbList",
+   "City",
+   "FAQPage",
+   "GeoCoordinates",
+   "ListItem",
+   "Question",
+   "Service"
+  ],
+  "incoming_links": 0,
+  "content_nr_word": 1992
+ },
+ {
+  "url": "https://www.closetworld.com/near/vallejo",
+  "http_code": 200,
+  "title": [
+   "Custom Closets in Vallejo, CA | Closet World"
+  ],
+  "meta_description": [
+   "Custom closets and garage storage for Vallejo homes, from St. Vincent's Hill to Hiddenbrooke. Free in-home design; install in as little as 9 days."
+  ],
+  "h1": [
+   "Custom Closets & Organizers in Vallejo, CA"
+  ],
+  "nr_h1": 1,
+  "canonical": "https://www.closetworld.com/near/vallejo",
+  "page_is_noindex": false,
+  "compliant": true,
+  "is_in_sitemap": true,
+  "jsonld_schema_types": [
+   "Answer",
+   "BreadcrumbList",
+   "City",
+   "FAQPage",
+   "GeoCoordinates",
+   "ListItem",
+   "Question",
+   "Service"
+  ],
+  "incoming_links": 0,
+  "content_nr_word": 1973
+ },
+ {
+  "url": "https://www.closetworld.com/locations/",
+  "http_code": 301,
+  "title": [],
+  "meta_description": [],
+  "h1": [],
+  "nr_h1": 0,
+  "canonical": null,
+  "page_is_noindex": false,
+  "compliant": false,
+  "is_in_sitemap": false,
+  "jsonld_schema_types": [],
+  "incoming_links": 1,
+  "content_nr_word": 0
+ },
+ {
+  "url": "https://www.closetworld.com/products/office-sleep-work",
+  "http_code": 200,
+  "title": [
+   "Murphy Bed with Built-In Desk: Office Combo | Closet World"
+  ],
+  "meta_description": [
+   "Turn your home office into a guest room with a custom Murphy bed and built-in desk that folds into the wall, designed and built in-house by Closet World."
+  ],
+  "h1": [
+   "An office that can multitask: custom Murphy bed solutions"
+  ],
+  "nr_h1": 1,
+  "canonical": "https://www.closetworld.com/products/office-sleep-work",
+  "page_is_noindex": true,
+  "compliant": false,
+  "is_in_sitemap": false,
+  "jsonld_schema_types": [
+   "BreadcrumbList",
+   "ListItem"
+  ],
+  "incoming_links": 2,
+  "content_nr_word": 2602
+ }
+]

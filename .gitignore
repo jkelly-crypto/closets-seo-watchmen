@@ -1,0 +1,4 @@
+# Large raw pulls stay out of git. Commit summaries only.
+memory/rankings/raw/
+memory/rankings/**/*.raw.*
+scripts/__pycache__/

@@ -1,0 +1,18 @@
+tool,report,params,api_units
+mcp__Semrush__execute_report,issue_details,"{""project_id"": 26834172, ""snapshot_id"": ""6b1df5d415e94ad71af1dcce"", ""issue_id"": 2, ""display_limit"": 1000, ""page"": 1}",0
+mcp__Semrush__execute_report,issue_details,"{""project_id"": 26834172, ""snapshot_id"": ""6b1df5d415e94ad71af1dcce"", ""issue_id"": 4, ""display_limit"": 1000, ""page"": 1}",0
+mcp__Semrush__execute_report,issue_details,"{""project_id"": 26834172, ""snapshot_id"": ""6b1df5d415e94ad71af1dcce"", ""issue_id"": 6, ""display_limit"": 1000, ""page"": 1}",0
+mcp__Semrush__execute_report,issue_details,"{""project_id"": 26834172, ""snapshot_id"": ""6b1df5d415e94ad71af1dcce"", ""issue_id"": 8, ""display_limit"": 1000, ""page"": 1}",0
+mcp__Semrush__execute_report,issue_details,"{""project_id"": 26834172, ""snapshot_id"": ""6b1df5d415e94ad71af1dcce"", ""issue_id"": 103, ""display_limit"": 1000, ""page"": 1}",0
+mcp__Semrush__execute_report,issue_details,"{""project_id"": 26834172, ""snapshot_id"": ""6b1df5d415e94ad71af1dcce"", ""issue_id"": 104, ""display_limit"": 1000, ""page"": 1}",0
+mcp__Semrush__execute_report,issue_details,"{""project_id"": 5393247278207249, ""snapshot_id"": ""6b18aba0c66695616f88501c"", ""issue_id"": 2, ""display_limit"": 1000, ""page"": 1}",0
+mcp__Semrush__execute_report,issue_details,"{""project_id"": 5393247278207249, ""snapshot_id"": ""6b18aba0c66695616f88501c"", ""issue_id"": 4, ""display_limit"": 1000, ""page"": 1}",0
+mcp__Semrush__execute_report,issue_details,"{""project_id"": 5393247278207249, ""snapshot_id"": ""6b18aba0c66695616f88501c"", ""issue_id"": 6, ""display_limit"": 1000, ""page"": 1}",0
+mcp__Semrush__execute_report,issue_details,"{""project_id"": 5393247278207249, ""snapshot_id"": ""6b18aba0c66695616f88501c"", ""issue_id"": 15, ""display_limit"": 1000, ""page"": 1}",0
+mcp__Semrush__execute_report,issue_details,"{""project_id"": 5393247278207249, ""snapshot_id"": ""6b18aba0c66695616f88501c"", ""issue_id"": 33, ""display_limit"": 1000, ""page"": 1}",0
+mcp__Semrush__execute_report,issue_details,"{""project_id"": 5393247278207249, ""snapshot_id"": ""6b18aba0c66695616f88501c"", ""issue_id"": 102, ""display_limit"": 1000, ""page"": 1}",0
+mcp__Semrush__execute_report,issue_details,"{""project_id"": 5393247278207249, ""snapshot_id"": ""6b18aba0c66695616f88501c"", ""issue_id"": 104, ""display_limit"": 1000, ""page"": 1}",0
+mcp__Semrush__execute_report,issue_details,"{""project_id"": 5393247278207249, ""snapshot_id"": ""6b18aba0c66695616f88501c"", ""issue_id"": 106, ""display_limit"": 1000, ""page"": 1}",0
+mcp__Semrush__execute_report,issue_details,"{""project_id"": 5393247278207249, ""snapshot_id"": ""6b18aba0c66695616f88501c"", ""issue_id"": 6, ""display_limit"": 1000, ""page"": 2}",0
+mcp__Semrush__execute_report,issue_details,"{""project_id"": 5393247278207249, ""snapshot_id"": ""6b18aba0c66695616f88501c"", ""issue_id"": 106, ""display_limit"": 1000, ""page"": 2}",0
+mcp__Semrush__execute_report,issue_details,"{""project_id"": 5393247278207249, ""snapshot_id"": ""6b18aba0c66695616f88501c"", ""issue_id"": 6, ""display_limit"": 600, ""page"": 2}",0
