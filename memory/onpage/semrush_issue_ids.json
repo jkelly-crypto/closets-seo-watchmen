@@ -1,0 +1,20 @@
+{
+ "_source": "Semrush Site Audit meta_issues, project 26834172, read 2026-12-14. Issue ids are the same across projects.",
+ "weekly_watch": {
+  "1": "5xx errors",
+  "2": "4xx errors",
+  "3": "Title tag is missing or empty",
+  "4": "Blocked from crawling",
+  "6": "Duplicate title tag",
+  "8": "Broken internal links",
+  "15": "Duplicate meta descriptions",
+  "33": "Redirect chains and loops",
+  "38": "Broken canonical URLs",
+  "102": "Title element is too long",
+  "103": "Missing h1",
+  "104": "Multiple h1 tags",
+  "106": "Missing meta description",
+  "209": "Blocked by X-Robots-Tag: noindex HTTP header"
+ },
+ "note": "Only call issue_details for ids that appear in the project's defects list from the info report, so empty issues cost nothing."
+}

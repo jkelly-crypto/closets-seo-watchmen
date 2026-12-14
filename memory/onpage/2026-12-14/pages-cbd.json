@@ -1,0 +1,2560 @@
+[
+ {
+  "url": "https://www.closetsbydesign.com/",
+  "http_code": 200,
+  "title": [
+   "Custom Closet Design & Storage Solutions | Closets by Design"
+  ],
+  "meta_description": [
+   "Explore custom closet design and personalized storage for every room, from closets and garages to home offices. Closets by Design brings elegance to everyday living."
+  ],
+  "h1": [
+   "Custom Closet Design"
+  ],
+  "nr_h1": 1,
+  "canonical": "https://www.closetsbydesign.com/",
+  "page_is_noindex": false,
+  "compliant": true,
+  "is_in_sitemap": true,
+  "jsonld_schema_types": [
+   "ContactPoint",
+   "HowTo",
+   "HowToStep",
+   "ImageObject",
+   "Organization",
+   "WebSite"
+  ],
+  "incoming_links": 843,
+  "content_nr_word": 2258
+ },
+ {
+  "url": "https://www.closetsbydesign.com/product/walk-in-closets",
+  "http_code": 200,
+  "title": [
+   "Walk-In Closet Storage and Design | Closets by Design"
+  ],
+  "meta_description": [
+   "Explore walk-in closet design ideas built around how you dress: with custom islands, lighting, and cabinetry crafted by the experts."
+  ],
+  "h1": [
+   "Custom walk-in closets, designed around what you own."
+  ],
+  "nr_h1": 1,
+  "canonical": "https://www.closetsbydesign.com/product/walk-in-closets",
+  "page_is_noindex": false,
+  "compliant": true,
+  "is_in_sitemap": true,
+  "jsonld_schema_types": [
+   "Answer",
+   "BreadcrumbList",
+   "FAQPage",
+   "ListItem",
+   "Offer",
+   "Organization",
+   "Question",
+   "Service"
+  ],
+  "incoming_links": 813,
+  "content_nr_word": 4489
+ },
+ {
+  "url": "https://www.closetsbydesign.com/locations",
+  "http_code": 200,
+  "title": [
+   "Find a Closets by Design Location Near You | Closets by Design"
+  ],
+  "meta_description": [
+   "With locations across North America, Closets by Design offers elegant, personalized storage close to home. Explore our closets by design locations and find yours."
+  ],
+  "h1": [
+   "Find a Closets by Design Near You"
+  ],
+  "nr_h1": 1,
+  "canonical": "https://www.closetsbydesign.com/locations",
+  "page_is_noindex": false,
+  "compliant": true,
+  "is_in_sitemap": true,
+  "jsonld_schema_types": [
+   "BreadcrumbList",
+   "CollectionPage",
+   "ContactPoint",
+   "ImageObject",
+   "ListItem",
+   "Organization",
+   "WebSite"
+  ],
+  "incoming_links": 843,
+  "content_nr_word": 52314
+ },
+ {
+  "url": "https://www.closetsbydesign.com/product/pantry",
+  "http_code": 200,
+  "title": [
+   "Pantry Storage Design Ideas | Closets by Design"
+  ],
+  "meta_description": [
+   "Get organized with a custom pantry closet built around real pantry design ideas with adjustable shelving, pull-outs, and finishes for a personalized pantry closet"
+  ],
+  "h1": [
+   "Pantry cabinets, storage and organizer systems"
+  ],
+  "nr_h1": 1,
+  "canonical": "https://www.closetsbydesign.com/product/pantry",
+  "page_is_noindex": false,
+  "compliant": true,
+  "is_in_sitemap": true,
+  "jsonld_schema_types": [
+   "Answer",
+   "BreadcrumbList",
+   "FAQPage",
+   "ListItem",
+   "Offer",
+   "Organization",
+   "Question",
+   "Service"
+  ],
+  "incoming_links": 813,
+  "content_nr_word": 3855
+ },
+ {
+  "url": "https://www.closetsbydesign.com/category/closets",
+  "http_code": 200,
+  "title": [
+   "Custom Closets Systems & Closet Organizers | Closets by Design"
+  ],
+  "meta_description": [
+   "Discover custom closets designed for the way you live\u2014walk-ins, reach-ins, and closet organizers crafted with premium materials by Closets by Design today."
+  ],
+  "h1": [
+   "Custom Closet Systems",
+   "Custom Closet Systems"
+  ],
+  "nr_h1": 2,
+  "canonical": "https://www.closetsbydesign.com/category/closets",
+  "page_is_noindex": false,
+  "compliant": true,
+  "is_in_sitemap": true,
+  "jsonld_schema_types": [
+   "Answer",
+   "BreadcrumbList",
+   "FAQPage",
+   "ItemList",
+   "ListItem",
+   "Offer",
+   "Organization",
+   "Question",
+   "Service"
+  ],
+  "incoming_links": 813,
+  "content_nr_word": 7500
+ },
+ {
+  "url": "https://www.closetsbydesign.com/product/entertainment-centers",
+  "http_code": 200,
+  "title": [
+   "Custom Entertainment and Media Center Design | Closets by Design"
+  ],
+  "meta_description": [
+   "Create a polished focal point with a custom entertainment center designed around your space, your electronics, and your style"
+  ],
+  "h1": [
+   "Built in entertainment and media center design & storage"
+  ],
+  "nr_h1": 1,
+  "canonical": "https://www.closetsbydesign.com/product/entertainment-centers",
+  "page_is_noindex": false,
+  "compliant": true,
+  "is_in_sitemap": true,
+  "jsonld_schema_types": [
+   "Answer",
+   "BreadcrumbList",
+   "FAQPage",
+   "ListItem",
+   "Offer",
+   "Organization",
+   "Question",
+   "Service"
+  ],
+  "incoming_links": 813,
+  "content_nr_word": 3738
+ },
+ {
+  "url": "https://www.closetsbydesign.com/product/reach-in-closets",
+  "http_code": 200,
+  "title": [
+   "Reach-In Closets Designed for You | Closets by Design"
+  ],
+  "meta_description": [
+   "Explore custom reach in closet systems built for compact bedrooms, with tailored shelving, drawers, and finishes crafted by the experts to maximize space"
+  ],
+  "h1": [
+   "Reach-in closets built to maximize space"
+  ],
+  "nr_h1": 1,
+  "canonical": "https://www.closetsbydesign.com/product/reach-in-closets",
+  "page_is_noindex": false,
+  "compliant": true,
+  "is_in_sitemap": true,
+  "jsonld_schema_types": [
+   "Answer",
+   "BreadcrumbList",
+   "FAQPage",
+   "ListItem",
+   "Offer",
+   "Organization",
+   "Question",
+   "Service"
+  ],
+  "incoming_links": 813,
+  "content_nr_word": 4447
+ },
+ {
+  "url": "https://www.closetsbydesign.com/product/hobby-rooms",
+  "http_code": 200,
+  "title": [
+   "Custom Hobby Room Design & Craft Storage | Closets by Design"
+  ],
+  "meta_description": [
+   "Turn a spare room into an inspired hobby room design with custom cabinetry, work surfaces, and storage built around how you create"
+  ],
+  "h1": [
+   "Hobby room storage and cabinets"
+  ],
+  "nr_h1": 1,
+  "canonical": "https://www.closetsbydesign.com/product/hobby-rooms",
+  "page_is_noindex": false,
+  "compliant": true,
+  "is_in_sitemap": true,
+  "jsonld_schema_types": [
+   "Answer",
+   "BreadcrumbList",
+   "FAQPage",
+   "ListItem",
+   "Offer",
+   "Organization",
+   "Question",
+   "Service"
+  ],
+  "incoming_links": 813,
+  "content_nr_word": 3927
+ },
+ {
+  "url": "https://www.closetsbydesign.com/product/wardrobe-closets",
+  "http_code": 200,
+  "title": [
+   "Custom Wardrobe Closets | Closets by Design"
+  ],
+  "meta_description": [
+   "Give every piece its place with a custom bedroom wardrobe built for how you dress with tailored shelving, drawers, and finishes."
+  ],
+  "h1": [
+   "Custom wardrobe closet design"
+  ],
+  "nr_h1": 1,
+  "canonical": "https://www.closetsbydesign.com/product/wardrobe-closets",
+  "page_is_noindex": false,
+  "compliant": true,
+  "is_in_sitemap": true,
+  "jsonld_schema_types": [
+   "Answer",
+   "BreadcrumbList",
+   "FAQPage",
+   "ListItem",
+   "Offer",
+   "Organization",
+   "Question",
+   "Service"
+  ],
+  "incoming_links": 813,
+  "content_nr_word": 3402
+ },
+ {
+  "url": "https://www.closetsbydesign.com/product/garage-flooring",
+  "http_code": 200,
+  "title": [
+   "Custom Garage Flooring Options | Closets by Design"
+  ],
+  "meta_description": [
+   "Enhance your garage with custom garage flooring options that are durable, stylish, and locally sourced. Discover premium finishes and expert installation."
+  ],
+  "h1": [
+   "Durable, locally sourced garage flooring"
+  ],
+  "nr_h1": 1,
+  "canonical": "https://www.closetsbydesign.com/product/garage-flooring",
+  "page_is_noindex": false,
+  "compliant": true,
+  "is_in_sitemap": true,
+  "jsonld_schema_types": [
+   "Answer",
+   "BreadcrumbList",
+   "FAQPage",
+   "ListItem",
+   "Offer",
+   "Organization",
+   "Question",
+   "Service"
+  ],
+  "incoming_links": 813,
+  "content_nr_word": 3872
+ },
+ {
+  "url": "https://www.closetsbydesign.com/product/home-office",
+  "http_code": 200,
+  "title": [
+   "Home Office Storage Solutions Installed For You | Closets by Design"
+  ],
+  "meta_description": [
+   "Work better in a home office built for you. Closets by Design creates custom closet designs for home office spaces with smart storage and refined finishes."
+  ],
+  "h1": [
+   "Custom home office storage & design"
+  ],
+  "nr_h1": 1,
+  "canonical": "https://www.closetsbydesign.com/product/home-office",
+  "page_is_noindex": false,
+  "compliant": true,
+  "is_in_sitemap": true,
+  "jsonld_schema_types": [
+   "Answer",
+   "BreadcrumbList",
+   "FAQPage",
+   "ListItem",
+   "Offer",
+   "Organization",
+   "Question",
+   "Service"
+  ],
+  "incoming_links": 813,
+  "content_nr_word": 4394
+ },
+ {
+  "url": "https://www.closetsbydesign.com/category/garage",
+  "http_code": 200,
+  "title": [
+   "Custom Garage Storage & Organization Systems, | Closets by Design"
+  ],
+  "meta_description": [
+   "Reimagine your garage with custom garage cabinets and sleek storage systems tailored to your lifestyle. Discover upscale utility with Closets by Design."
+  ],
+  "h1": [
+   "Garage storage systems & cabinets"
+  ],
+  "nr_h1": 1,
+  "canonical": "https://www.closetsbydesign.com/category/garage",
+  "page_is_noindex": false,
+  "compliant": true,
+  "is_in_sitemap": true,
+  "jsonld_schema_types": [
+   "Answer",
+   "BreadcrumbList",
+   "FAQPage",
+   "ItemList",
+   "ListItem",
+   "Offer",
+   "Organization",
+   "Question",
+   "Service"
+  ],
+  "incoming_links": 813,
+  "content_nr_word": 8269
+ },
+ {
+  "url": "https://www.closetsbydesign.com/category/living-entertainment",
+  "http_code": 200,
+  "title": [
+   "Custom Living Room Spaces, Wall Beds & More | Closets by Design"
+  ],
+  "meta_description": [
+   "Transform everyday living areas with beautifully tailored designs and wall beds, media centers, and hobby rooms crafted with the craftsmanship of Closets by Design."
+  ],
+  "h1": [
+   "Living Room Storage, Wall Beds, Media Centers and More"
+  ],
+  "nr_h1": 1,
+  "canonical": "https://www.closetsbydesign.com/category/living-entertainment",
+  "page_is_noindex": false,
+  "compliant": true,
+  "is_in_sitemap": true,
+  "jsonld_schema_types": [
+   "Answer",
+   "BreadcrumbList",
+   "FAQPage",
+   "ItemList",
+   "ListItem",
+   "Offer",
+   "Organization",
+   "Question",
+   "Service"
+  ],
+  "incoming_links": 813,
+  "content_nr_word": 11320
+ },
+ {
+  "url": "https://www.closetsbydesign.com/product/laundry-rooms",
+  "http_code": 200,
+  "title": [
+   "Laundry Room Storage Solutions | Closets by Design"
+  ],
+  "meta_description": [
+   "Bring order to wash day with a custom laundry room closet designs like built-in cabinetry, folding counters, and hidden storage"
+  ],
+  "h1": [
+   "Laundry room cabinets, hidden storage and folding counters"
+  ],
+  "nr_h1": 1,
+  "canonical": "https://www.closetsbydesign.com/product/laundry-rooms",
+  "page_is_noindex": false,
+  "compliant": true,
+  "is_in_sitemap": true,
+  "jsonld_schema_types": [
+   "Answer",
+   "BreadcrumbList",
+   "FAQPage",
+   "ListItem",
+   "Offer",
+   "Organization",
+   "Question",
+   "Service"
+  ],
+  "incoming_links": 813,
+  "content_nr_word": 3637
+ },
+ {
+  "url": "https://www.closetsbydesign.com/product/garage-cabinets",
+  "http_code": 200,
+  "title": [
+   "Custom Garage Cabinets | Closets by Design"
+  ],
+  "meta_description": [
+   "Upgrade your garage with custom made garage cabinets that blend rugged durability with refined style. Designed for the way you live."
+  ],
+  "h1": [
+   "Custom garage cabinets that balance durability & style"
+  ],
+  "nr_h1": 1,
+  "canonical": "https://www.closetsbydesign.com/product/garage-cabinets",
+  "page_is_noindex": false,
+  "compliant": true,
+  "is_in_sitemap": true,
+  "jsonld_schema_types": [
+   "Answer",
+   "BreadcrumbList",
+   "FAQPage",
+   "ListItem",
+   "Offer",
+   "Organization",
+   "Question",
+   "Service"
+  ],
+  "incoming_links": 813,
+  "content_nr_word": 4135
+ },
+ {
+  "url": "https://www.closetsbydesign.com/category/office",
+  "http_code": 200,
+  "title": [
+   "Custom Office Storage & Design | Closets by Design"
+  ],
+  "meta_description": [
+   "Get a sophisticated workspace built around how you work. Explore custom office desks, cabinets, and smart storage crafted by Closets by Design."
+  ],
+  "h1": [
+   "Office design with desks, cabinets & smart storage"
+  ],
+  "nr_h1": 1,
+  "canonical": "https://www.closetsbydesign.com/category/office",
+  "page_is_noindex": false,
+  "compliant": true,
+  "is_in_sitemap": true,
+  "jsonld_schema_types": [
+   "BreadcrumbList",
+   "ListItem"
+  ],
+  "incoming_links": 813,
+  "content_nr_word": 6409
+ },
+ {
+  "url": "https://www.closetsbydesign.com/product/wall-beds",
+  "http_code": 200,
+  "title": [
+   "Wall Beds Designed for Small Spaces | Closets by Design"
+  ],
+  "meta_description": [
+   "Turn any room into a guest room in seconds with a custom wall bed design featuring space-saving comfort and hidden storage."
+  ],
+  "h1": [
+   "Wall beds, Murphy beds and dual use room design"
+  ],
+  "nr_h1": 1,
+  "canonical": "https://www.closetsbydesign.com/product/wall-beds",
+  "page_is_noindex": false,
+  "compliant": true,
+  "is_in_sitemap": true,
+  "jsonld_schema_types": [
+   "Answer",
+   "BreadcrumbList",
+   "FAQPage",
+   "ListItem",
+   "Offer",
+   "Organization",
+   "Question",
+   "Service"
+  ],
+  "incoming_links": 813,
+  "content_nr_word": 3659
+ },
+ {
+  "url": "https://www.closetsbydesign.com/product/commercial-office",
+  "http_code": 200,
+  "title": [
+   "Built-In Office Storage for Businesses | Closets by Design"
+  ],
+  "meta_description": [
+   "Outfit your business with custom commercial office cabinets and storage systems built for performance. Closets by Design brings polish to every workspace."
+  ],
+  "h1": [
+   "Custom commercial office storage & design"
+  ],
+  "nr_h1": 1,
+  "canonical": "https://www.closetsbydesign.com/product/commercial-office",
+  "page_is_noindex": false,
+  "compliant": true,
+  "is_in_sitemap": true,
+  "jsonld_schema_types": [
+   "Answer",
+   "BreadcrumbList",
+   "ContactPoint",
+   "Country",
+   "EntryPoint",
+   "FAQPage",
+   "ImageObject",
+   "ListItem",
+   "Offer",
+   "OfferCatalog",
+   "Organization",
+   "Question",
+   "ReserveAction",
+   "Service",
+   "WebPage",
+   "WebSite"
+  ],
+  "incoming_links": 813,
+  "content_nr_word": 3935
+ },
+ {
+  "url": "https://www.closetsbydesign.com/product/garage-wall-organizing",
+  "http_code": 200,
+  "title": [
+   "Custom Wall Organization Systems | Closets by Design"
+  ],
+  "meta_description": [
+   "Maximize vertical space in your garage with custom wall organization systems designed for beauty, durability, and a perfect fit specifically crafted for you."
+  ],
+  "h1": [
+   "Garage wall organization systems that reclaim space"
+  ],
+  "nr_h1": 1,
+  "canonical": "https://www.closetsbydesign.com/product/garage-wall-organizing",
+  "page_is_noindex": false,
+  "compliant": true,
+  "is_in_sitemap": true,
+  "jsonld_schema_types": [
+   "Answer",
+   "BreadcrumbList",
+   "FAQPage",
+   "ListItem",
+   "Offer",
+   "Organization",
+   "Question",
+   "Service"
+  ],
+  "incoming_links": 813,
+  "content_nr_word": 3861
+ },
+ {
+  "url": "https://www.closetsbydesign.com/product/mudrooms",
+  "http_code": 200,
+  "title": [
+   "Mudroom Closet Design & Storage | Closets by Design"
+  ],
+  "meta_description": [
+   "Keep boots, coats, and bags in their place with a custom mudroom closet designed with benches, cubbies, doors, and expertly crafted cabinetry."
+  ],
+  "h1": [
+   "Benches, cubbies & cabinetry for a mudroom closet that works"
+  ],
+  "nr_h1": 1,
+  "canonical": "https://www.closetsbydesign.com/product/mudrooms",
+  "page_is_noindex": false,
+  "compliant": true,
+  "is_in_sitemap": true,
+  "jsonld_schema_types": [
+   "Answer",
+   "BreadcrumbList",
+   "FAQPage",
+   "ListItem",
+   "Offer",
+   "Organization",
+   "Question",
+   "Service"
+  ],
+  "incoming_links": 813,
+  "content_nr_word": 3807
+ },
+ {
+  "url": "https://www.closetsbydesign.com/our-locations/southern-california",
+  "http_code": 200,
+  "title": [
+   "Closets by Design Southern California | Custom Closet Company"
+  ],
+  "meta_description": [
+   "Book a free in-home design consultation for custom closets, garages and home offices in Southern California. Installed by our own trained team."
+  ],
+  "h1": [
+   "Closets by Design Southern California"
+  ],
+  "nr_h1": 1,
+  "canonical": "https://www.closetsbydesign.com/our-locations/southern-california",
+  "page_is_noindex": false,
+  "compliant": true,
+  "is_in_sitemap": true,
+  "jsonld_schema_types": [
+   "Answer",
+   "BreadcrumbList",
+   "FAQPage",
+   "GeoCoordinates",
+   "HomeAndConstructionBusiness",
+   "ListItem",
+   "LocalBusiness",
+   "OpeningHoursSpecification",
+   "Organization",
+   "Place",
+   "PostalAddress",
+   "Question",
+   "WebPage"
+  ],
+  "incoming_links": 556,
+  "content_nr_word": 3186
+ },
+ {
+  "url": "https://www.closetsbydesign.com/all-spaces/san-diego",
+  "http_code": 200,
+  "title": [
+   "Custom Storage in San Diego | Closets by Design"
+  ],
+  "meta_description": [
+   "Custom closets, garages, home offices, pantries and more, designed for every room in your home. Choose a space, then book a free in-home design consultation."
+  ],
+  "h1": [
+   "Custom storage for every room in San Diego"
+  ],
+  "nr_h1": 1,
+  "canonical": "https://www.closetsbydesign.com/all-spaces/san-diego",
+  "page_is_noindex": false,
+  "compliant": true,
+  "is_in_sitemap": true,
+  "jsonld_schema_types": [],
+  "incoming_links": 14,
+  "content_nr_word": 837
+ },
+ {
+  "url": "https://www.closetsbydesign.com/storage-solution/southern-california-garage-flooring",
+  "http_code": 200,
+  "title": [
+   "Garage Flooring in Los Angeles & Orange County | Closets by Design"
+  ],
+  "meta_description": [
+   "Durable garage flooring in the colors and finishes you choose, installed on its own or with custom garage cabinets. Book a free in-home design consultation."
+  ],
+  "h1": [
+   "Los Angeles and Orange CountyGarage flooring"
+  ],
+  "nr_h1": 1,
+  "canonical": "https://www.closetsbydesign.com/storage-solution/southern-california-garage-flooring",
+  "page_is_noindex": false,
+  "compliant": true,
+  "is_in_sitemap": true,
+  "jsonld_schema_types": [
+   "BreadcrumbList",
+   "ListItem"
+  ],
+  "incoming_links": 16,
+  "content_nr_word": 1735
+ },
+ {
+  "url": "https://www.closetsbydesign.com/space/southern-california-pantry",
+  "http_code": 200,
+  "title": [
+   "Custom Pantries in Los Angeles & Orange County | Closets by Design"
+  ],
+  "meta_description": [
+   "Pantry shelving, drawers and cabinets for walk-in and reach-in pantries, designed around your kitchen. See your options, then book a free in-home design consultation."
+  ],
+  "h1": [
+   "Los Angeles and Orange CountyCustom pantry storage"
+  ],
+  "nr_h1": 1,
+  "canonical": "https://www.closetsbydesign.com/space/southern-california-pantry",
+  "page_is_noindex": false,
+  "compliant": true,
+  "is_in_sitemap": true,
+  "jsonld_schema_types": [],
+  "incoming_links": 16,
+  "content_nr_word": 1916
+ },
+ {
+  "url": "https://www.closetsbydesign.com/storage-solution/san-diego-walk-in-closet",
+  "http_code": 200,
+  "title": [
+   "Walk-In Closets in San Diego | Closets by Design"
+  ],
+  "meta_description": [
+   "Walk-in closets planned around your wardrobe, with custom finishes, drawers and lighting. See layouts and options, then book a free in-home design consultation."
+  ],
+  "h1": [
+   "San DiegoCustom walk-in closets"
+  ],
+  "nr_h1": 1,
+  "canonical": "https://www.closetsbydesign.com/storage-solution/san-diego-walk-in-closet",
+  "page_is_noindex": false,
+  "compliant": true,
+  "is_in_sitemap": true,
+  "jsonld_schema_types": [
+   "BreadcrumbList",
+   "ListItem"
+  ],
+  "incoming_links": 14,
+  "content_nr_word": 2519
+ },
+ {
+  "url": "https://www.closetsbydesign.com/space/san-diego-custom-closets",
+  "http_code": 200,
+  "title": [
+   "Custom Closets in San Diego | Closets by Design"
+  ],
+  "meta_description": [
+   "Walk-in, reach-in and wardrobe closets designed for your space. See closet types, finishes and accessories, then book a free in-home design consultation."
+  ],
+  "h1": [
+   "Closets by Design San DiegoCustom closets San Diego"
+  ],
+  "nr_h1": 1,
+  "canonical": "https://www.closetsbydesign.com/space/san-diego-custom-closets",
+  "page_is_noindex": false,
+  "compliant": true,
+  "is_in_sitemap": true,
+  "jsonld_schema_types": [],
+  "incoming_links": 14,
+  "content_nr_word": 2675
+ },
+ {
+  "url": "https://www.closetsbydesign.com/product/office-accessories",
+  "http_code": 200,
+  "title": [
+   "Office Accessories & Desk Storage | Closets by Design"
+  ],
+  "meta_description": [
+   "Outfit your workspace with premium office accessories like cable organizers, desk trays, and home office file storage designed to keep every surface efficient and refined."
+  ],
+  "h1": [
+   "Accessories for office storage and organizer systems"
+  ],
+  "nr_h1": 1,
+  "canonical": "https://www.closetsbydesign.com/product/office-accessories",
+  "page_is_noindex": false,
+  "compliant": true,
+  "is_in_sitemap": true,
+  "jsonld_schema_types": [
+   "Answer",
+   "BreadcrumbList",
+   "ContactPoint",
+   "Country",
+   "EntryPoint",
+   "FAQPage",
+   "ImageObject",
+   "ListItem",
+   "Offer",
+   "OfferCatalog",
+   "Organization",
+   "Question",
+   "ReserveAction",
+   "Service",
+   "WebPage",
+   "WebSite"
+  ],
+  "incoming_links": 0,
+  "content_nr_word": 1675
+ },
+ {
+  "url": "https://www.closetsbydesign.com/space/san-diego-laundry-room",
+  "http_code": 200,
+  "title": [
+   "Laundry Room Storage in San Diego | Closets by Design"
+  ],
+  "meta_description": [
+   "Laundry room and mudroom cabinets, shelving and storage, designed around your space. See your options, then book a free in-home design consultation."
+  ],
+  "h1": [
+   "San DiegoLaundry room storage"
+  ],
+  "nr_h1": 1,
+  "canonical": "https://www.closetsbydesign.com/space/san-diego-laundry-room",
+  "page_is_noindex": false,
+  "compliant": true,
+  "is_in_sitemap": true,
+  "jsonld_schema_types": [],
+  "incoming_links": 14,
+  "content_nr_word": 1897
+ },
+ {
+  "url": "https://www.closetsbydesign.com/storage-solution/southern-california-garage-cabinets",
+  "http_code": 200,
+  "title": [
+   "Garage Cabinets in Los Angeles & Orange County | Closets by Design"
+  ],
+  "meta_description": [
+   "Custom garage cabinets in the finishes, sizes and hardware you choose, built to fit your garage. See your options, then book a free in-home design consultation."
+  ],
+  "h1": [
+   "Los Angeles and Orange CountyCustom garage cabinets"
+  ],
+  "nr_h1": 1,
+  "canonical": "https://www.closetsbydesign.com/storage-solution/southern-california-garage-cabinets",
+  "page_is_noindex": false,
+  "compliant": true,
+  "is_in_sitemap": true,
+  "jsonld_schema_types": [
+   "BreadcrumbList",
+   "ListItem"
+  ],
+  "incoming_links": 16,
+  "content_nr_word": 1762
+ },
+ {
+  "url": "https://www.closetsbydesign.com/storage-solution/southern-california-reach-in-closet",
+  "http_code": 200,
+  "title": [
+   "Reach-In Closets in Los Angeles & Orange County | Closets by Design"
+  ],
+  "meta_description": [
+   "Reach-in closet systems that add shelving, hanging space and drawers to a standard closet. See your options, then book a free in-home design consultation."
+  ],
+  "h1": [
+   "Los Angeles and Orange CountyCustom reach-in closets"
+  ],
+  "nr_h1": 1,
+  "canonical": "https://www.closetsbydesign.com/storage-solution/southern-california-reach-in-closet",
+  "page_is_noindex": false,
+  "compliant": true,
+  "is_in_sitemap": true,
+  "jsonld_schema_types": [
+   "BreadcrumbList",
+   "ListItem"
+  ],
+  "incoming_links": 14,
+  "content_nr_word": 2396
+ },
+ {
+  "url": "https://www.closetsbydesign.com/space/san-diego-hobby-rooms",
+  "http_code": 200,
+  "title": [
+   "Craft Room Storage in San Diego | Closets by Design"
+  ],
+  "meta_description": [
+   "Cabinets, work surfaces and shelving for craft, sewing and hobby rooms, designed around your projects. See your options, then book a free in-home design consultation."
+  ],
+  "h1": [
+   "San DiegoCraft and hobby room storage"
+  ],
+  "nr_h1": 1,
+  "canonical": "https://www.closetsbydesign.com/space/san-diego-hobby-rooms",
+  "page_is_noindex": false,
+  "compliant": true,
+  "is_in_sitemap": true,
+  "jsonld_schema_types": [],
+  "incoming_links": 14,
+  "content_nr_word": 1821
+ },
+ {
+  "url": "https://www.closetsbydesign.com/space/san-diego-offices",
+  "http_code": 200,
+  "title": [
+   "Home Offices in San Diego | Closets by Design"
+  ],
+  "meta_description": [
+   "Built-in desks, cabinets and shelving for home offices, designed around how you work. See your options, then book a free in-home design consultation."
+  ],
+  "h1": [
+   "San DiegoCustom home offices"
+  ],
+  "nr_h1": 1,
+  "canonical": "https://www.closetsbydesign.com/space/san-diego-offices",
+  "page_is_noindex": false,
+  "compliant": true,
+  "is_in_sitemap": true,
+  "jsonld_schema_types": [],
+  "incoming_links": 14,
+  "content_nr_word": 1938
+ },
+ {
+  "url": "https://www.closetsbydesign.com/space/southern-california-laundry-room",
+  "http_code": 200,
+  "title": [
+   "Laundry Room Storage in Los Angeles & Orange County | Closets by Design"
+  ],
+  "meta_description": [
+   "Laundry room and mudroom cabinets, shelving and storage, designed around your space. See your options, then book a free in-home design consultation."
+  ],
+  "h1": [
+   "Los Angeles and Orange CountyLaundry room storage"
+  ],
+  "nr_h1": 1,
+  "canonical": "https://www.closetsbydesign.com/space/southern-california-laundry-room",
+  "page_is_noindex": false,
+  "compliant": true,
+  "is_in_sitemap": true,
+  "jsonld_schema_types": [],
+  "incoming_links": 16,
+  "content_nr_word": 1914
+ },
+ {
+  "url": "https://www.closetsbydesign.com/space/southern-california-bedroom",
+  "http_code": 200,
+  "title": [
+   "Bedroom Storage in Los Angeles & Orange County | Closets by Design"
+  ],
+  "meta_description": [
+   "Bedroom closets, wardrobes and built-in storage designed for your bedroom. See your options, then book a free in-home design consultation."
+  ],
+  "h1": [
+   "Los Angeles and Orange CountyBedroom closets and storage"
+  ],
+  "nr_h1": 1,
+  "canonical": "https://www.closetsbydesign.com/space/southern-california-bedroom",
+  "page_is_noindex": false,
+  "compliant": true,
+  "is_in_sitemap": true,
+  "jsonld_schema_types": [],
+  "incoming_links": 16,
+  "content_nr_word": 2536
+ },
+ {
+  "url": "https://www.closetsbydesign.com/storage-solution/san-diego-garage-flooring",
+  "http_code": 200,
+  "title": [
+   "Garage Flooring in San Diego | Closets by Design"
+  ],
+  "meta_description": [
+   "Durable garage flooring in the colors and finishes you choose, installed on its own or with custom garage cabinets. Book a free in-home design consultation."
+  ],
+  "h1": [
+   "San DiegoGarage flooring"
+  ],
+  "nr_h1": 1,
+  "canonical": "https://www.closetsbydesign.com/storage-solution/san-diego-garage-flooring",
+  "page_is_noindex": false,
+  "compliant": true,
+  "is_in_sitemap": true,
+  "jsonld_schema_types": [
+   "BreadcrumbList",
+   "ListItem"
+  ],
+  "incoming_links": 14,
+  "content_nr_word": 1482
+ },
+ {
+  "url": "https://www.closetsbydesign.com/storage-solution/southern-california-walk-in-closet",
+  "http_code": 200,
+  "title": [
+   "Walk-In Closets in Los Angeles & Orange County | Closets by Design"
+  ],
+  "meta_description": [
+   "Walk-in closets planned around your wardrobe, with custom finishes, drawers and lighting. See layouts and options, then book a free in-home design consultation."
+  ],
+  "h1": [
+   "Los Angeles and Orange CountyCustom walk-in closets"
+  ],
+  "nr_h1": 1,
+  "canonical": "https://www.closetsbydesign.com/storage-solution/southern-california-walk-in-closet",
+  "page_is_noindex": false,
+  "compliant": true,
+  "is_in_sitemap": true,
+  "jsonld_schema_types": [
+   "BreadcrumbList",
+   "ListItem"
+  ],
+  "incoming_links": 14,
+  "content_nr_word": 2598
+ },
+ {
+  "url": "https://www.closetsbydesign.com/storage-solution/southern-california-wall-bed-murphy-bed",
+  "http_code": 200,
+  "title": [
+   "Murphy Beds in Los Angeles & Orange County | Closets by Design"
+  ],
+  "meta_description": [
+   "Murphy beds that fold away to free up a guest room or home office, designed around your space. See your options, then book a free in-home design consultation."
+  ],
+  "h1": [
+   "Los Angeles and Orange CountyMurphy beds and wall beds"
+  ],
+  "nr_h1": 1,
+  "canonical": "https://www.closetsbydesign.com/storage-solution/southern-california-wall-bed-murphy-bed",
+  "page_is_noindex": false,
+  "compliant": true,
+  "is_in_sitemap": true,
+  "jsonld_schema_types": [
+   "BreadcrumbList",
+   "ListItem"
+  ],
+  "incoming_links": 16,
+  "content_nr_word": 1773
+ },
+ {
+  "url": "https://www.closetsbydesign.com/all-spaces/southern-california",
+  "http_code": 200,
+  "title": [
+   "Custom Storage in Los Angeles & Orange County | Closets by Design"
+  ],
+  "meta_description": [
+   "Custom closets, garages, home offices, pantries and more, designed for every room in your home. Choose a space, then book a free in-home design consultation."
+  ],
+  "h1": [
+   "Custom storage for every room in Los Angeles and Orange County"
+  ],
+  "nr_h1": 1,
+  "canonical": "https://www.closetsbydesign.com/all-spaces/southern-california",
+  "page_is_noindex": false,
+  "compliant": true,
+  "is_in_sitemap": true,
+  "jsonld_schema_types": [],
+  "incoming_links": 16,
+  "content_nr_word": 877
+ },
+ {
+  "url": "https://www.closetsbydesign.com/space/southern-california-custom-closets",
+  "http_code": 200,
+  "title": [
+   "Custom Closets in Los Angeles & Orange County | Closets by Design"
+  ],
+  "meta_description": [
+   "Walk-in, reach-in and wardrobe closets designed for your space. See closet types, finishes and accessories, then book a free in-home design consultation."
+  ],
+  "h1": [
+   "Closets by Design Southern CaliforniaCustom closets Los Angeles & Orange County"
+  ],
+  "nr_h1": 1,
+  "canonical": "https://www.closetsbydesign.com/space/southern-california-custom-closets",
+  "page_is_noindex": false,
+  "compliant": true,
+  "is_in_sitemap": true,
+  "jsonld_schema_types": [],
+  "incoming_links": 16,
+  "content_nr_word": 2749
+ },
+ {
+  "url": "https://www.closetsbydesign.com/storage-solution/san-diego-garage-cabinets",
+  "http_code": 200,
+  "title": [
+   "Garage Cabinets in San Diego | Closets by Design"
+  ],
+  "meta_description": [
+   "Custom garage cabinets in the finishes, sizes and hardware you choose, built to fit your garage. See your options, then book a free in-home design consultation."
+  ],
+  "h1": [
+   "San DiegoCustom garage cabinets"
+  ],
+  "nr_h1": 1,
+  "canonical": "https://www.closetsbydesign.com/storage-solution/san-diego-garage-cabinets",
+  "page_is_noindex": false,
+  "compliant": true,
+  "is_in_sitemap": true,
+  "jsonld_schema_types": [
+   "BreadcrumbList",
+   "ListItem"
+  ],
+  "incoming_links": 14,
+  "content_nr_word": 1754
+ },
+ {
+  "url": "https://www.closetsbydesign.com/space/southern-california-garage",
+  "http_code": 200,
+  "title": [
+   "Garage Storage in Los Angeles & Orange County | Closets by Design"
+  ],
+  "meta_description": [
+   "Garage cabinets, flooring and wall storage designed for your garage. See your options, then book a free in-home design consultation."
+  ],
+  "h1": [
+   "Los Angeles and Orange CountyCustom garage storage"
+  ],
+  "nr_h1": 1,
+  "canonical": "https://www.closetsbydesign.com/space/southern-california-garage",
+  "page_is_noindex": false,
+  "compliant": true,
+  "is_in_sitemap": true,
+  "jsonld_schema_types": [],
+  "incoming_links": 16,
+  "content_nr_word": 1957
+ },
+ {
+  "url": "https://www.closetsbydesign.com/our-locations/san-diego",
+  "http_code": 200,
+  "title": [
+   "Closets by Design San Diego | Custom Closet Company"
+  ],
+  "meta_description": [
+   "Book a free in-home design consultation for custom closets, garages and home offices in San Diego. Installed by our own trained team."
+  ],
+  "h1": [
+   "Closets by Design San Diego"
+  ],
+  "nr_h1": 1,
+  "canonical": "https://www.closetsbydesign.com/our-locations/san-diego",
+  "page_is_noindex": false,
+  "compliant": true,
+  "is_in_sitemap": true,
+  "jsonld_schema_types": [
+   "Answer",
+   "BreadcrumbList",
+   "FAQPage",
+   "GeoCoordinates",
+   "HomeAndConstructionBusiness",
+   "ListItem",
+   "LocalBusiness",
+   "OpeningHoursSpecification",
+   "Organization",
+   "Place",
+   "PostalAddress",
+   "Question",
+   "WebPage"
+  ],
+  "incoming_links": 14,
+  "content_nr_word": 2363
+ },
+ {
+  "url": "https://www.closetsbydesign.com/space/southern-california-hobby-rooms",
+  "http_code": 200,
+  "title": [
+   "Craft Room Storage in Los Angeles & Orange County | Closets by Design"
+  ],
+  "meta_description": [
+   "Cabinets, work surfaces and shelving for craft, sewing and hobby rooms, designed around your projects. See your options, then book a free in-home design consultation."
+  ],
+  "h1": [
+   "Los Angeles and Orange CountyCraft and hobby room storage"
+  ],
+  "nr_h1": 1,
+  "canonical": "https://www.closetsbydesign.com/space/southern-california-hobby-rooms",
+  "page_is_noindex": false,
+  "compliant": true,
+  "is_in_sitemap": true,
+  "jsonld_schema_types": [],
+  "incoming_links": 16,
+  "content_nr_word": 1942
+ },
+ {
+  "url": "https://www.closetsbydesign.com/space/southern-california-offices",
+  "http_code": 200,
+  "title": [
+   "Home Offices in Los Angeles & Orange County | Closets by Design"
+  ],
+  "meta_description": [
+   "Built-in desks, cabinets and shelving for home offices, designed around how you work. See your options, then book a free in-home design consultation."
+  ],
+  "h1": [
+   "Los Angeles and Orange CountyCustom home offices"
+  ],
+  "nr_h1": 1,
+  "canonical": "https://www.closetsbydesign.com/space/southern-california-offices",
+  "page_is_noindex": false,
+  "compliant": true,
+  "is_in_sitemap": true,
+  "jsonld_schema_types": [],
+  "incoming_links": 16,
+  "content_nr_word": 1912
+ },
+ {
+  "url": "https://www.closetsbydesign.com/space/san-diego-pantry",
+  "http_code": 200,
+  "title": [
+   "Custom Pantries in San Diego | Closets by Design"
+  ],
+  "meta_description": [
+   "Pantry shelving, drawers and cabinets for walk-in and reach-in pantries, designed around your kitchen. See your options, then book a free in-home design consultation."
+  ],
+  "h1": [
+   "San DiegoCustom pantry storage"
+  ],
+  "nr_h1": 1,
+  "canonical": "https://www.closetsbydesign.com/space/san-diego-pantry",
+  "page_is_noindex": false,
+  "compliant": true,
+  "is_in_sitemap": true,
+  "jsonld_schema_types": [],
+  "incoming_links": 14,
+  "content_nr_word": 1875
+ },
+ {
+  "url": "https://www.closetsbydesign.com/space/san-diego-garage",
+  "http_code": 200,
+  "title": [
+   "Garage Storage in San Diego | Closets by Design"
+  ],
+  "meta_description": [
+   "Garage cabinets, flooring and wall storage designed for your garage. See your options, then book a free in-home design consultation."
+  ],
+  "h1": [
+   "San DiegoCustom garage storage"
+  ],
+  "nr_h1": 1,
+  "canonical": "https://www.closetsbydesign.com/space/san-diego-garage",
+  "page_is_noindex": false,
+  "compliant": true,
+  "is_in_sitemap": true,
+  "jsonld_schema_types": [],
+  "incoming_links": 14,
+  "content_nr_word": 1976
+ },
+ {
+  "url": "https://www.closetsbydesign.com/storage-solution/san-diego-reach-in-closet",
+  "http_code": 200,
+  "title": [
+   "Reach-In Closets in San Diego | Closets by Design"
+  ],
+  "meta_description": [
+   "Reach-in closet systems that add shelving, hanging space and drawers to a standard closet. See your options, then book a free in-home design consultation."
+  ],
+  "h1": [
+   "San DiegoCustom reach-in closets"
+  ],
+  "nr_h1": 1,
+  "canonical": "https://www.closetsbydesign.com/storage-solution/san-diego-reach-in-closet",
+  "page_is_noindex": false,
+  "compliant": true,
+  "is_in_sitemap": true,
+  "jsonld_schema_types": [
+   "BreadcrumbList",
+   "ListItem"
+  ],
+  "incoming_links": 14,
+  "content_nr_word": 2395
+ },
+ {
+  "url": "https://www.closetsbydesign.com/space/san-diego-bedroom",
+  "http_code": 200,
+  "title": [
+   "Bedroom Storage in San Diego | Closets by Design"
+  ],
+  "meta_description": [
+   "Bedroom closets, wardrobes and built-in storage designed for your bedroom. See your options, then book a free in-home design consultation."
+  ],
+  "h1": [
+   "San DiegoBedroom closets and storage"
+  ],
+  "nr_h1": 1,
+  "canonical": "https://www.closetsbydesign.com/space/san-diego-bedroom",
+  "page_is_noindex": false,
+  "compliant": true,
+  "is_in_sitemap": true,
+  "jsonld_schema_types": [],
+  "incoming_links": 14,
+  "content_nr_word": 2507
+ },
+ {
+  "url": "https://www.closetsbydesign.com/storage-solution/san-diego-wall-bed-murphy-bed",
+  "http_code": 200,
+  "title": [
+   "Murphy Beds in San Diego | Closets by Design"
+  ],
+  "meta_description": [
+   "Murphy beds that fold away to free up a guest room or home office, designed around your space. See your options, then book a free in-home design consultation."
+  ],
+  "h1": [
+   "San DiegoMurphy beds and wall beds"
+  ],
+  "nr_h1": 1,
+  "canonical": "https://www.closetsbydesign.com/storage-solution/san-diego-wall-bed-murphy-bed",
+  "page_is_noindex": false,
+  "compliant": true,
+  "is_in_sitemap": true,
+  "jsonld_schema_types": [
+   "BreadcrumbList",
+   "ListItem"
+  ],
+  "incoming_links": 14,
+  "content_nr_word": 1513
+ },
+ {
+  "url": "https://www.closetsbydesign.com/locations/",
+  "http_code": 301,
+  "title": [],
+  "meta_description": [],
+  "h1": [],
+  "nr_h1": 0,
+  "canonical": null,
+  "page_is_noindex": false,
+  "compliant": false,
+  "is_in_sitemap": false,
+  "jsonld_schema_types": [],
+  "incoming_links": 0,
+  "content_nr_word": 0
+ },
+ {
+  "url": "https://www.closetsbydesign.com/product/garage-flooring?78580417_page=2",
+  "http_code": 200,
+  "title": [
+   "Custom Garage Flooring Options | Closets by Design"
+  ],
+  "meta_description": [
+   "Enhance your garage with custom garage flooring options that are durable, stylish, and locally sourced. Discover premium finishes and expert installation."
+  ],
+  "h1": [
+   "Durable, locally sourced garage flooring"
+  ],
+  "nr_h1": 1,
+  "canonical": "https://www.closetsbydesign.com/product/garage-flooring",
+  "page_is_noindex": false,
+  "compliant": false,
+  "is_in_sitemap": false,
+  "jsonld_schema_types": [
+   "Answer",
+   "BreadcrumbList",
+   "FAQPage",
+   "ListItem",
+   "Offer",
+   "Organization",
+   "Question",
+   "Service"
+  ],
+  "incoming_links": 2,
+  "content_nr_word": 3574
+ },
+ {
+  "url": "https://www.closetsbydesign.com/product/garage-wall-organizing?78580417_page=2",
+  "http_code": 200,
+  "title": [
+   "Custom Wall Organization Systems | Closets by Design"
+  ],
+  "meta_description": [
+   "Maximize vertical space in your garage with custom wall organization systems designed for beauty, durability, and a perfect fit specifically crafted for you."
+  ],
+  "h1": [
+   "Garage wall organization systems that reclaim space"
+  ],
+  "nr_h1": 1,
+  "canonical": "https://www.closetsbydesign.com/product/garage-wall-organizing",
+  "page_is_noindex": false,
+  "compliant": false,
+  "is_in_sitemap": false,
+  "jsonld_schema_types": [
+   "Answer",
+   "BreadcrumbList",
+   "FAQPage",
+   "ListItem",
+   "Offer",
+   "Organization",
+   "Question",
+   "Service"
+  ],
+  "incoming_links": 2,
+  "content_nr_word": 3563
+ },
+ {
+  "url": "https://www.closetsbydesign.com/category/closets?b5e59317_page=2",
+  "http_code": 200,
+  "title": [
+   "Custom Closets Systems & Closet Organizers | Closets by Design"
+  ],
+  "meta_description": [
+   "Discover custom closets designed for the way you live\u2014walk-ins, reach-ins, and closet organizers crafted with premium materials by Closets by Design today."
+  ],
+  "h1": [
+   "Custom Closet Systems",
+   "Custom Closet Systems"
+  ],
+  "nr_h1": 2,
+  "canonical": "https://www.closetsbydesign.com/category/closets",
+  "page_is_noindex": false,
+  "compliant": false,
+  "is_in_sitemap": false,
+  "jsonld_schema_types": [
+   "Answer",
+   "BreadcrumbList",
+   "FAQPage",
+   "ItemList",
+   "ListItem",
+   "Offer",
+   "Organization",
+   "Question",
+   "Service"
+  ],
+  "incoming_links": 2,
+  "content_nr_word": 7202
+ },
+ {
+  "url": "https://www.closetsbydesign.com/product/reach-in-closets?78580417_page=2",
+  "http_code": 200,
+  "title": [
+   "Reach-In Closets Designed for You | Closets by Design"
+  ],
+  "meta_description": [
+   "Explore custom reach in closet systems built for compact bedrooms, with tailored shelving, drawers, and finishes crafted by the experts to maximize space"
+  ],
+  "h1": [
+   "Reach-in closets built to maximize space"
+  ],
+  "nr_h1": 1,
+  "canonical": "https://www.closetsbydesign.com/product/reach-in-closets",
+  "page_is_noindex": false,
+  "compliant": false,
+  "is_in_sitemap": false,
+  "jsonld_schema_types": [
+   "Answer",
+   "BreadcrumbList",
+   "FAQPage",
+   "ListItem",
+   "Offer",
+   "Organization",
+   "Question",
+   "Service"
+  ],
+  "incoming_links": 2,
+  "content_nr_word": 4149
+ },
+ {
+  "url": "https://www.closetsbydesign.com/category/office?b5e59317_page=2",
+  "http_code": 200,
+  "title": [
+   "Custom Office Storage & Design | Closets by Design"
+  ],
+  "meta_description": [
+   "Get a sophisticated workspace built around how you work. Explore custom office desks, cabinets, and smart storage crafted by Closets by Design."
+  ],
+  "h1": [
+   "Office design with desks, cabinets & smart storage"
+  ],
+  "nr_h1": 1,
+  "canonical": "https://www.closetsbydesign.com/category/office",
+  "page_is_noindex": false,
+  "compliant": false,
+  "is_in_sitemap": false,
+  "jsonld_schema_types": [
+   "BreadcrumbList",
+   "ListItem"
+  ],
+  "incoming_links": 2,
+  "content_nr_word": 6111
+ },
+ {
+  "url": "https://www.closetsbydesign.com/product/walk-in-closets?78580417_page=2",
+  "http_code": 200,
+  "title": [
+   "Walk-In Closet Storage and Design | Closets by Design"
+  ],
+  "meta_description": [
+   "Explore walk-in closet design ideas built around how you dress: with custom islands, lighting, and cabinetry crafted by the experts."
+  ],
+  "h1": [
+   "Custom walk-in closets, designed around what you own."
+  ],
+  "nr_h1": 1,
+  "canonical": "https://www.closetsbydesign.com/product/walk-in-closets",
+  "page_is_noindex": false,
+  "compliant": false,
+  "is_in_sitemap": false,
+  "jsonld_schema_types": [
+   "Answer",
+   "BreadcrumbList",
+   "FAQPage",
+   "ListItem",
+   "Offer",
+   "Organization",
+   "Question",
+   "Service"
+  ],
+  "incoming_links": 2,
+  "content_nr_word": 4191
+ },
+ {
+  "url": "https://www.closetsbydesign.com/product/mudrooms?78580417_page=2",
+  "http_code": 200,
+  "title": [
+   "Mudroom Closet Design & Storage | Closets by Design"
+  ],
+  "meta_description": [
+   "Keep boots, coats, and bags in their place with a custom mudroom closet designed with benches, cubbies, doors, and expertly crafted cabinetry."
+  ],
+  "h1": [
+   "Benches, cubbies & cabinetry for a mudroom closet that works"
+  ],
+  "nr_h1": 1,
+  "canonical": "https://www.closetsbydesign.com/product/mudrooms",
+  "page_is_noindex": false,
+  "compliant": false,
+  "is_in_sitemap": false,
+  "jsonld_schema_types": [
+   "Answer",
+   "BreadcrumbList",
+   "FAQPage",
+   "ListItem",
+   "Offer",
+   "Organization",
+   "Question",
+   "Service"
+  ],
+  "incoming_links": 2,
+  "content_nr_word": 3509
+ },
+ {
+  "url": "https://www.closetsbydesign.com/product/hobby-rooms?78580417_page=2",
+  "http_code": 200,
+  "title": [
+   "Custom Hobby Room Design & Craft Storage | Closets by Design"
+  ],
+  "meta_description": [
+   "Turn a spare room into an inspired hobby room design with custom cabinetry, work surfaces, and storage built around how you create"
+  ],
+  "h1": [
+   "Hobby room storage and cabinets"
+  ],
+  "nr_h1": 1,
+  "canonical": "https://www.closetsbydesign.com/product/hobby-rooms",
+  "page_is_noindex": false,
+  "compliant": false,
+  "is_in_sitemap": false,
+  "jsonld_schema_types": [
+   "Answer",
+   "BreadcrumbList",
+   "FAQPage",
+   "ListItem",
+   "Offer",
+   "Organization",
+   "Question",
+   "Service"
+  ],
+  "incoming_links": 2,
+  "content_nr_word": 3629
+ },
+ {
+  "url": "https://www.closetsbydesign.com/product/home-office?78580417_page=2",
+  "http_code": 200,
+  "title": [
+   "Home Office Storage Solutions Installed For You | Closets by Design"
+  ],
+  "meta_description": [
+   "Work better in a home office built for you. Closets by Design creates custom closet designs for home office spaces with smart storage and refined finishes."
+  ],
+  "h1": [
+   "Custom home office storage & design"
+  ],
+  "nr_h1": 1,
+  "canonical": "https://www.closetsbydesign.com/product/home-office",
+  "page_is_noindex": false,
+  "compliant": false,
+  "is_in_sitemap": false,
+  "jsonld_schema_types": [
+   "Answer",
+   "BreadcrumbList",
+   "FAQPage",
+   "ListItem",
+   "Offer",
+   "Organization",
+   "Question",
+   "Service"
+  ],
+  "incoming_links": 2,
+  "content_nr_word": 4096
+ },
+ {
+  "url": "https://www.closetsbydesign.com/product/laundry-rooms?78580417_page=2",
+  "http_code": 200,
+  "title": [
+   "Laundry Room Storage Solutions | Closets by Design"
+  ],
+  "meta_description": [
+   "Bring order to wash day with a custom laundry room closet designs like built-in cabinetry, folding counters, and hidden storage"
+  ],
+  "h1": [
+   "Laundry room cabinets, hidden storage and folding counters"
+  ],
+  "nr_h1": 1,
+  "canonical": "https://www.closetsbydesign.com/product/laundry-rooms",
+  "page_is_noindex": false,
+  "compliant": false,
+  "is_in_sitemap": false,
+  "jsonld_schema_types": [
+   "Answer",
+   "BreadcrumbList",
+   "FAQPage",
+   "ListItem",
+   "Offer",
+   "Organization",
+   "Question",
+   "Service"
+  ],
+  "incoming_links": 2,
+  "content_nr_word": 3339
+ },
+ {
+  "url": "https://www.closetsbydesign.com/product/pantry?78580417_page=2",
+  "http_code": 200,
+  "title": [
+   "Pantry Storage Design Ideas | Closets by Design"
+  ],
+  "meta_description": [
+   "Get organized with a custom pantry closet built around real pantry design ideas with adjustable shelving, pull-outs, and finishes for a personalized pantry closet"
+  ],
+  "h1": [
+   "Pantry cabinets, storage and organizer systems"
+  ],
+  "nr_h1": 1,
+  "canonical": "https://www.closetsbydesign.com/product/pantry",
+  "page_is_noindex": false,
+  "compliant": false,
+  "is_in_sitemap": false,
+  "jsonld_schema_types": [
+   "Answer",
+   "BreadcrumbList",
+   "FAQPage",
+   "ListItem",
+   "Offer",
+   "Organization",
+   "Question",
+   "Service"
+  ],
+  "incoming_links": 2,
+  "content_nr_word": 3557
+ },
+ {
+  "url": "https://www.closetsbydesign.com/product/entertainment-centers?78580417_page=2",
+  "http_code": 200,
+  "title": [
+   "Custom Entertainment and Media Center Design | Closets by Design"
+  ],
+  "meta_description": [
+   "Create a polished focal point with a custom entertainment center designed around your space, your electronics, and your style"
+  ],
+  "h1": [
+   "Built in entertainment and media center design & storage"
+  ],
+  "nr_h1": 1,
+  "canonical": "https://www.closetsbydesign.com/product/entertainment-centers",
+  "page_is_noindex": false,
+  "compliant": false,
+  "is_in_sitemap": false,
+  "jsonld_schema_types": [
+   "Answer",
+   "BreadcrumbList",
+   "FAQPage",
+   "ListItem",
+   "Offer",
+   "Organization",
+   "Question",
+   "Service"
+  ],
+  "incoming_links": 2,
+  "content_nr_word": 3440
+ },
+ {
+  "url": "https://www.closetsbydesign.com/locations?56564099_page=2",
+  "http_code": 200,
+  "title": [
+   "Find a Closets by Design Location Near You | Closets by Design"
+  ],
+  "meta_description": [
+   "With locations across North America, Closets by Design offers elegant, personalized storage close to home. Explore our closets by design locations and find yours."
+  ],
+  "h1": [
+   "Find a Closets by Design Near You"
+  ],
+  "nr_h1": 1,
+  "canonical": "https://www.closetsbydesign.com/locations",
+  "page_is_noindex": false,
+  "compliant": false,
+  "is_in_sitemap": false,
+  "jsonld_schema_types": [
+   "BreadcrumbList",
+   "CollectionPage",
+   "ContactPoint",
+   "ImageObject",
+   "ListItem",
+   "Organization",
+   "WebSite"
+  ],
+  "incoming_links": 2,
+  "content_nr_word": 52016
+ },
+ {
+  "url": "https://www.closetsbydesign.com/product/garage-cabinets?78580417_page=2",
+  "http_code": 200,
+  "title": [
+   "Custom Garage Cabinets | Closets by Design"
+  ],
+  "meta_description": [
+   "Upgrade your garage with custom made garage cabinets that blend rugged durability with refined style. Designed for the way you live."
+  ],
+  "h1": [
+   "Custom garage cabinets that balance durability & style"
+  ],
+  "nr_h1": 1,
+  "canonical": "https://www.closetsbydesign.com/product/garage-cabinets",
+  "page_is_noindex": false,
+  "compliant": false,
+  "is_in_sitemap": false,
+  "jsonld_schema_types": [
+   "Answer",
+   "BreadcrumbList",
+   "FAQPage",
+   "ListItem",
+   "Offer",
+   "Organization",
+   "Question",
+   "Service"
+  ],
+  "incoming_links": 2,
+  "content_nr_word": 3837
+ },
+ {
+  "url": "https://www.closetsbydesign.com/category/garage?b5e59317_page=2",
+  "http_code": 200,
+  "title": [
+   "Custom Garage Storage & Organization Systems, | Closets by Design"
+  ],
+  "meta_description": [
+   "Reimagine your garage with custom garage cabinets and sleek storage systems tailored to your lifestyle. Discover upscale utility with Closets by Design."
+  ],
+  "h1": [
+   "Garage storage systems & cabinets"
+  ],
+  "nr_h1": 1,
+  "canonical": "https://www.closetsbydesign.com/category/garage",
+  "page_is_noindex": false,
+  "compliant": false,
+  "is_in_sitemap": false,
+  "jsonld_schema_types": [
+   "Answer",
+   "BreadcrumbList",
+   "FAQPage",
+   "ItemList",
+   "ListItem",
+   "Offer",
+   "Organization",
+   "Question",
+   "Service"
+  ],
+  "incoming_links": 2,
+  "content_nr_word": 7971
+ },
+ {
+  "url": "https://www.closetsbydesign.com/category/living-entertainment?b5e59317_page=2",
+  "http_code": 200,
+  "title": [
+   "Custom Living Room Spaces, Wall Beds & More | Closets by Design"
+  ],
+  "meta_description": [
+   "Transform everyday living areas with beautifully tailored designs and wall beds, media centers, and hobby rooms crafted with the craftsmanship of Closets by Design."
+  ],
+  "h1": [
+   "Living Room Storage, Wall Beds, Media Centers and More"
+  ],
+  "nr_h1": 1,
+  "canonical": "https://www.closetsbydesign.com/category/living-entertainment",
+  "page_is_noindex": false,
+  "compliant": false,
+  "is_in_sitemap": false,
+  "jsonld_schema_types": [
+   "Answer",
+   "BreadcrumbList",
+   "FAQPage",
+   "ItemList",
+   "ListItem",
+   "Offer",
+   "Organization",
+   "Question",
+   "Service"
+  ],
+  "incoming_links": 2,
+  "content_nr_word": 11022
+ },
+ {
+  "url": "https://www.closetsbydesign.com/product/wardrobe-closets?78580417_page=2",
+  "http_code": 200,
+  "title": [
+   "Custom Wardrobe Closets | Closets by Design"
+  ],
+  "meta_description": [
+   "Give every piece its place with a custom bedroom wardrobe built for how you dress with tailored shelving, drawers, and finishes."
+  ],
+  "h1": [
+   "Custom wardrobe closet design"
+  ],
+  "nr_h1": 1,
+  "canonical": "https://www.closetsbydesign.com/product/wardrobe-closets",
+  "page_is_noindex": false,
+  "compliant": false,
+  "is_in_sitemap": false,
+  "jsonld_schema_types": [
+   "Answer",
+   "BreadcrumbList",
+   "FAQPage",
+   "ListItem",
+   "Offer",
+   "Organization",
+   "Question",
+   "Service"
+  ],
+  "incoming_links": 2,
+  "content_nr_word": 3104
+ },
+ {
+  "url": "https://www.closetsbydesign.com/product/commercial-office?78580417_page=2",
+  "http_code": 200,
+  "title": [
+   "Built-In Office Storage for Businesses | Closets by Design"
+  ],
+  "meta_description": [
+   "Outfit your business with custom commercial office cabinets and storage systems built for performance. Closets by Design brings polish to every workspace."
+  ],
+  "h1": [
+   "Custom commercial office storage & design"
+  ],
+  "nr_h1": 1,
+  "canonical": "https://www.closetsbydesign.com/product/commercial-office",
+  "page_is_noindex": false,
+  "compliant": false,
+  "is_in_sitemap": false,
+  "jsonld_schema_types": [
+   "Answer",
+   "BreadcrumbList",
+   "ContactPoint",
+   "Country",
+   "EntryPoint",
+   "FAQPage",
+   "ImageObject",
+   "ListItem",
+   "Offer",
+   "OfferCatalog",
+   "Organization",
+   "Question",
+   "ReserveAction",
+   "Service",
+   "WebPage",
+   "WebSite"
+  ],
+  "incoming_links": 2,
+  "content_nr_word": 3637
+ },
+ {
+  "url": "https://www.closetsbydesign.com/product/wall-beds?78580417_page=2",
+  "http_code": 200,
+  "title": [
+   "Wall Beds Designed for Small Spaces | Closets by Design"
+  ],
+  "meta_description": [
+   "Turn any room into a guest room in seconds with a custom wall bed design featuring space-saving comfort and hidden storage."
+  ],
+  "h1": [
+   "Wall beds, Murphy beds and dual use room design"
+  ],
+  "nr_h1": 1,
+  "canonical": "https://www.closetsbydesign.com/product/wall-beds",
+  "page_is_noindex": false,
+  "compliant": false,
+  "is_in_sitemap": false,
+  "jsonld_schema_types": [
+   "Answer",
+   "BreadcrumbList",
+   "FAQPage",
+   "ListItem",
+   "Offer",
+   "Organization",
+   "Question",
+   "Service"
+  ],
+  "incoming_links": 2,
+  "content_nr_word": 3361
+ },
+ {
+  "url": "https://www.closetsbydesign.com/product/mudrooms?78580417_page=1",
+  "http_code": 200,
+  "title": [
+   "Mudroom Closet Design & Storage | Closets by Design"
+  ],
+  "meta_description": [
+   "Keep boots, coats, and bags in their place with a custom mudroom closet designed with benches, cubbies, doors, and expertly crafted cabinetry."
+  ],
+  "h1": [
+   "Benches, cubbies & cabinetry for a mudroom closet that works"
+  ],
+  "nr_h1": 1,
+  "canonical": "https://www.closetsbydesign.com/product/mudrooms",
+  "page_is_noindex": false,
+  "compliant": false,
+  "is_in_sitemap": false,
+  "jsonld_schema_types": [
+   "Answer",
+   "BreadcrumbList",
+   "FAQPage",
+   "ListItem",
+   "Offer",
+   "Organization",
+   "Question",
+   "Service"
+  ],
+  "incoming_links": 1,
+  "content_nr_word": 3807
+ },
+ {
+  "url": "https://www.closetsbydesign.com/category/garage?b5e59317_page=1",
+  "http_code": 200,
+  "title": [
+   "Custom Garage Storage & Organization Systems, | Closets by Design"
+  ],
+  "meta_description": [
+   "Reimagine your garage with custom garage cabinets and sleek storage systems tailored to your lifestyle. Discover upscale utility with Closets by Design."
+  ],
+  "h1": [
+   "Garage storage systems & cabinets"
+  ],
+  "nr_h1": 1,
+  "canonical": "https://www.closetsbydesign.com/category/garage",
+  "page_is_noindex": false,
+  "compliant": false,
+  "is_in_sitemap": false,
+  "jsonld_schema_types": [
+   "Answer",
+   "BreadcrumbList",
+   "FAQPage",
+   "ItemList",
+   "ListItem",
+   "Offer",
+   "Organization",
+   "Question",
+   "Service"
+  ],
+  "incoming_links": 1,
+  "content_nr_word": 8269
+ },
+ {
+  "url": "https://www.closetsbydesign.com/locations?56564099_page=1",
+  "http_code": 200,
+  "title": [
+   "Find a Closets by Design Location Near You | Closets by Design"
+  ],
+  "meta_description": [
+   "With locations across North America, Closets by Design offers elegant, personalized storage close to home. Explore our closets by design locations and find yours."
+  ],
+  "h1": [
+   "Find a Closets by Design Near You"
+  ],
+  "nr_h1": 1,
+  "canonical": "https://www.closetsbydesign.com/locations",
+  "page_is_noindex": false,
+  "compliant": false,
+  "is_in_sitemap": false,
+  "jsonld_schema_types": [
+   "BreadcrumbList",
+   "CollectionPage",
+   "ContactPoint",
+   "ImageObject",
+   "ListItem",
+   "Organization",
+   "WebSite"
+  ],
+  "incoming_links": 1,
+  "content_nr_word": 52314
+ },
+ {
+  "url": "https://www.closetsbydesign.com/product/commercial-office?78580417_page=1",
+  "http_code": 200,
+  "title": [
+   "Built-In Office Storage for Businesses | Closets by Design"
+  ],
+  "meta_description": [
+   "Outfit your business with custom commercial office cabinets and storage systems built for performance. Closets by Design brings polish to every workspace."
+  ],
+  "h1": [
+   "Custom commercial office storage & design"
+  ],
+  "nr_h1": 1,
+  "canonical": "https://www.closetsbydesign.com/product/commercial-office",
+  "page_is_noindex": false,
+  "compliant": false,
+  "is_in_sitemap": false,
+  "jsonld_schema_types": [
+   "Answer",
+   "BreadcrumbList",
+   "ContactPoint",
+   "Country",
+   "EntryPoint",
+   "FAQPage",
+   "ImageObject",
+   "ListItem",
+   "Offer",
+   "OfferCatalog",
+   "Organization",
+   "Question",
+   "ReserveAction",
+   "Service",
+   "WebPage",
+   "WebSite"
+  ],
+  "incoming_links": 1,
+  "content_nr_word": 3935
+ },
+ {
+  "url": "https://www.closetsbydesign.com/category/closets?b5e59317_page=1",
+  "http_code": 200,
+  "title": [
+   "Custom Closets Systems & Closet Organizers | Closets by Design"
+  ],
+  "meta_description": [
+   "Discover custom closets designed for the way you live\u2014walk-ins, reach-ins, and closet organizers crafted with premium materials by Closets by Design today."
+  ],
+  "h1": [
+   "Custom Closet Systems",
+   "Custom Closet Systems"
+  ],
+  "nr_h1": 2,
+  "canonical": "https://www.closetsbydesign.com/category/closets",
+  "page_is_noindex": false,
+  "compliant": false,
+  "is_in_sitemap": false,
+  "jsonld_schema_types": [
+   "Answer",
+   "BreadcrumbList",
+   "FAQPage",
+   "ItemList",
+   "ListItem",
+   "Offer",
+   "Organization",
+   "Question",
+   "Service"
+  ],
+  "incoming_links": 1,
+  "content_nr_word": 7500
+ },
+ {
+  "url": "https://www.closetsbydesign.com/product/hobby-rooms?78580417_page=1",
+  "http_code": 200,
+  "title": [
+   "Custom Hobby Room Design & Craft Storage | Closets by Design"
+  ],
+  "meta_description": [
+   "Turn a spare room into an inspired hobby room design with custom cabinetry, work surfaces, and storage built around how you create"
+  ],
+  "h1": [
+   "Hobby room storage and cabinets"
+  ],
+  "nr_h1": 1,
+  "canonical": "https://www.closetsbydesign.com/product/hobby-rooms",
+  "page_is_noindex": false,
+  "compliant": false,
+  "is_in_sitemap": false,
+  "jsonld_schema_types": [
+   "Answer",
+   "BreadcrumbList",
+   "FAQPage",
+   "ListItem",
+   "Offer",
+   "Organization",
+   "Question",
+   "Service"
+  ],
+  "incoming_links": 1,
+  "content_nr_word": 3927
+ },
+ {
+  "url": "https://www.closetsbydesign.com/product/garage-flooring?78580417_page=1",
+  "http_code": 200,
+  "title": [
+   "Custom Garage Flooring Options | Closets by Design"
+  ],
+  "meta_description": [
+   "Enhance your garage with custom garage flooring options that are durable, stylish, and locally sourced. Discover premium finishes and expert installation."
+  ],
+  "h1": [
+   "Durable, locally sourced garage flooring"
+  ],
+  "nr_h1": 1,
+  "canonical": "https://www.closetsbydesign.com/product/garage-flooring",
+  "page_is_noindex": false,
+  "compliant": false,
+  "is_in_sitemap": false,
+  "jsonld_schema_types": [
+   "Answer",
+   "BreadcrumbList",
+   "FAQPage",
+   "ListItem",
+   "Offer",
+   "Organization",
+   "Question",
+   "Service"
+  ],
+  "incoming_links": 1,
+  "content_nr_word": 3872
+ },
+ {
+  "url": "https://www.closetsbydesign.com/product/reach-in-closets?78580417_page=1",
+  "http_code": 200,
+  "title": [
+   "Reach-In Closets Designed for You | Closets by Design"
+  ],
+  "meta_description": [
+   "Explore custom reach in closet systems built for compact bedrooms, with tailored shelving, drawers, and finishes crafted by the experts to maximize space"
+  ],
+  "h1": [
+   "Reach-in closets built to maximize space"
+  ],
+  "nr_h1": 1,
+  "canonical": "https://www.closetsbydesign.com/product/reach-in-closets",
+  "page_is_noindex": false,
+  "compliant": false,
+  "is_in_sitemap": false,
+  "jsonld_schema_types": [
+   "Answer",
+   "BreadcrumbList",
+   "FAQPage",
+   "ListItem",
+   "Offer",
+   "Organization",
+   "Question",
+   "Service"
+  ],
+  "incoming_links": 1,
+  "content_nr_word": 4447
+ },
+ {
+  "url": "https://www.closetsbydesign.com/product/wardrobe-closets?78580417_page=1",
+  "http_code": 200,
+  "title": [
+   "Custom Wardrobe Closets | Closets by Design"
+  ],
+  "meta_description": [
+   "Give every piece its place with a custom bedroom wardrobe built for how you dress with tailored shelving, drawers, and finishes."
+  ],
+  "h1": [
+   "Custom wardrobe closet design"
+  ],
+  "nr_h1": 1,
+  "canonical": "https://www.closetsbydesign.com/product/wardrobe-closets",
+  "page_is_noindex": false,
+  "compliant": false,
+  "is_in_sitemap": false,
+  "jsonld_schema_types": [
+   "Answer",
+   "BreadcrumbList",
+   "FAQPage",
+   "ListItem",
+   "Offer",
+   "Organization",
+   "Question",
+   "Service"
+  ],
+  "incoming_links": 1,
+  "content_nr_word": 3402
+ },
+ {
+  "url": "https://www.closetsbydesign.com/category/office?b5e59317_page=1",
+  "http_code": 200,
+  "title": [
+   "Custom Office Storage & Design | Closets by Design"
+  ],
+  "meta_description": [
+   "Get a sophisticated workspace built around how you work. Explore custom office desks, cabinets, and smart storage crafted by Closets by Design."
+  ],
+  "h1": [
+   "Office design with desks, cabinets & smart storage"
+  ],
+  "nr_h1": 1,
+  "canonical": "https://www.closetsbydesign.com/category/office",
+  "page_is_noindex": false,
+  "compliant": false,
+  "is_in_sitemap": false,
+  "jsonld_schema_types": [
+   "BreadcrumbList",
+   "ListItem"
+  ],
+  "incoming_links": 1,
+  "content_nr_word": 6409
+ },
+ {
+  "url": "https://www.closetsbydesign.com/product/walk-in-closets?78580417_page=1",
+  "http_code": 200,
+  "title": [
+   "Walk-In Closet Storage and Design | Closets by Design"
+  ],
+  "meta_description": [
+   "Explore walk-in closet design ideas built around how you dress: with custom islands, lighting, and cabinetry crafted by the experts."
+  ],
+  "h1": [
+   "Custom walk-in closets, designed around what you own."
+  ],
+  "nr_h1": 1,
+  "canonical": "https://www.closetsbydesign.com/product/walk-in-closets",
+  "page_is_noindex": false,
+  "compliant": false,
+  "is_in_sitemap": false,
+  "jsonld_schema_types": [
+   "Answer",
+   "BreadcrumbList",
+   "FAQPage",
+   "ListItem",
+   "Offer",
+   "Organization",
+   "Question",
+   "Service"
+  ],
+  "incoming_links": 1,
+  "content_nr_word": 4489
+ },
+ {
+  "url": "https://www.closetsbydesign.com/storage-solution/southern-california-reach-in",
+  "http_code": 404,
+  "title": [],
+  "meta_description": [],
+  "h1": [],
+  "nr_h1": 0,
+  "canonical": null,
+  "page_is_noindex": false,
+  "compliant": false,
+  "is_in_sitemap": false,
+  "jsonld_schema_types": [],
+  "incoming_links": 2,
+  "content_nr_word": 0
+ },
+ {
+  "url": "https://www.closetsbydesign.com/product/office-accessories?78580417_page=1",
+  "http_code": 200,
+  "title": [
+   "Office Accessories & Desk Storage | Closets by Design"
+  ],
+  "meta_description": [
+   "Outfit your workspace with premium office accessories like cable organizers, desk trays, and home office file storage designed to keep every surface efficient and refined."
+  ],
+  "h1": [
+   "Accessories for office storage and organizer systems"
+  ],
+  "nr_h1": 1,
+  "canonical": "https://www.closetsbydesign.com/product/office-accessories",
+  "page_is_noindex": false,
+  "compliant": false,
+  "is_in_sitemap": false,
+  "jsonld_schema_types": [
+   "Answer",
+   "BreadcrumbList",
+   "ContactPoint",
+   "Country",
+   "EntryPoint",
+   "FAQPage",
+   "ImageObject",
+   "ListItem",
+   "Offer",
+   "OfferCatalog",
+   "Organization",
+   "Question",
+   "ReserveAction",
+   "Service",
+   "WebPage",
+   "WebSite"
+  ],
+  "incoming_links": 1,
+  "content_nr_word": 1675
+ },
+ {
+  "url": "https://www.closetsbydesign.com/product/office-accessories?78580417_page=2",
+  "http_code": 200,
+  "title": [
+   "Office Accessories & Desk Storage | Closets by Design"
+  ],
+  "meta_description": [
+   "Outfit your workspace with premium office accessories like cable organizers, desk trays, and home office file storage designed to keep every surface efficient and refined."
+  ],
+  "h1": [
+   "Accessories for office storage and organizer systems"
+  ],
+  "nr_h1": 1,
+  "canonical": "https://www.closetsbydesign.com/product/office-accessories",
+  "page_is_noindex": false,
+  "compliant": false,
+  "is_in_sitemap": false,
+  "jsonld_schema_types": [
+   "Answer",
+   "BreadcrumbList",
+   "ContactPoint",
+   "Country",
+   "EntryPoint",
+   "FAQPage",
+   "ImageObject",
+   "ListItem",
+   "Offer",
+   "OfferCatalog",
+   "Organization",
+   "Question",
+   "ReserveAction",
+   "Service",
+   "WebPage",
+   "WebSite"
+  ],
+  "incoming_links": 2,
+  "content_nr_word": 1377
+ },
+ {
+  "url": "https://www.closetsbydesign.com/product/pantry?78580417_page=1",
+  "http_code": 200,
+  "title": [
+   "Pantry Storage Design Ideas | Closets by Design"
+  ],
+  "meta_description": [
+   "Get organized with a custom pantry closet built around real pantry design ideas with adjustable shelving, pull-outs, and finishes for a personalized pantry closet"
+  ],
+  "h1": [
+   "Pantry cabinets, storage and organizer systems"
+  ],
+  "nr_h1": 1,
+  "canonical": "https://www.closetsbydesign.com/product/pantry",
+  "page_is_noindex": false,
+  "compliant": false,
+  "is_in_sitemap": false,
+  "jsonld_schema_types": [
+   "Answer",
+   "BreadcrumbList",
+   "FAQPage",
+   "ListItem",
+   "Offer",
+   "Organization",
+   "Question",
+   "Service"
+  ],
+  "incoming_links": 1,
+  "content_nr_word": 3855
+ },
+ {
+  "url": "https://www.closetsbydesign.com/storage-solution/southern-california-walk-in",
+  "http_code": 404,
+  "title": [],
+  "meta_description": [],
+  "h1": [],
+  "nr_h1": 0,
+  "canonical": null,
+  "page_is_noindex": false,
+  "compliant": false,
+  "is_in_sitemap": false,
+  "jsonld_schema_types": [],
+  "incoming_links": 2,
+  "content_nr_word": 0
+ },
+ {
+  "url": "https://www.closetsbydesign.com/product/wall-beds?78580417_page=1",
+  "http_code": 200,
+  "title": [
+   "Wall Beds Designed for Small Spaces | Closets by Design"
+  ],
+  "meta_description": [
+   "Turn any room into a guest room in seconds with a custom wall bed design featuring space-saving comfort and hidden storage."
+  ],
+  "h1": [
+   "Wall beds, Murphy beds and dual use room design"
+  ],
+  "nr_h1": 1,
+  "canonical": "https://www.closetsbydesign.com/product/wall-beds",
+  "page_is_noindex": false,
+  "compliant": false,
+  "is_in_sitemap": false,
+  "jsonld_schema_types": [
+   "Answer",
+   "BreadcrumbList",
+   "FAQPage",
+   "ListItem",
+   "Offer",
+   "Organization",
+   "Question",
+   "Service"
+  ],
+  "incoming_links": 1,
+  "content_nr_word": 3659
+ },
+ {
+  "url": "https://www.closetsbydesign.com/product/garage-cabinets?78580417_page=1",
+  "http_code": 200,
+  "title": [
+   "Custom Garage Cabinets | Closets by Design"
+  ],
+  "meta_description": [
+   "Upgrade your garage with custom made garage cabinets that blend rugged durability with refined style. Designed for the way you live."
+  ],
+  "h1": [
+   "Custom garage cabinets that balance durability & style"
+  ],
+  "nr_h1": 1,
+  "canonical": "https://www.closetsbydesign.com/product/garage-cabinets",
+  "page_is_noindex": false,
+  "compliant": false,
+  "is_in_sitemap": false,
+  "jsonld_schema_types": [
+   "Answer",
+   "BreadcrumbList",
+   "FAQPage",
+   "ListItem",
+   "Offer",
+   "Organization",
+   "Question",
+   "Service"
+  ],
+  "incoming_links": 1,
+  "content_nr_word": 4135
+ },
+ {
+  "url": "https://www.closetsbydesign.com/product/home-office?78580417_page=1",
+  "http_code": 200,
+  "title": [
+   "Home Office Storage Solutions Installed For You | Closets by Design"
+  ],
+  "meta_description": [
+   "Work better in a home office built for you. Closets by Design creates custom closet designs for home office spaces with smart storage and refined finishes."
+  ],
+  "h1": [
+   "Custom home office storage & design"
+  ],
+  "nr_h1": 1,
+  "canonical": "https://www.closetsbydesign.com/product/home-office",
+  "page_is_noindex": false,
+  "compliant": false,
+  "is_in_sitemap": false,
+  "jsonld_schema_types": [
+   "Answer",
+   "BreadcrumbList",
+   "FAQPage",
+   "ListItem",
+   "Offer",
+   "Organization",
+   "Question",
+   "Service"
+  ],
+  "incoming_links": 1,
+  "content_nr_word": 4394
+ },
+ {
+  "url": "https://www.closetsbydesign.com/product/garage-wall-organizing?78580417_page=1",
+  "http_code": 200,
+  "title": [
+   "Custom Wall Organization Systems | Closets by Design"
+  ],
+  "meta_description": [
+   "Maximize vertical space in your garage with custom wall organization systems designed for beauty, durability, and a perfect fit specifically crafted for you."
+  ],
+  "h1": [
+   "Garage wall organization systems that reclaim space"
+  ],
+  "nr_h1": 1,
+  "canonical": "https://www.closetsbydesign.com/product/garage-wall-organizing",
+  "page_is_noindex": false,
+  "compliant": false,
+  "is_in_sitemap": false,
+  "jsonld_schema_types": [
+   "Answer",
+   "BreadcrumbList",
+   "FAQPage",
+   "ListItem",
+   "Offer",
+   "Organization",
+   "Question",
+   "Service"
+  ],
+  "incoming_links": 1,
+  "content_nr_word": 3861
+ },
+ {
+  "url": "https://www.closetsbydesign.com/product/laundry-rooms?78580417_page=1",
+  "http_code": 200,
+  "title": [
+   "Laundry Room Storage Solutions | Closets by Design"
+  ],
+  "meta_description": [
+   "Bring order to wash day with a custom laundry room closet designs like built-in cabinetry, folding counters, and hidden storage"
+  ],
+  "h1": [
+   "Laundry room cabinets, hidden storage and folding counters"
+  ],
+  "nr_h1": 1,
+  "canonical": "https://www.closetsbydesign.com/product/laundry-rooms",
+  "page_is_noindex": false,
+  "compliant": false,
+  "is_in_sitemap": false,
+  "jsonld_schema_types": [
+   "Answer",
+   "BreadcrumbList",
+   "FAQPage",
+   "ListItem",
+   "Offer",
+   "Organization",
+   "Question",
+   "Service"
+  ],
+  "incoming_links": 1,
+  "content_nr_word": 3637
+ },
+ {
+  "url": "https://www.closetsbydesign.com/category/living-entertainment?b5e59317_page=1",
+  "http_code": 200,
+  "title": [
+   "Custom Living Room Spaces, Wall Beds & More | Closets by Design"
+  ],
+  "meta_description": [
+   "Transform everyday living areas with beautifully tailored designs and wall beds, media centers, and hobby rooms crafted with the craftsmanship of Closets by Design."
+  ],
+  "h1": [
+   "Living Room Storage, Wall Beds, Media Centers and More"
+  ],
+  "nr_h1": 1,
+  "canonical": "https://www.closetsbydesign.com/category/living-entertainment",
+  "page_is_noindex": false,
+  "compliant": false,
+  "is_in_sitemap": false,
+  "jsonld_schema_types": [
+   "Answer",
+   "BreadcrumbList",
+   "FAQPage",
+   "ItemList",
+   "ListItem",
+   "Offer",
+   "Organization",
+   "Question",
+   "Service"
+  ],
+  "incoming_links": 1,
+  "content_nr_word": 11320
+ },
+ {
+  "url": "https://www.closetsbydesign.com/product/entertainment-centers?78580417_page=1",
+  "http_code": 200,
+  "title": [
+   "Custom Entertainment and Media Center Design | Closets by Design"
+  ],
+  "meta_description": [
+   "Create a polished focal point with a custom entertainment center designed around your space, your electronics, and your style"
+  ],
+  "h1": [
+   "Built in entertainment and media center design & storage"
+  ],
+  "nr_h1": 1,
+  "canonical": "https://www.closetsbydesign.com/product/entertainment-centers",
+  "page_is_noindex": false,
+  "compliant": false,
+  "is_in_sitemap": false,
+  "jsonld_schema_types": [
+   "Answer",
+   "BreadcrumbList",
+   "FAQPage",
+   "ListItem",
+   "Offer",
+   "Organization",
+   "Question",
+   "Service"
+  ],
+  "incoming_links": 1,
+  "content_nr_word": 3738
+ }
+]

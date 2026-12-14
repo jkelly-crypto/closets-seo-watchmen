@@ -1,0 +1,68 @@
+{
+ "_status": "Page lists for the on-page audit. From the plan doc 'Ongoing on-page SEO audit for Closet World and Closets by Design' (2026-12-14). James chose money and location pages, Semrush as the main crawl, the SEO tracker for fixes, and a build inside SEO Watchmen. James said 'Start building it' on 2026-12-14. Target keywords are the plan's picks and still need James to confirm them (plan open item 1).",
+ "_updated": "2026-12-14",
+ "_rules": "Keep CW and CBD separate. target_keyword null means James has not picked the page or keyword yet. Do not fill from memory.",
+ "brands": {
+  "CW": {
+   "domain": "https://www.closetworld.com",
+   "rank_source": {"tool": "Semrush Position Tracking", "project": 30442265, "campaign": "30442265_5140384", "market": "California, phone"},
+   "crawl_source": {"semrush_site_audit_project": 26834172, "ahrefs_site_audit_project": 9886515, "note": "Semrush project 30442265 (Closet World California) site audit last ran 2026-07-15 with a 100-page limit. Use 26834172 for crawl issues."},
+   "money_pages": [
+    {"path": "/", "role": "brand", "target_keyword": "closet world", "also_track": []},
+    {"path": "/rooms/closets", "role": "money", "target_keyword": "custom closets", "also_track": ["custom closet"]},
+    {"path": "/products/walk-in-closets", "role": "money", "target_keyword": "custom walk in closets", "also_track": []},
+    {"path": "/products/reach-in-closets", "role": "money", "target_keyword": "reach in closets", "also_track": []},
+    {"path": "/products/wardrobe-closets", "role": "money", "target_keyword": "wardrobe closet", "also_track": []},
+    {"path": "/products/garage-cabinets", "role": "money", "target_keyword": "custom garage cabinets", "also_track": []},
+    {"path": "/rooms/garages", "role": "money", "target_keyword": "garage organization systems", "also_track": []},
+    {"path": "/garage-flooring", "role": "money", "target_keyword": "garage flooring", "also_track": []},
+    {"path": "/products/murphy-beds", "role": "money", "target_keyword": "custom murphy beds", "also_track": ["custom murphy bed"]},
+    {"path": "/products/home-office", "role": "money", "target_keyword": "custom home office", "also_track": []},
+    {"path": "/products/pantry", "role": "money", "target_keyword": "custom pantry cabinets", "also_track": []},
+    {"path": "/products/laundry", "role": "money", "target_keyword": "laundry room cabinets", "also_track": []},
+    {"path": "/products/sliding-doors", "role": "money", "target_keyword": "sliding closet doors", "also_track": ["mirrored closet doors"]},
+    {"path": "/products/hallway-closets", "role": "money", "target_keyword": "hallway closet", "also_track": []},
+    {"path": "/specialty/mudrooms", "role": "money", "target_keyword": "mudroom", "also_track": []}
+   ],
+   "unassigned_keywords": ["closet company", "custom closet builder"],
+   "watch_only_pages": ["/murphy-beds-lp", "/custom-closets-lp"],
+   "location_pages": {
+    "prefixes": ["/locations", "/near/"],
+    "known": ["/locations", "/locations/las-vegas", "/locations/southern-california", "/locations/san-diego", "/locations/whittier", "/near/north-las-vegas", "/near/sacramento", "/near/garage-cabinets-san-diego", "/near/murphy-beds-las-vegas", "/near/garage-cabinets-los-angeles"],
+    "keyword_pattern": "[product] [city] or custom closets [city]",
+    "note": "The full list comes from the crawl (every crawled URL under these prefixes). New template batches join as they go live."
+   }
+  },
+  "CBD": {
+   "domain": "https://www.closetsbydesign.com",
+   "rank_source": {"tool": "Semrush Position Tracking", "project": 5393247278207249, "campaign": "5393247278207249", "market": "United States, desktop"},
+   "crawl_source": {"semrush_site_audit_project": 5393247278207249, "ahrefs_site_audit_project": 8553153},
+   "money_pages": [
+    {"path": "/", "role": "brand", "target_keyword": "closets by design", "also_track": []},
+    {"path": "/category/closets", "role": "money", "target_keyword": "custom closets", "also_track": ["custom closet systems"]},
+    {"path": "/product/walk-in-closets", "role": "money", "target_keyword": "walk in closet", "also_track": []},
+    {"path": "/product/reach-in-closets", "role": "money", "target_keyword": "reach in closet", "also_track": []},
+    {"path": "/product/pantry", "role": "money", "target_keyword": "custom pantry", "also_track": []},
+    {"path": "/product/laundry-rooms", "role": "money", "target_keyword": "custom laundry room", "also_track": []},
+    {"path": "/product/wall-beds", "role": "money", "target_keyword": "custom murphy beds", "also_track": []},
+    {"path": "/category/garage", "role": "money", "target_keyword": "custom garage storage", "also_track": []},
+    {"path": "/product/garage-cabinets", "role": "money", "target_keyword": "custom garage cabinets", "also_track": []},
+    {"path": "/product/garage-wall-organizing", "role": "money", "target_keyword": "garage wall organizer", "also_track": []},
+    {"path": "/category/office", "role": "money", "target_keyword": "custom home office", "also_track": []},
+    {"path": "/product/mudrooms", "role": "money", "target_keyword": "custom mudroom", "also_track": []},
+    {"path": "/product/entertainment-centers", "role": "money", "target_keyword": "custom entertainment center", "also_track": []},
+    {"path": "/product/hobby-rooms", "role": "money", "target_keyword": "custom craft room", "also_track": []}
+   ],
+   "open_decision": "Whether the homepage keeps 'custom closets' or the new custom closets page takes it. Until James decides, /category/closets is the target.",
+   "watch_only_pages": [],
+   "location_pages": {
+    "prefixes": ["/locations", "/our-locations/", "/space/", "/storage-solution/", "/all-spaces/", "/career/", "/local-reviews/"],
+    "known": ["/locations", "/our-locations/san-diego"],
+    "legacy_subsite_homepages": ["https://dallas.closetsbydesign.com/", "https://nashville.closetsbydesign.com/", "https://atlanta.closetsbydesign.com/", "https://orlando.closetsbydesign.com/", "https://philadelphia.closetsbydesign.com/", "https://firstcoast.closetsbydesign.com/", "https://denver.closetsbydesign.com/", "https://saltlakecity.closetsbydesign.com/", "https://phoenix.closetsbydesign.com/", "https://charlotte.closetsbydesign.com/"],
+    "legacy_note": "Top 10 subsites by Ahrefs estimated US traffic, 2026-12-13. A subsite leaves this list when its franchise moves to the new collections; its old pages are then checked only for redirects.",
+    "source_of_record": "Google Sheet 'SEO Content for Location Subsites'",
+    "keyword_pattern": "custom closets [city], [product] [city]"
+   }
+  }
+ }
+}
